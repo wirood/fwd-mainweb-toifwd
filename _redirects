@@ -1,2 +1,2 @@
 /:agent/:plan    /plan.html    200
-/:agent          /index.html   200
+/*               /index.html   200
