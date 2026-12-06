@@ -372,7 +372,7 @@
                         </div>
                     </div>
                 </div>
-
+            </div>
             <div class="lg:hidden flex items-center gap-2 overflow-x-auto no-scrollbar px-4 py-2 bg-[#fffaf6] border-t border-[#f2e8df]">
                 <a href="#home" class="shrink-0 px-3 py-1 rounded-full bg-white border border-[#eadfd6] text-xs font-medium text-[#333]"><i class="fa-solid fa-house text-fwd mr-1"></i>หน้าแรก</a>
                 <a href="#services" class="shrink-0 px-3 py-1 rounded-full bg-white border border-[#eadfd6] text-xs font-medium text-[#333]"><i class="fa-solid fa-shield-heart text-fwd mr-1"></i>แผนประกัน</a>
@@ -2093,6 +2093,17 @@ if (savedBgMap[String(matched.code)] && !matched.heroBg) {
             document.querySelectorAll('.owner-agent-label').forEach(el => { el.innerText = `คุณ${agent.name} (${agent.code})`; });
             document.getElementById('header-agent-name').innerText = agent.name;
             document.getElementById('header-agent-code').innerText = `รหัส: ${agent.code}`;
+            const userMenuWrap = document.getElementById('header-user-menu-wrap');
+            const userCodeLabel = document.getElementById('header-user-code-label');
+            const isStaffLoggedIn = (sessionRole === 'agent' || sessionRole === 'admin');
+            if (userMenuWrap) {
+                userMenuWrap.classList.toggle('hidden', !isStaffLoggedIn);
+            }
+            if (userCodeLabel && isStaffLoggedIn) {
+                userCodeLabel.innerText = sessionRole === 'admin'
+                    ? 'Admin'
+                    : String(agent.code || '').replace(/^FWD[\s\-_]?/i, '');
+            }
             document.getElementById('hero-tag').innerHTML = `<i class="fa-solid fa-award"></i> ${escapeHtml(agentBadgeText)}${agent.office ? ' • ' + escapeHtml(agent.office) : ''}`;
             document.getElementById('hero-line-btn').href = lineUrl;
 
@@ -3113,54 +3124,40 @@ const STORAGE_PORTAL_BG_PC_KEY = "fwd_portal_bg_pc_v2";
 
         window.addEventListener('resize', applyPortalBg);
 
-       const _origInitApp = initApp;
-        initApp = async function() {
-            const params = new URLSearchParams(window.location.search);
-            const urlRole = (params.get('role') || '').trim().toLowerCase();
-            const urlAgent = (params.get('agent') || '').trim().toUpperCase();
+       function syncHeaderUserMenu() {
+            const wrap = document.getElementById('header-user-menu-wrap');
+            const label = document.getElementById('header-user-code-label');
+            const dropdown = document.getElementById('header-user-dropdown');
+            const chev = document.getElementById('header-user-chevron');
 
-            const hasExplicitLoginParam = (urlRole === 'admin' || urlRole === 'agent');
-            if (hasExplicitLoginParam) {
-                document.getElementById('portal-screen')?.classList.add('hidden');
-                document.getElementById('login-gate')?.classList.add('hidden');
+            let savedSession = null;
+            try {
+                savedSession = JSON.parse(localStorage.getItem('fwd_portal_session_v1') || 'null');
+            } catch (e) {}
+
+            const effectiveRole = sessionRole || (savedSession?.role === 'admin' || savedSession?.role === 'agent' ? savedSession.role : null);
+            const isStaff = (effectiveRole === 'agent' || effectiveRole === 'admin');
+
+            if (wrap) {
+                wrap.classList.toggle('hidden', !isStaff);
             }
 
-            await _origInitApp();
-
-            if (sessionRole !== 'customer' && urlRole === 'admin') {
-                sessionRole = 'admin';
-                activeAgentCode = urlAgent || (agentsList[0]?.code ? String(agentsList[0].code) : null);
-                contentEditMode = true;
-                document.getElementById('portal-screen')?.classList.add('hidden');
-                enterPortal();
-                if (window.history && window.history.replaceState) {
-                    window.history.replaceState({}, document.title, window.location.pathname);
-                }
+            if (!isStaff) {
+                dropdown?.classList.add('hidden');
+                if (chev) chev.style.transform = 'rotate(0deg)';
                 return;
             }
 
-            if (sessionRole !== 'customer' && urlRole === 'agent') {
-                const foundAgent = agentsList.find(a => String(a.code || '').trim().toUpperCase() === urlAgent);
-                if (foundAgent) {
-                    sessionRole = 'agent';
-                    activeAgentCode = String(foundAgent.code);
-                    contentEditMode = true;
-                    document.getElementById('portal-screen')?.classList.add('hidden');
-                    enterPortal();
-                    if (window.history && window.history.replaceState) {
-                        window.history.replaceState({}, document.title, window.location.pathname);
-                    }
-                    return;
-                }
+            const ag = typeof getActiveAgent === 'function' ? getActiveAgent() : null;
+            const rawCode = effectiveRole === 'admin'
+                ? 'Admin'
+                : String(ag?.code || activeAgentCode || savedSession?.agentCode || '').replace(/^FWD[\s\-_]?/i, '');
+            if (label) {
+                label.innerText = rawCode || 'Agent';
             }
+        }
 
-            applyPortalBg();
-            if (sessionRole === 'customer' || !document.getElementById('agent-unavailable-gate').classList.contains('hidden')) {
-                document.getElementById('portal-screen')?.classList.add('hidden');
-            }
-        };
-
-function toggleHeaderUserDropdown(e) {
+        function toggleHeaderUserDropdown(e) {
             if (e) e.stopPropagation();
             const menu = document.getElementById('header-user-dropdown');
             const chev = document.getElementById('header-user-chevron');
@@ -3177,7 +3174,6 @@ function toggleHeaderUserDropdown(e) {
             if (typeof applyPortalBg === 'function') applyPortalBg();
         }
 
-        // คลิกพื้นที่ว่างนอกเมนูเพื่อปิด Dropdown อัตโนมัติ
         document.addEventListener('click', function(e) {
             const wrap = document.getElementById('header-user-menu-wrap');
             const menu = document.getElementById('header-user-dropdown');
@@ -3187,6 +3183,94 @@ function toggleHeaderUserDropdown(e) {
                 if (chev) chev.style.transform = 'rotate(0deg)';
             }
         });
+
+        const _origInitApp = initApp;
+        initApp = async function() {
+            const params = new URLSearchParams(window.location.search);
+            const urlRole = (params.get('role') || '').trim().toLowerCase();
+            const urlAgent = (params.get('agent') || '').trim().toUpperCase();
+
+            let savedSession = null;
+            try {
+                savedSession = JSON.parse(localStorage.getItem('fwd_portal_session_v1') || 'null');
+            } catch (e) {}
+
+            const hasExplicitLoginParam = (urlRole === 'admin' || urlRole === 'agent');
+            if (hasExplicitLoginParam) {
+                document.getElementById('portal-screen')?.classList.add('hidden');
+                document.getElementById('login-gate')?.classList.add('hidden');
+            }
+
+            await _origInitApp();
+
+            if (sessionRole !== 'customer' && urlRole === 'admin') {
+                sessionRole = 'admin';
+                activeAgentCode = urlAgent || (agentsList[0]?.code ? String(agentsList[0].code) : null);
+                contentEditMode = true;
+                document.getElementById('portal-screen')?.classList.add('hidden');
+                enterPortal();
+                syncHeaderUserMenu();
+                if (window.history && window.history.replaceState) {
+                    window.history.replaceState({}, document.title, window.location.pathname);
+                }
+                return;
+            }
+
+            if (sessionRole !== 'customer' && urlRole === 'agent') {
+                const targetCode = urlAgent || String(savedSession?.agentCode || '').toUpperCase();
+                const foundAgent = agentsList.find(a => String(a.code || '').trim().toUpperCase() === targetCode);
+                if (foundAgent) {
+                    sessionRole = 'agent';
+                    activeAgentCode = String(foundAgent.code);
+                    contentEditMode = true;
+                    document.getElementById('portal-screen')?.classList.add('hidden');
+                    enterPortal();
+                    syncHeaderUserMenu();
+                    if (window.history && window.history.replaceState) {
+                        window.history.replaceState({}, document.title, window.location.pathname);
+                    }
+                    return;
+                }
+            }
+
+            applyPortalBg();
+            syncHeaderUserMenu();
+            if (sessionRole === 'customer' || !document.getElementById('agent-unavailable-gate').classList.contains('hidden')) {
+                document.getElementById('portal-screen')?.classList.add('hidden');
+            }
+        };
+
+        const _origEnterPortalForMenu = typeof enterPortal === 'function' ? enterPortal : null;
+        if (_origEnterPortalForMenu) {
+            enterPortal = function() {
+                _origEnterPortalForMenu();
+                syncHeaderUserMenu();
+            };
+        }
+
+        const _origRenderActiveAgentWebsiteForMenu = typeof renderActiveAgentWebsite === 'function' ? renderActiveAgentWebsite : null;
+        if (_origRenderActiveAgentWebsiteForMenu) {
+            renderActiveAgentWebsite = function() {
+                _origRenderActiveAgentWebsiteForMenu();
+                syncHeaderUserMenu();
+            };
+        }
+
+        const _origLogoutSessionForMenu = typeof logoutSession === 'function' ? logoutSession : null;
+        if (_origLogoutSessionForMenu) {
+            logoutSession = function() {
+                _origLogoutSessionForMenu();
+                syncHeaderUserMenu();
+            };
+        }
+
+        const _origOpenCustomerForMenu = typeof openCustomerViewByParam === 'function' ? openCustomerViewByParam : null;
+        if (_origOpenCustomerForMenu) {
+            openCustomerViewByParam = function(rawParam) {
+                _origOpenCustomerForMenu(rawParam);
+                syncHeaderUserMenu();
+            };
+        }
 
         initApp();
    </script>
