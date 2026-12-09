@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบตัวแทน FWD | FWD Agent Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Prompt', 'sans-serif'] },
+                    colors: {
+                        fwd: { DEFAULT: '#e86614', dark: '#c9520a', light: '#fff2e8', bg: '#fcf9f5' }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        body { font-family: 'Prompt', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-[#1f1916] via-[#2c221d] to-[#e86614]/90">
+
+    <div id="toast-container" class="fixed top-5 right-4 z-[9999] flex flex-col gap-2.5 max-w-[92vw] sm:max-w-sm pointer-events-none"></div>
+
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl overflow-hidden border border-white/20">
+        <div class="h-2 bg-gradient-to-r from-[#e86614] via-[#ff8c3a] to-[#c9520a]"></div>
+
+        <div class="p-6 sm:p-8">
+            <div class="flex items-center justify-between gap-2 mb-4">
+                <a href="index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-gray-100 hover:bg-fwd-light text-xs font-semibold text-gray-600 hover:text-fwd transition">
+                    <i class="fa-solid fa-arrow-left"></i> กลับหน้าแรก
+                </a>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-fwd-light text-fwd text-xs font-bold">
+                    <i class="fa-solid fa-user-tie"></i> ตัวแทน (Agent)
+                </span>
+            </div>
+
+            <div class="flex flex-col items-center text-center mb-6">
+                <div class="h-16 flex items-center justify-center mb-3">
+                    <img src="logo-fwd.gif"
+                         alt="FWD Logo"
+                         class="max-h-14 w-auto object-contain rounded-xl"
+                         onerror="this.style.display='none'; document.getElementById('fwd-svg-fallback').style.display='inline-flex';">
+                    <div id="fwd-svg-fallback" style="display: none;" class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-fwd text-white font-extrabold text-2xl tracking-wider shadow-md">
+                        <i class="fa-solid fa-shield-heart"></i> FWD
+                    </div>
+                </div>
+                <h1 class="text-xl sm:text-2xl font-bold text-[#222222]">เข้าสู่ระบบตัวแทนประกันชีวิต</h1>
+                <p id="login-cloud-status" class="text-xs sm:text-sm text-gray-500 mt-1">
+                    <i class="fa-solid fa-spinner fa-spin text-fwd mr-1"></i> กำลังเชื่อมต่อฐานข้อมูลออนไลน์...
+                </p>
+            </div>
+
+            <form id="agent-login-form" onsubmit="event.preventDefault(); handleAgentLogin();" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1.5">รหัสตัวแทน (Agent Code)</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-id-badge absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                        <input type="text" id="login-agent-code" required autocomplete="username"
+                               placeholder="เช่น FWD147991 หรือ 147991"
+                               class="w-full pl-10 pr-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-fwd focus:ring-2 focus:ring-fwd/20 outline-none text-sm uppercase">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1.5">รหัสผ่าน (Passcode)</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-lock absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                        <input type="password" id="login-agent-pass" required autocomplete="current-password"
+                               placeholder="กรอกรหัสผ่านตัวแทน"
+                               class="w-full pl-10 pr-11 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:border-fwd focus:ring-2 focus:ring-fwd/20 outline-none text-sm">
+                        <button type="button" onclick="togglePasswordVisibility('login-agent-pass', this)"
+                                class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-fwd p-1">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="agent-login-error" class="hidden text-xs text-red-600 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-exclamation shrink-0"></i>
+                    <span></span>
+                </div>
+
+                <button type="submit" id="btn-agent-submit"
+                        class="w-full py-3.5 rounded-xl bg-fwd hover:bg-fwd-dark text-white font-semibold text-sm shadow-lg shadow-fwd/25 transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-right-to-bracket"></i> เข้าสู่หน้าเว็บตัวแทน
+                </button>
+            </form>
+
+            <div class="mt-6 pt-4 border-t border-gray-100 text-center text-[11px] text-gray-400">
+                <i class="fa-solid fa-lock text-fwd mr-1"></i> สงวนสิทธิ์เฉพาะตัวแทนประกันชีวิต FWD นวนครที่ได้รับอนุญาตเท่านั้น
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const GAS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbw4gHhmiWhqa139iezqcM-gDppFw2SqaFOiKOTE_JajBws9365a8PDmDp1ZASwCyn56/exec";
+        const STORAGE_AGENTS_KEY = "fwd_portal_agents_v5";
+        const STORAGE_SESSION_KEY = "fwd_portal_session_v1";
+        const DEVICE_ID_KEY = "fwd_portal_device_id";
+        const DASHBOARD_URL = "index.html";
+
+        let agentsList = [];
+
+        function parseBoolFlag(val) {
+            if (typeof val === 'boolean') return val;
+            if (typeof val === 'number') return val !== 0;
+            const s = String(val ?? '').trim().toLowerCase();
+            return s === 'true' || s === '1' || s === 'yes' || s === 'active';
+        }
+
+        function formatThaiDate(dateStr) {
+            if (!dateStr) return '-';
+            const dateOnly = String(dateStr).trim().slice(0, 10);
+            const months = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+            const parts = dateOnly.split('-');
+            if (parts.length !== 3) return dateOnly;
+            return `${parseInt(parts[2], 10)} ${months[parseInt(parts[1], 10) - 1] || ''} ${parseInt(parts[0], 10) + 543}`;
+        }
+
+        function getOrCreateDeviceId() {
+            let id = localStorage.getItem(DEVICE_ID_KEY);
+            if (!id) {
+                id = 'DEV-' + Math.random().toString(36).slice(2, 10).toUpperCase();
+                localStorage.setItem(DEVICE_ID_KEY, id);
+            }
+            return id;
+        }
+
+        function togglePasswordVisibility(inputId, btn) {
+            const inp = document.getElementById(inputId);
+            if (!inp) return;
+            const show = inp.type === 'password';
+            inp.type = show ? 'text' : 'password';
+            btn.innerHTML = show ? '<i class="fa-regular fa-eye-slash"></i>' : '<i class="fa-regular fa-eye"></i>';
+        }
+
+        function showLoginError(message) {
+            const box = document.getElementById('agent-login-error');
+            if (!box) return;
+            box.querySelector('span').innerText = message;
+            box.classList.remove('hidden');
+        }
+
+        function hideLoginError() {
+            document.getElementById('agent-login-error')?.classList.add('hidden');
+        }
+
+        async function loadAgentsFromCloudOrCache() {
+            const statusEl = document.getElementById('login-cloud-status');
+            try {
+                const cached = localStorage.getItem(STORAGE_AGENTS_KEY);
+                if (cached) {
+                    const parsed = JSON.parse(cached);
+                    if (Array.isArray(parsed) && parsed.length > 0) agentsList = parsed;
+                }
+            } catch (e) {}
+
+            if (!GAS_WEBAPP_URL) {
+                if (statusEl) statusEl.innerText = 'กรอกรหัสตัวแทนและรหัสผ่านเพื่อเข้าใช้งาน';
+                return;
+            }
+
+            try {
+                const res = await fetch(`${GAS_WEBAPP_URL}?t=${Date.now()}`, { method: 'GET', redirect: 'follow' });
+                const data = await res.json();
+                if (data && data.ok && Array.isArray(data.agents) && data.agents.length > 0) {
+                    agentsList = data.agents;
+                    localStorage.setItem(STORAGE_AGENTS_KEY, JSON.stringify(agentsList));
+                    if (statusEl) {
+                        statusEl.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> เชื่อมต่อฐานข้อมูลออนไลน์พร้อมใช้งาน';
+                    }
+                    return;
+                }
+            } catch (err) {
+                console.warn('Load agents error:', err);
+            }
+
+            if (statusEl) {
+                statusEl.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> พร้อมใช้งานสำหรับตัวแทน FWD';
+            }
+        }
+
+        async function syncDeviceBinding() {
+            if (!GAS_WEBAPP_URL || agentsList.length === 0) return;
+            try {
+                await fetch(GAS_WEBAPP_URL, {
+                    method: 'POST',
+                    redirect: 'follow',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify({ action: 'saveAgents', agents: agentsList })
+                });
+            } catch (e) {}
+        }
+
+        async function handleAgentLogin() {
+            hideLoginError();
+            if (agentsList.length === 0) {
+                await loadAgentsFromCloudOrCache();
+            }
+
+            const code = document.getElementById('login-agent-code').value.trim().toUpperCase();
+            const pass = document.getElementById('login-agent-pass').value.trim();
+
+            const agent = agentsList.find(a => {
+                const dbCode = String(a.code ?? '').trim().toUpperCase();
+                const dbCodeNoPrefix = dbCode.replace(/^FWD[\s\-_]?/, '');
+                const inputNoPrefix = code.replace(/^FWD[\s\-_]?/, '');
+                return (dbCode === code || (inputNoPrefix && dbCodeNoPrefix === inputNoPrefix))
+                    && String(a.passcode ?? '').trim() === pass;
+            });
+
+            if (!agent) {
+                showLoginError('รหัสตัวแทนหรือรหัสผ่านไม่ถูกต้อง');
+                return;
+            }
+            if (!parseBoolFlag(agent.active)) {
+                showLoginError('บัญชีนี้ถูกระงับการใช้งานชั่วคราว กรุณาติดต่อผู้ดูแลระบบ');
+                return;
+            }
+            if (agent.expiresAt) {
+                const dateOnly = String(agent.expiresAt).trim().slice(0, 10);
+                const expDate = new Date(dateOnly + 'T23:59:59');
+                if (!isNaN(expDate.getTime()) && new Date() > expDate) {
+                    showLoginError(`รหัสนี้หมดอายุแล้วเมื่อ ${formatThaiDate(dateOnly)} กรุณาติดต่อผู้ดูแลระบบ`);
+                    return;
+                }
+            }
+            if (parseBoolFlag(agent.deviceLock)) {
+                const curDevice = getOrCreateDeviceId();
+                if (!agent.boundDeviceId) {
+                    agent.boundDeviceId = curDevice;
+                    localStorage.setItem(STORAGE_AGENTS_KEY, JSON.stringify(agentsList));
+                    await syncDeviceBinding();
+                } else if (agent.boundDeviceId !== curDevice) {
+                    showLoginError('รหัสนี้ถูกล็อกใช้งานกับอุปกรณ์อื่นแล้ว กรุณาแจ้งแอดมินรีเซ็ตอุปกรณ์');
+                    return;
+                }
+            }
+
+            const btn = document.getElementById('btn-agent-submit');
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> กำลังเข้าสู่ระบบ...';
+            }
+
+            const sessionPayload = {
+                role: 'agent',
+                agentCode: String(agent.code),
+                agentName: String(agent.name || ''),
+                loginAt: new Date().toISOString()
+            };
+            localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(sessionPayload));
+            localStorage.setItem('fwd_active_agent', String(agent.code));
+
+            window.location.href = `${DASHBOARD_URL}?role=agent&agent=${encodeURIComponent(agent.code)}`;
+        }
+
+        window.addEventListener('DOMContentLoaded', loadAgentsFromCloudOrCache);
+    </script>
+</body>
+</html>
