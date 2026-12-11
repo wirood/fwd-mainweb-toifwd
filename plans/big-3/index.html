@@ -1,0 +1,2053 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เอฟดับบลิวดี บิ๊ก ทรี (FWD Big 3) คุ้มครอง 3 กลุ่มโรคร้ายแรงยอดฮิต</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    :root {
+        --primary: #e86614;
+        --primary-dark: #c9520a;
+        --primary-light: #fff5ee;
+        --primary-soft: #ffe8d9;
+        --secondary: #06C755;
+        --secondary-dark: #05a847;
+        --text-dark: #1e293b;
+        --text-muted: #64748b;
+        --bg-color: #f3f5f9;
+        --card-bg: #ffffff;
+        --border-color: #e2e8f0;
+        --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+        --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.06);
+        --shadow-lg: 0 20px 40px rgba(232, 102, 20, 0.12);
+        --radius-lg: 20px;
+        --radius-md: 14px;
+        --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+
+    body {
+        font-family: 'Prompt', sans-serif;
+        background-color: var(--bg-color);
+        margin: 0; padding: 0;
+        color: var(--text-dark);
+        padding-bottom: 110px;
+        word-break: normal;
+        overflow-wrap: break-word;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* --- 1. Hero Section (พื้นพริ้วไหว เปิดมุมขวาบนโปร่งรับโลโก้ FWD 55px) --- */
+    .hero-section {
+        padding-top: 24px;
+    }
+    .hero-copy-box {
+        background: linear-gradient(135deg, #ffffff 0%, #fff7f0 100%);
+        color: white;
+        border-radius: 24px;
+        padding: 40px 38px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+        border: 1px solid rgba(232, 102, 20, 0.14);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+    }
+
+    .hero-wave-bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    .hero-top-right-logo {
+        position: absolute;
+        top: 12px;
+        right: 26px;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+    }
+    .hero-top-right-logo img {
+        height: 55px;
+        width: auto;
+        object-fit: contain;
+        display: block;
+    }
+
+    .hero-left-content {
+        position: relative;
+        z-index: 2;
+        max-width: 680px;
+        min-width: 0;
+    }
+
+    .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(232, 102, 20, 0.22);
+        border: 1px solid rgba(255, 140, 66, 0.45);
+        color: #ffbe94;
+        padding: 5px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 14px;
+        backdrop-filter: blur(4px);
+    }
+    .hero-copy-box h1 {
+        margin: 0 0 12px 0;
+        font-size: 29px;
+        line-height: 1.32;
+        font-weight: 700;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.18);
+    }
+    .hero-copy-box h1 span {
+        color: #ff944d;
+    }
+    .hero-copy-box p {
+        margin: 0 0 24px 0;
+        font-size: 15.5px;
+        color: #e2e8f0;
+        line-height: 1.65;
+        max-width: 630px;
+    }
+    .hero-copy-box p strong {
+        color: #ffffff;
+        font-weight: 600;
+    }
+    .hero-cta-group {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+    .btn-hero-primary {
+        background: linear-gradient(135deg, var(--primary) 0%, #f58220 100%);
+        color: white;
+        padding: 14px 26px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        box-shadow: 0 8px 20px rgba(232, 102, 20, 0.35);
+        transition: all 0.25s ease;
+    }
+    .btn-hero-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 26px rgba(232, 102, 20, 0.45);
+    }
+    .hero-micro-note {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13.5px;
+        color: #86efac;
+        font-weight: 500;
+    }
+
+    .hero-highlight-stat {
+        background: rgba(15, 23, 42, 0.72);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 148, 77, 0.35);
+        border-radius: 18px;
+        padding: 20px 24px;
+        text-align: center;
+        min-width: 240px;
+        flex-shrink: 0;
+        position: relative;
+        z-index: 2;
+        margin-top: 56px;
+        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.22);
+    }
+    .hero-highlight-stat .stat-top { font-size: 13px; color: #cbd5e1; }
+    .hero-highlight-stat .stat-big { font-size: 32px; font-weight: 700; color: #ff944d; line-height: 1.2; margin: 4px 0; }
+    .hero-highlight-stat .stat-bot { font-size: 12.5px; color: #e2e8f0; line-height: 1.45; }
+
+    /* --- Section Heading --- */
+    .funnel-section {
+        margin-top: 44px;
+    }
+    .funnel-header {
+        text-align: center;
+        margin-bottom: 26px;
+    }
+    .funnel-header .eyebrow {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 6px;
+        display: block;
+    }
+    .funnel-header h2 {
+        margin: 0;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--text-dark);
+    }
+    .funnel-header h2 span {
+        color: var(--primary);
+    }
+    .funnel-header p {
+        margin: 8px auto 0;
+        font-size: 15px;
+        color: var(--text-muted);
+        max-width: 660px;
+    }
+
+    /* --- 2. Pain Points Grid --- */
+    .pain-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .pain-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        padding: 26px;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid var(--border-color);
+        border-top: 3px solid #fca5a5;
+        transition: transform 0.2s;
+        min-width: 0;
+    }
+    .pain-card:hover { transform: translateY(-3px); }
+    .pain-icon {
+        width: 48px; height: 48px;
+        border-radius: 14px;
+        background: #fef2f2;
+        color: #dc2626;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        margin-bottom: 16px;
+        flex-shrink: 0;
+    }
+    .pain-card h3 {
+        margin: 0 0 8px 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.35;
+    }
+    .pain-card p {
+        margin: 0;
+        font-size: 14px;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+
+    /* --- 3. Selling Points (USPs แบบหุบ-ขยายพร้อมสัญลักษณ์สามเหลี่ยม) --- */
+    .usp-wrapper-card {
+        background: white;
+        border-radius: 24px;
+        padding: 34px 30px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .usp-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        align-items: start;
+    }
+    .usp-card {
+        border-radius: var(--radius-lg);
+        border: 1.5px solid #ffe4d1;
+        background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+        overflow: hidden;
+        transition: all 0.25s ease;
+        min-width: 0;
+    }
+    .usp-card.open {
+        border-color: var(--primary);
+        box-shadow: 0 6px 18px rgba(232, 102, 20, 0.08);
+    }
+    .usp-header-btn {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 18px 20px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        text-align: left;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        color: var(--text-dark);
+    }
+    .usp-icon {
+        width: 42px; height: 42px;
+        border-radius: 12px;
+        background: var(--primary);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        flex-shrink: 0;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+    .usp-title-text {
+        flex: 1;
+        min-width: 0;
+        font-size: 16.5px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.35;
+    }
+    .usp-triangle {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+        flex-shrink: 0;
+        transition: transform 0.25s ease, background 0.2s;
+    }
+    .usp-card.open .usp-triangle {
+        transform: rotate(180deg);
+        background: var(--primary);
+        color: white;
+    }
+    .usp-body {
+        display: none;
+        padding: 0 20px 18px 76px;
+        font-size: 13.8px;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+    .usp-card.open .usp-body {
+        display: block;
+    }
+
+    /* --- 4. Calculator & Coverage Layout --- */
+    .calc-container {
+        display: grid;
+        grid-template-columns: 410px 1fr;
+        gap: 28px;
+        align-items: stretch;
+    }
+
+    .left-panel, .right-panel {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        min-width: 0;
+    }
+
+    .card {
+        background: var(--card-bg);
+        border-radius: var(--radius-lg);
+        padding: 26px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    .section-title {
+        font-size: 19px;
+        font-weight: 700;
+        margin: 0 0 18px 0;
+        color: var(--text-dark);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .section-title .icon-badge {
+        width: 36px; height: 36px;
+        border-radius: 10px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+
+    /* Form Controls */
+    .form-group { margin-bottom: 20px; }
+    .form-group:last-child { margin-bottom: 0; }
+    .form-group label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+    }
+
+    .btn-group {
+        display: flex;
+        background: #f1f5f9;
+        padding: 4px;
+        border-radius: var(--radius-md);
+        gap: 4px;
+    }
+    .btn-opt {
+        flex: 1;
+        padding: 11px 12px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--text-muted);
+        border-radius: 10px;
+        transition: all 0.25s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+    .btn-opt:hover:not(.active) { color: var(--text-dark); }
+    .btn-opt.active {
+        background: var(--primary);
+        color: white;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+
+    .gender-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 2px 9px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+    .gender-badge.male {
+        background: #fff5ee;
+        color: #e86614;
+        border: 1px solid #ffdcc4;
+    }
+    .gender-badge.female {
+        background: #fff1f2;
+        color: #e11d48;
+        border: 1px solid #fecdd3;
+    }
+
+    .age-dob-box {
+        background: #f8fafc;
+        border: 1px solid var(--border-color);
+        padding: 16px;
+        border-radius: var(--radius-md);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .age-top-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .age-divider {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        color: #94a3b8;
+        font-size: 12px;
+        font-weight: 500;
+    }
+    .age-divider::before, .age-divider::after {
+        content: '';
+        flex: 1;
+        border-bottom: 1px dashed #cbd5e1;
+    }
+    .age-divider::before { margin-right: 10px; }
+    .age-divider::after { margin-left: 10px; }
+
+    input[type="number"], select {
+        width: 100%;
+        padding: 11px 14px;
+        border: 1.5px solid var(--border-color);
+        border-radius: var(--radius-sm);
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--text-dark);
+        background-color: white;
+        outline: none;
+        transition: all 0.2s;
+    }
+    input[type="number"]:focus, select:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(232, 102, 20, 0.12);
+    }
+
+    .sum-box {
+        background: linear-gradient(135deg, #fff8f3 0%, #fff2e8 100%);
+        border-radius: var(--radius-md);
+        padding: 18px;
+        border: 1px solid #ffdcc4;
+    }
+    .sum-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 12px;
+    }
+    .sum-amount {
+        color: var(--primary);
+        font-size: 22px;
+        font-weight: 700;
+    }
+    .quick-sums {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+    .quick-sums button {
+        padding: 10px 8px;
+        font-size: 14px;
+        font-family: 'Prompt', sans-serif;
+        font-weight: 500;
+        background: white;
+        border: 1.5px solid #f1d5c2;
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        color: var(--text-dark);
+        transition: all 0.2s;
+    }
+    .quick-sums button:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+    }
+    .quick-sums button.active {
+        background: var(--primary);
+        color: white;
+        border-color: var(--primary);
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(232, 102, 20, 0.25);
+    }
+
+    /* Unified Benefits Card */
+    .left-panel .card:last-child {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 20px 24px;
+    }
+    .benefits-list {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        justify-content: space-between;
+    }
+    .benefit-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px solid #f1f5f9;
+    }
+    .benefit-item:first-child { padding-top: 0; }
+    .benefit-item:last-child { padding-bottom: 0; border-bottom: none; }
+    .benefit-icon {
+        width: 36px; height: 36px;
+        border-radius: 10px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+    .benefit-text { min-width: 0; }
+    .benefit-text strong {
+        display: block;
+        font-size: 14px;
+        color: var(--text-dark);
+        font-weight: 600;
+    }
+    .benefit-text span {
+        font-size: 12px;
+        color: var(--text-muted);
+        line-height: 1.35;
+        display: block;
+    }
+    .benefit-val {
+        margin-left: auto;
+        font-weight: 700;
+        font-size: 14px;
+        color: var(--primary);
+        text-align: right;
+        white-space: nowrap;
+        background: var(--primary-light);
+        padding: 3px 9px;
+        border-radius: 8px;
+    }
+
+    /* Right Panel: Coverage Card */
+    .coverage-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+        overflow: hidden;
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .cov-hero {
+        background: linear-gradient(135deg, #e86614 0%, #f58220 100%);
+        color: white;
+        padding: 26px 28px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+    .cov-hero-label {
+        font-size: 13px;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255,255,255,0.18);
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+    }
+    .cov-hero-amount {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 1.1;
+    }
+    .cov-hero-sub {
+        font-size: 13.5px;
+        opacity: 0.95;
+        margin-top: 8px;
+        line-height: 1.55;
+    }
+
+    .cov-timeline {
+        padding: 24px 28px;
+        background: white;
+        border-bottom: 1px solid #f1f5f9;
+    }
+    .timeline-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        gap: 10px;
+    }
+    .timeline-badge {
+        background: #fef3c7;
+        color: #b45309;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 12.5px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+    .stepper {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        margin: 0 12px;
+    }
+    .stepper::before {
+        content: '';
+        position: absolute;
+        top: 14px;
+        left: 0; right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, #ffcca8, var(--primary));
+        z-index: 1;
+    }
+    .step-item {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    .step-dot {
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        background: white;
+        border: 2.5px solid var(--primary);
+        color: var(--primary);
+        font-size: 12px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .step-item.final .step-dot {
+        background: var(--primary);
+        color: white;
+        box-shadow: 0 0 0 5px var(--primary-soft);
+    }
+    .step-label {
+        font-size: 12.5px;
+        color: var(--text-muted);
+        font-weight: 500;
+    }
+    .step-item.final .step-label {
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+    /* Plan Selection Cards */
+    .plans-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+    .plan-card {
+        background: white;
+        border: 2px solid var(--border-color);
+        border-radius: var(--radius-lg);
+        padding: 20px 24px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+    }
+    .plan-card:hover:not(.disabled) {
+        border-color: #ffb88c;
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-sm);
+    }
+    .plan-card.active {
+        border-color: var(--primary);
+        background: linear-gradient(to right, #ffffff, #fff9f5);
+        box-shadow: 0 8px 24px rgba(232, 102, 20, 0.12);
+    }
+    .plan-card.disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        filter: grayscale(1);
+    }
+    .plan-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        min-width: 0;
+    }
+    .plan-radio {
+        width: 24px; height: 24px;
+        border-radius: 50%;
+        border: 2px solid #cbd5e1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transition: 0.2s;
+    }
+    .plan-card.active .plan-radio {
+        border-color: var(--primary);
+        background: var(--primary);
+    }
+    .plan-card.active .plan-radio::after {
+        content: '\f00c';
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        color: white;
+        font-size: 11px;
+    }
+    .plan-info { min-width: 0; }
+    .plan-info h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    .popular-tag {
+        font-size: 11px;
+        font-weight: 600;
+        background: var(--primary);
+        color: white;
+        padding: 2px 10px;
+        border-radius: 999px;
+    }
+    .plan-info p {
+        margin: 4px 0 0 0;
+        font-size: 13px;
+        color: var(--text-muted);
+    }
+    .plan-price {
+        text-align: right;
+        min-width: 145px;
+        flex-shrink: 0;
+    }
+    .price-row {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+    .price-num {
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.1;
+    }
+    .plan-card.active .price-num { color: var(--primary); }
+    .price-unit {
+        font-size: 12.5px;
+        color: var(--text-muted);
+        margin-top: 2px;
+    }
+    .daily-est {
+        display: inline-block;
+        margin-top: 4px;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #059669;
+        background: #ecfdf5;
+        padding: 2px 8px;
+        border-radius: 6px;
+    }
+
+    /* --- Lead Capture CTA Box --- */
+    .line-lead-box {
+        background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+        border: 1.5px solid #86efac;
+        border-radius: var(--radius-lg);
+        padding: 24px 26px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .line-lead-text { min-width: 0; }
+    .line-lead-text h4 {
+        margin: 0 0 6px 0;
+        font-size: 17.5px;
+        font-weight: 700;
+        color: #14532d;
+    }
+    .line-lead-text p {
+        margin: 0;
+        font-size: 13.5px;
+        color: #166534;
+        line-height: 1.5;
+    }
+    .btn-line-cta {
+        background: var(--secondary);
+        color: white;
+        padding: 15px 24px;
+        border-radius: 14px;
+        border: none;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15.5px;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        white-space: nowrap;
+        box-shadow: 0 8px 20px rgba(6, 199, 85, 0.3);
+        transition: all 0.25s ease;
+        flex-shrink: 0;
+    }
+    .btn-line-cta:hover {
+        background: var(--secondary-dark);
+        transform: translateY(-2px);
+    }
+
+    /* --- 5. FAQ Accordion --- */
+    .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 860px;
+        margin: 0 auto;
+    }
+    .faq-item {
+        background: white;
+        border-radius: var(--radius-md);
+        border: 1px solid var(--border-color);
+        overflow: hidden;
+    }
+    .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 18px 22px;
+        text-align: left;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15.5px;
+        font-weight: 600;
+        color: var(--text-dark);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+    }
+    .faq-question i {
+        color: var(--primary);
+        transition: transform 0.25s ease;
+        flex-shrink: 0;
+    }
+    .faq-item.open .faq-question i {
+        transform: rotate(180deg);
+    }
+    .faq-answer {
+        display: none;
+        padding: 12px 22px 18px 22px;
+        font-size: 14px;
+        color: var(--text-muted);
+        line-height: 1.65;
+        border-top: 1px dashed #f1f5f9;
+    }
+    .faq-item.open .faq-answer {
+        display: block;
+    }
+
+    /* --- Agent Profile Card --- */
+    .agent-card {
+        margin-top: 36px;
+        background: linear-gradient(145deg, #ffffff 0%, #fffaf6 100%);
+        border-radius: var(--radius-lg);
+        padding: 26px 30px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid #ffe4d1;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .agent-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary), #ff944d);
+    }
+    .agent-info-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        min-width: 0;
+    }
+    .agent-photo {
+        width: 92px; height: 92px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid white;
+        box-shadow: 0 6px 16px rgba(232, 102, 20, 0.18);
+        flex-shrink: 0;
+    }
+    .agent-role-badge {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--primary);
+        background: var(--primary-light);
+        padding: 2px 10px;
+        border-radius: 999px;
+        margin-left: 6px;
+        vertical-align: middle;
+    }
+    .agent-meta {
+        font-size: 13.5px;
+        color: var(--text-muted);
+        margin-top: 6px;
+        line-height: 1.6;
+    }
+    .agent-meta strong { color: var(--text-dark); }
+    .agent-btns {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .btn-call {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: var(--primary);
+        color: white;
+        padding: 12px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-size: 14.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+    .btn-call:hover {
+        background: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+
+    /* --- Floating Glass Sticky Bar --- */
+    .sticky-bar {
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 40px);
+        max-width: 1100px;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow: 0 12px 35px rgba(15, 23, 42, 0.14);
+        padding: 14px 24px;
+        z-index: 1000;
+        display: none;
+        border-radius: 18px;
+        border: 1px solid rgba(232, 102, 20, 0.25);
+    }
+    .sticky-bar.show {
+        display: block;
+        animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes slideUp {
+        from { transform: translate(-50%, 100px); opacity: 0; }
+        to { transform: translate(-50%, 0); opacity: 1; }
+    }
+    .sticky-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+    }
+    .sticky-left {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-width: 0;
+    }
+    .sticky-gender-avatar {
+        width: 46px; height: 46px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 19px;
+        flex-shrink: 0;
+        color: white;
+    }
+    .sticky-gender-avatar.male { background: #1e293b; border: 2px solid var(--primary); }
+    .sticky-gender-avatar.female { background: var(--primary); border: 2px solid #ffdcc4; }
+
+    .sticky-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+    }
+    .btn-home-bottom {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: #ffffff;
+        color: #374151;
+        border: 1.5px solid #d1d5db;
+        padding: 11px 16px;
+        border-radius: 12px;
+        font-family: 'Prompt', sans-serif;
+        font-size: 14.5px;
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: 0.2s;
+    }
+    .btn-home-bottom:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+        background: var(--primary-light);
+    }
+    .btn-line {
+        background: var(--secondary);
+        color: white;
+        padding: 12px 22px;
+        border-radius: 12px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+        border: none;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        box-shadow: 0 4px 14px rgba(6, 199, 85, 0.3);
+        transition: 0.2s;
+    }
+    .btn-line:hover { background: var(--secondary-dark); }
+
+    /* =========================================================
+       MOBILE & TABLET RESPONSIVE OPTIMIZATION
+       ========================================================= */
+    @media (max-width: 960px) {
+        .wrapper { padding: 0 14px; }
+        .hero-section { padding-top: 14px; }
+
+        .hero-copy-box {
+            flex-direction: column;
+            align-items: stretch;
+            padding: 22px 18px 20px;
+            gap: 16px;
+            border-radius: 20px;
+            background: linear-gradient(155deg, #0f172a 0%, #1e293b 65%, #271b16 100%);
+        }
+        .hero-wave-bg { display: none; }
+        /* มุมโค้งสีขาวรองรับโลโก้ที่ขยายใหญ่ขึ้นบนมือถือ */
+        .hero-copy-box::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            right: -12px;
+            width: 148px;
+            height: 76px;
+            background: #ffffff;
+            border-bottom-left-radius: 38px;
+            border-bottom: 4px solid var(--primary);
+            border-left: 3px solid rgba(232, 102, 20, 0.35);
+            z-index: 1;
+            box-shadow: -4px 6px 18px rgba(0, 0, 0, 0.22);
+        }
+
+        .hero-top-right-logo {
+            top: 9px;
+            right: 14px;
+        }
+        .hero-top-right-logo img {
+            height: 46px;
+        }
+
+        .hero-tag {
+            margin-right: 132px;
+            font-size: 11.5px;
+            padding: 4px 10px;
+            margin-bottom: 12px;
+        }
+        .hero-copy-box h1 {
+            font-size: 22px;
+            line-height: 1.32;
+            margin-bottom: 10px;
+        }
+        .hero-copy-box p {
+            font-size: 13.5px;
+            line-height: 1.55;
+            margin-bottom: 16px;
+        }
+        .hero-cta-group {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 8px;
+        }
+        .btn-hero-primary {
+            width: 100%;
+            padding: 12px 18px;
+            font-size: 15px;
+        }
+        .hero-micro-note {
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        .hero-highlight-stat {
+            width: 100%;
+            margin-top: 2px;
+            padding: 12px 16px;
+            border-radius: 14px;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            grid-template-rows: auto auto;
+            align-items: center;
+            text-align: left;
+            column-gap: 12px;
+            min-width: 0;
+        }
+        .hero-highlight-stat .stat-top { grid-column: 1; grid-row: 1; font-size: 12px; color: #94a3b8; }
+        .hero-highlight-stat .stat-bot { grid-column: 1; grid-row: 2; font-size: 11.5px; line-height: 1.35; }
+        .hero-highlight-stat .stat-bot br { display: none; }
+        .hero-highlight-stat .stat-big { grid-column: 2; grid-row: 1 / span 2; font-size: 23px; margin: 0; white-space: nowrap; }
+
+        .funnel-section { margin-top: 30px; }
+        .funnel-header { margin-bottom: 18px; }
+        .funnel-header .eyebrow { font-size: 11.5px; margin-bottom: 4px; }
+        .funnel-header h2 { font-size: 20px; line-height: 1.32; }
+        .funnel-header p { font-size: 13.5px; margin-top: 6px; }
+
+        .pain-grid { grid-template-columns: 1fr; gap: 12px; }
+        .pain-card {
+            padding: 16px;
+            border-radius: 16px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            border-top: 1px solid var(--border-color);
+            border-left: 4px solid #ef4444;
+        }
+        .pain-icon { width: 40px; height: 40px; border-radius: 12px; font-size: 17px; margin-bottom: 0; }
+        .pain-card h3 { font-size: 15.5px; margin-bottom: 4px; }
+        .pain-card p { font-size: 13px; line-height: 1.5; }
+
+        /* การ์ดจุดเด่นแบบหุบ-ขยายบนมือถือ */
+        .usp-wrapper-card { padding: 20px 14px; border-radius: 20px; }
+        .usp-grid { grid-template-columns: 1fr; gap: 10px; }
+        .usp-header-btn { padding: 14px 14px; gap: 11px; }
+        .usp-icon { width: 38px; height: 38px; font-size: 16px; border-radius: 10px; }
+        .usp-title-text { font-size: 14.5px; }
+        .usp-triangle { width: 26px; height: 26px; font-size: 12px; }
+        .usp-body { padding: 0 14px 14px 63px; font-size: 13px; line-height: 1.55; }
+
+        .calc-container { grid-template-columns: 1fr; gap: 18px; }
+        .card { padding: 20px 16px; border-radius: 18px; }
+        .section-title { font-size: 17px; margin-bottom: 14px; flex-wrap: wrap; }
+        .cov-hero { padding: 20px 18px; }
+        .cov-hero-amount { font-size: 30px; }
+        .cov-hero-sub { font-size: 12.5px; }
+        .cov-timeline { padding: 18px 16px; }
+        .timeline-header { flex-wrap: wrap; font-size: 13px; }
+        .stepper { margin: 0 4px; }
+        .step-label { font-size: 11px; }
+
+        .plan-card { padding: 16px; border-radius: 16px; align-items: flex-start; }
+        .plan-left { gap: 12px; }
+        .plan-info h3 { font-size: 16px; }
+        .plan-info p { font-size: 12px; }
+        .plan-price { min-width: auto; padding-left: 0; }
+        .price-num { font-size: 22px; }
+
+        .line-lead-box {
+            flex-direction: column;
+            align-items: stretch;
+            text-align: center;
+            padding: 20px 16px;
+            gap: 14px;
+        }
+        .line-lead-text h4 { font-size: 16px; }
+        .line-lead-text p { font-size: 13px; }
+        .btn-line-cta { width: 100%; padding: 13px 18px; font-size: 15px; }
+
+        .faq-question { padding: 15px 16px; font-size: 14.5px; }
+        .faq-answer { padding: 10px 16px 15px; font-size: 13px; }
+
+        .agent-card {
+            flex-direction: column;
+            align-items: stretch;
+            padding: 20px 16px;
+            margin-top: 24px;
+        }
+        .agent-info-wrapper { gap: 14px; }
+        .agent-photo { width: 72px; height: 72px; }
+        .agent-btns { flex-direction: column; }
+        .btn-call { width: 100%; }
+
+        .sticky-bar {
+            bottom: 0;
+            width: 100%;
+            border-radius: 16px 16px 0 0;
+            padding: 10px 12px;
+        }
+        .sticky-gender-avatar { display: none; }
+        .btn-home-bottom { padding: 9px 11px; font-size: 13px; }
+        .btn-line { padding: 10px 14px; font-size: 13.5px; }
+    }
+
+    @media (max-width: 520px) {
+        .plan-card {
+            flex-direction: column;
+            gap: 10px;
+        }
+        .plan-price {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 10px;
+            padding-left: 36px;
+            border-top: 1px dashed #e2e8f0;
+            text-align: left;
+        }
+        .price-row { justify-content: flex-start; }
+        .daily-est { margin-top: 0; }
+    }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-copy-box">
+            <svg class="hero-wave-bg" viewBox="0 0 1140 340" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="darkWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0f172a"/>
+                        <stop offset="55%" stop-color="#1e293b"/>
+                        <stop offset="100%" stop-color="#172033"/>
+                    </linearGradient>
+                    <linearGradient id="orangeRibbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#e86614" stop-opacity="0.1"/>
+                        <stop offset="50%" stop-color="#ff8c42" stop-opacity="0.45"/>
+                        <stop offset="100%" stop-color="#e86614" stop-opacity="0.85"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- ริบบิ้นสีส้มพริ้วไหว -->
+                <path d="M 0,0 L 920,0 C 970,75 1025,102 1140,94 L 1140,340 L 0,340 Z" fill="url(#orangeRibbonGrad)"/>
+                <path d="M 760,340 C 850,210 980,165 1140,185 L 1140,340 Z" fill="#e86614" fill-opacity="0.14"/>
+
+                <!-- คลื่นพื้นเข้มหลัก เปิดมุมบนขวาให้โลโก้ขนาด 55px -->
+                <path d="M 0,0 L 898,0 C 950,86 1010,116 1140,108 L 1140,340 L 0,340 Z" fill="url(#darkWaveGrad)"/>
+
+                <!-- เส้นแสงพริ้วไหวเพิ่มมิติภายใน -->
+                <path d="M -20,275 C 260,180 540,320 840,210 C 970,162 1065,165 1160,185" fill="none" stroke="rgba(255, 148, 77, 0.22)" stroke-width="2.5"/>
+                <path d="M -20,305 C 300,220 570,345 875,240 C 990,200 1075,205 1160,225" fill="none" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
+            </svg>
+
+            <!-- โลโก้มุมบนขวา (55px) -->
+            <div class="hero-top-right-logo">
+                <img src="logo-fwd-webp.webp" alt="FWD ประกันชีวิต" onerror="this.src='logo.png'">
+            </div>
+
+            <div class="hero-left-content">
+                <div class="hero-tag"><i class="fa-solid fa-shield-heart"></i> FWD บิ๊ก ทรี (Big 3) คุ้มครอง 3 โรคร้าย</div>
+                <h1>เจาะลึก 3 โรคร้ายยอดฮิต<br><span>รับเงินก้อนสูงสุด 2,000,000 บ.</span></h1>
+                <p>คุ้มครองครอบคลุม <strong>มะเร็ง • หัวใจและหลอดเลือด • สมองและระบบประสาท</strong> รับเงินก้อนเต็มจำนวนเมื่อวินิจฉัย เบี้ยคงที่ตลอด 5 ปี ไม่ปรับเพิ่มตามอายุ</p>
+                <div class="hero-cta-group">
+                    <a href="#calculator-section" class="btn-hero-primary">
+                        <i class="fa-solid fa-calculator"></i> เช็กเบี้ยของคุณใน 10 วินาที
+                    </a>
+                    <span class="hero-micro-note"><i class="fa-solid fa-circle-check"></i> ไม่ต้องตรวจสุขภาพ รู้ผลเบี้ยทันที</span>
+                </div>
+            </div>
+
+            <div class="hero-highlight-stat">
+                <div class="stat-top">เบี้ยประกันเริ่มต้นเพียง</div>
+                <div class="stat-big">วันละ ~3 บ.*</div>
+                <div class="stat-bot">แผนคุ้มครอง 500,000 บาท<br>(เพศชาย อายุ 20 ปี รายปี 1,048 บ.)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PAIN POINTS (ทำไมต้องวางแผนรับมือ 3 กลุ่มโรคร้ายนี้?) -->
+    <section class="funnel-section" id="why-big3-section">
+        <div class="funnel-header">
+            <span class="eyebrow">3 กลุ่มโรคที่คร่าชีวิตคนไทยสูงสุด</span>
+            <h2>ทำไมต้องมี <span>เงินก้อนสำรอง</span> สำหรับ 3 โรคร้ายนี้?</h2>
+            <p>สถิติชี้ชัดว่า "มะเร็ง-หัวใจ-สมอง" คือสาเหตุการเจ็บป่วยรุนแรงอันดับต้นๆ ที่กระทบทั้งสุขภาพและการเงินครอบครัว</p>
+        </div>
+
+        <div class="pain-grid">
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-ribbon"></i></div>
+                <div style="min-width: 0;">
+                    <h3>1. โรคมะเร็งทุกชนิด</h3>
+                    <p>ตรวจพบได้ทุกวัย ค่ารักษาสมัยใหม่ทั้งยามุ่งเป้าและภูมิคุ้มกันบำบัดมีค่าใช้จ่ายสูงหลักล้าน การมีเงินก้อนช่วยให้เลือกวิธีรักษาที่ดีที่สุดได้ทันที</p>
+                </div>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                <div style="min-width: 0;">
+                    <h3>2. กลุ่มโรคหัวใจและหลอดเลือด</h3>
+                    <p>ภัยเงียบของคนวัยทำงานที่พักผ่อนน้อยและเครียดสะสม หากเกิดภาวะกล้ามเนื้อหัวใจตายเฉียบพลัน ต้องใช้เงินก้อนเร่งด่วนในการผ่าตัดและฟื้นฟู</p>
+                </div>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-brain"></i></div>
+                <div style="min-width: 0;">
+                    <h3>3. กลุ่มโรคสมองและระบบประสาท</h3>
+                    <p>เช่น โรคหลอดเลือดสมองแตกหรืออุดตัน มักต้องใช้เวลาพักฟื้นระยะยาวและอาจไม่สามารถกลับไปทำงานได้เหมือนเดิม เงินก้อนช่วยประคองรายได้ครอบครัว</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SELLING POINTS (แบบหุบ-ขยายพร้อมสัญลักษณ์สามเหลี่ยม) -->
+    <section class="funnel-section">
+        <div class="usp-wrapper-card">
+            <div class="funnel-header" style="margin-bottom: 20px;">
+                <span class="eyebrow">จุดเด่นของแผนประกัน</span>
+                <h2>FWD Big 3 <span>คุ้มค่าอย่างไร?</span></h2>
+                <p>แตะที่หัวข้อด้านล่างเพื่อดูรายละเอียดความคุ้มครองทั้ง 4 จุดเด่น</p>
+            </div>
+
+            <div class="usp-grid">
+                <div class="usp-card open">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <div class="usp-title-text">รับเงินก้อนเต็ม 100% เมื่อวินิจฉัย</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        ครอบคลุมทั้งโรคมะเร็ง (รวมเมลาโนมาชนิดร้ายแรง), กลุ่มโรคหัวใจและหลอดเลือด และกลุ่มโรคสมองและระบบประสาท รับเงินก้อนไปบริหารเองได้ทันที
+                    </div>
+                </div>
+
+                <div class="usp-card">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-lock"></i></div>
+                        <div class="usp-title-text">เบี้ยคงที่ตลอด 5 ปี ไม่ปรับเพิ่ม</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        ชำระเบี้ยอัตราเดิมตลอดสัญญา 5 ปี ไม่ปรับขึ้นตามอายุที่เพิ่มขึ้น เลือกจ่ายได้ทั้งแบบรายปีหรือรายเดือนตามความสะดวก
+                    </div>
+                </div>
+
+                <div class="usp-card">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-notes-medical"></i></div>
+                        <div class="usp-title-text">คุ้มครองมะเร็งผิวหนังอื่นๆ + ชีวิต</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        รับเพิ่ม 50,000 บาท กรณีมะเร็งผิวหนังอื่นๆ (ที่ไม่ใช่เมลาโนมาชนิดร้ายแรง) โดยความคุ้มครองหลักยังคงอยู่ และคุ้มครองชีวิต 50,000 บาท
+                    </div>
+                </div>
+
+                <div class="usp-card">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <div class="usp-title-text">ไม่ต้องตรวจสุขภาพ + ลดหย่อนภาษีได้</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        สมัครง่ายเพียงตอบคำถามสุขภาพตามความเป็นจริง และนำเบี้ยประกันบางส่วนไปหักลดหย่อนภาษีเงินได้บุคคลธรรมดาตามหลักเกณฑ์กรมสรรพากร
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE CALCULATOR & LINE LEAD CAPTURE -->
+    <section class="funnel-section" id="calculator-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำนวณเบี้ยเบื้องต้น</span>
+            <h2>เช็กเบี้ยประกัน <span>FWD Big 3</span> ของคุณ</h2>
+            <p>เลือกเพศ อายุ และวงเงินคุ้มครองที่ต้องการ แล้วกดรับตารางสรุปผลประโยชน์ 5 ปีทาง LINE ได้ฟรี</p>
+        </div>
+
+        <div class="calc-container">
+            <!-- Left Panel -->
+            <div class="left-panel">
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon-badge"><i class="fa-solid fa-sliders"></i></span>
+                        ระบุข้อมูลผู้เอาประกัน
+                    </h2>
+                    
+                    <div class="form-group">
+                        <label>เพศผู้เอาประกัน</label>
+                        <div class="btn-group">
+                            <button class="btn-opt active" id="m-btn" onclick="setGender('male')"><i class="fa-solid fa-person" style="font-size: 18px;"></i> ชาย</button>
+                            <button class="btn-opt" id="f-btn" onclick="setGender('female')"><i class="fa-solid fa-person-dress" style="font-size: 18px;"></i> หญิง</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>อายุรับประกัน (20 - 60 ปี)</label>
+                        <div class="age-dob-box">
+                            <div class="age-top-row">
+                                <span style="font-size: 14px; color: var(--text-muted); white-space: nowrap;">ระบุอายุ:</span>
+                                <input type="number" id="age-input" value="30" min="20" max="60" oninput="handleManualAge()" style="text-align: center; font-weight: 700; font-size: 17px;">
+                                <span style="font-size: 14px; color: var(--text-muted);">ปี</span>
+                            </div>
+                            
+                            <div class="age-divider">หรือระบุวันเดือนปีเกิด (แม่นยำกว่า)</div>
+
+                            <div>
+                                <div style="display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; gap: 6px;">
+                                    <select id="dob-day" style="padding: 10px 6px; cursor: pointer;" onchange="calculateAgeFromDOB()">
+                                        <option value="">วัน</option>
+                                    </select>
+                                    <select id="dob-month" style="padding: 10px 6px; cursor: pointer;" onchange="calculateAgeFromDOB()">
+                                        <option value="">เดือน</option>
+                                        <option value="1">ม.ค.</option><option value="2">ก.พ.</option>
+                                        <option value="3">มี.ค.</option><option value="4">เม.ย.</option>
+                                        <option value="5">พ.ค.</option><option value="6">มิ.ย.</option>
+                                        <option value="7">ก.ค.</option><option value="8">ส.ค.</option>
+                                        <option value="9">ก.ย.</option><option value="10">ต.ค.</option>
+                                        <option value="11">พ.ย.</option><option value="12">ธ.ค.</option>
+                                    </select>
+                                    <select id="dob-year" style="padding: 10px 6px; cursor: pointer;" onchange="calculateAgeFromDOB()">
+                                        <option value="">พ.ศ.</option>
+                                    </select>
+                                </div>
+                                <div id="exact-age-display" style="font-size: 13px; color: var(--primary); margin-top: 8px; font-weight: 500; text-align: center;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="sum-box">
+                            <div class="sum-header">
+                                <label style="margin: 0; color: var(--text-dark);">แผนความคุ้มครอง</label>
+                                <div class="sum-amount"><span id="sum-display-text">1,000,000</span> <span style="font-size: 14px; font-weight: 500;">บาท</span></div>
+                            </div>
+                            <div class="quick-sums">
+                                <button id="q-500000" onclick="selectPlan(500000)">5 แสน</button>
+                                <button id="q-1000000" class="active" onclick="selectPlan(1000000)">1 ล้าน</button>
+                                <button id="q-2000000" onclick="selectPlan(2000000)">2 ล้าน</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>งวดการชำระเบี้ย</label>
+                        <div class="btn-group">
+                            <button class="btn-opt active" id="p-year" onclick="setPeriod('year')">รายปี</button>
+                            <button class="btn-opt" id="p-month" onclick="setPeriod('month')">รายเดือน</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Benefits Card -->
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon-badge"><i class="fa-solid fa-shield-halved"></i></span>
+                        สรุปสิทธิประโยชน์แผนที่เลือก
+                    </h2>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-ribbon"></i></div>
+                            <div class="benefit-text">
+                                <strong>โรคมะเร็งทุกชนิด</strong>
+                                <span>รวมมะเร็งผิวหนังเมลาโนมาชนิดร้ายแรง</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum">1,000,000</span></div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                            <div class="benefit-text">
+                                <strong>กลุ่มโรคหัวใจและหลอดเลือด</strong>
+                                <span>รับเงินก้อนเต็มจำนวนเมื่อวินิจฉัย</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum">1,000,000</span></div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-brain"></i></div>
+                            <div class="benefit-text">
+                                <strong>กลุ่มโรคสมองและระบบประสาท</strong>
+                                <span>รับเงินก้อนเต็มจำนวนเมื่อวินิจฉัย</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum">1,000,000</span></div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-notes-medical"></i></div>
+                            <div class="benefit-text">
+                                <strong>มะเร็งผิวหนังอื่นๆ & ชีวิต</strong>
+                                <span>ผิวหนังอื่นๆ 50,000 บ. | เสียชีวิต 50,000 บ.</span>
+                            </div>
+                            <div class="benefit-val">50,000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div class="right-panel">
+                <div class="coverage-card">
+                    <div class="cov-hero">
+                        <div>
+                            <div class="cov-hero-label"><i class="fa-solid fa-shield"></i> คุ้มครอง 3 กลุ่มโรคร้ายแรง</div>
+                            <div class="cov-hero-amount"><span class="dynamic-sum">1,000,000</span> <span style="font-size: 20px; font-weight: 500;">บาท</span></div>
+                            <div class="cov-hero-sub">
+                                1) โรคมะเร็ง (รวมเมลาโนมาชนิดร้ายแรง) &nbsp;•&nbsp; 2) กลุ่มโรคหัวใจและหลอดเลือด &nbsp;•&nbsp; 3) กลุ่มโรคสมองและระบบประสาท<br>
+                                รับเงินก้อน 100% ของแผนที่เลือก เมื่อได้รับการวินิจฉัย (Plan Code: T25A)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cov-timeline">
+                        <div class="timeline-header">
+                            <span>ระยะเวลาชำระเบี้ยและคุ้มครอง 5 ปี</span>
+                            <span class="timeline-badge"><i class="fa-solid fa-lock"></i> เบี้ยคงที่ตลอด 5 ปี</span>
+                        </div>
+                        <div class="stepper">
+                            <div class="step-item"><div class="step-dot">1</div><div class="step-label">ปีที่ 1</div></div>
+                            <div class="step-item"><div class="step-dot">2</div><div class="step-label">ปีที่ 2</div></div>
+                            <div class="step-item"><div class="step-dot">3</div><div class="step-label">ปีที่ 3</div></div>
+                            <div class="step-item"><div class="step-dot">4</div><div class="step-label">ปีที่ 4</div></div>
+                            <div class="step-item final"><div class="step-dot">5</div><div class="step-label">ครบปีที่ 5</div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="section-title" style="margin-bottom: 14px;">
+                        <span class="icon-badge"><i class="fa-solid fa-layer-group"></i></span>
+                        เปรียบเทียบเบี้ยทั้ง 3 แผน
+                        <span id="plan-gender-pill" class="gender-badge male" style="margin-left: auto;"><i class="fa-solid fa-person"></i> เบี้ยเพศชาย</span>
+                    </h2>
+                    
+                    <div id="plans-list" class="plans-grid">
+                        <div class="plan-card" id="card-500000" onclick="selectPlan(500000)">
+                            <div class="plan-left">
+                                <div class="plan-radio"></div>
+                                <div class="plan-info">
+                                    <h3>แผน 500,000 บาท</h3>
+                                    <p>คุ้มครอง 3 กลุ่มโรคร้ายแรง 500,000 บ. | ผิวหนังอื่นๆ 50,000 บ. | ชีวิต 50,000 บ.</p>
+                                </div>
+                            </div>
+                            <div class="plan-price">
+                                <div class="price-row">
+                                    <span class="plan-g-icon gender-badge male"><i class="fa-solid fa-person"></i></span>
+                                    <div class="price-num" id="price-500000">-</div>
+                                </div>
+                                <div class="price-unit" id="unit-500000">บาท/ปี</div>
+                                <div class="daily-est" id="daily-500000">เฉลี่ยวันละ - บ.</div>
+                            </div>
+                        </div>
+
+                        <div class="plan-card active" id="card-1000000" onclick="selectPlan(1000000)">
+                            <div class="plan-left">
+                                <div class="plan-radio"></div>
+                                <div class="plan-info">
+                                    <h3>แผน 1,000,000 บาท <span class="popular-tag">ยอดนิยม</span></h3>
+                                    <p>คุ้มครอง 3 กลุ่มโรคร้ายแรง 1,000,000 บ. | ผิวหนังอื่นๆ 50,000 บ. | ชีวิต 50,000 บ.</p>
+                                </div>
+                            </div>
+                            <div class="plan-price">
+                                <div class="price-row">
+                                    <span class="plan-g-icon gender-badge male"><i class="fa-solid fa-person"></i></span>
+                                    <div class="price-num" id="price-1000000">-</div>
+                                </div>
+                                <div class="price-unit" id="unit-1000000">บาท/ปี</div>
+                                <div class="daily-est" id="daily-1000000">เฉลี่ยวันละ - บ.</div>
+                            </div>
+                        </div>
+
+                        <div class="plan-card" id="card-2000000" onclick="selectPlan(2000000)">
+                            <div class="plan-left">
+                                <div class="plan-radio"></div>
+                                <div class="plan-info">
+                                    <h3>แผน 2,000,000 บาท</h3>
+                                    <p>คุ้มครองสูงสุด 3 กลุ่มโรคร้ายแรง 2,000,000 บ. | ผิวหนังอื่นๆ 50,000 บ. | ชีวิต 50,000 บ.</p>
+                                </div>
+                            </div>
+                            <div class="plan-price">
+                                <div class="price-row">
+                                    <span class="plan-g-icon gender-badge male"><i class="fa-solid fa-person"></i></span>
+                                    <div class="price-num" id="price-2000000">-</div>
+                                </div>
+                                <div class="price-unit" id="unit-2000000">บาท/ปี</div>
+                                <div class="daily-est" id="daily-2000000">เฉลี่ยวันละ - บ.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lead Capture Box -->
+                <div class="line-lead-box">
+                    <div class="line-lead-text">
+                        <h4><i class="fa-solid fa-file-shield"></i> รับตารางสรุปผลประโยชน์ 5 ปี และเช็กเงื่อนไขความคุ้มครอง</h4>
+                        <p>กดส่งข้อมูลแผนที่คุณเลือกให้ผู้จัดการขายสรุปใบเสนอราคาฉบับเต็มพร้อมรายละเอียดโรคที่คุ้มครองทาง LINE</p>
+                    </div>
+                    <button onclick="sendToLine()" class="btn-line-cta">
+                        <i class="fab fa-line" style="font-size: 24px;"></i> รับใบเสนอราคาทาง LINE
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FAQ SECTION -->
+    <section class="funnel-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำถามที่พบบ่อย</span>
+            <h2>ข้อสงสัยเกี่ยวกับ FWD Big 3</h2>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    1. FWD Big 3 แตกต่างจากแผน FWD Easy Cancer อย่างไร?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    แผน FWD Easy Cancer จะเน้นคุ้มครองเฉพาะโรคมะเร็ง แต่แผน <strong>FWD Big 3</strong> จะขยายความคุ้มครองเพิ่มอีก 2 กลุ่มโรคร้ายแรงสำคัญคือ <strong>กลุ่มโรคเกี่ยวกับหัวใจและหลอดเลือด</strong> และ <strong>กลุ่มโรคเกี่ยวกับสมองและระบบประสาท</strong> รวมเป็น 3 กลุ่มโรคในกรมธรรม์เดียวครับ
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    2. ต้องตรวจสุขภาพก่อนทำประกันหรือไม่ และมีระยะเวลารอคอยกี่วัน?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    ไม่ต้องตรวจสุขภาพครับ เพียงตอบคำถามสุขภาพตามความเป็นจริงในใบคำขอเอาประกันภัย (รับประกันเฉพาะขั้นอาชีพ 1-2 และพิจารณารับประกันแบบมาตรฐานเท่านั้น) โดยมีความคุ้มครองหลังพ้นระยะเวลารอคอย 90 วันนับจากวันเริ่มสัญญา
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    3. เบี้ยประกันจะปรับเพิ่มขึ้นทุกปีตามอายุหรือไม่?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    ไม่ปรับเพิ่มครับ ชำระเบี้ยคงที่เท่าเดิมตลอดระยะเวลาเอาประกันภัย 5 ปีตามอายุแรกเข้าของท่าน
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    4. หากเคลมเงินก้อน 1 ใน 3 กลุ่มโรคร้ายแรงแล้ว กรมธรรม์จะเป็นอย่างไร?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    เมื่อบริษัทจ่ายผลประโยชน์กรณีเสียชีวิต หรือโรคมะเร็ง (รวมเมลาโนมาชนิดร้ายแรง) หรือกลุ่มโรคหัวใจและหลอดเลือด หรือกลุ่มโรคสมองและระบบประสาท อย่างใดอย่างหนึ่งเต็มจำนวนแล้ว กรมธรรม์จะสิ้นผลบังคับทันที (ยกเว้นกรณีเคลมมะเร็งผิวหนังอื่นๆ 50,000 บาท ความคุ้มครองหลักยังคงอยู่ต่อ)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENT PROFILE CARD -->
+    <div class="agent-card">
+        <div class="agent-info-wrapper">
+            <img src="agent.jpg" alt="นฤมล คำใบ" class="agent-photo" onerror="this.src='agent.png'">
+            <div style="min-width: 0;">
+                <div style="font-size: 12px; color: var(--text-muted); font-weight: 500;">ที่ปรึกษาประกันชีวิต</div>
+                <div style="font-size: 20px; font-weight: 700; color: var(--text-dark); line-height: 1.3;">
+                    นฤมล คำใบ <span style="font-weight: 400; font-size: 16px; color: var(--text-muted);">(ต๋อย)</span>
+                    <span class="agent-role-badge">ผู้จัดการขาย FWD</span>
+                </div>
+                <div class="agent-meta">
+                    ใบอนุญาต: <strong>6901010926</strong> &nbsp;•&nbsp;
+                    ประสบการณ์ <strong id="exp-years">0</strong> ปี <strong id="exp-months">0</strong> เดือน
+                </div>
+            </div>
+        </div>
+        <div class="agent-btns">
+            <a href="tel:0869017235" class="btn-call">
+                <i class="fa-solid fa-phone"></i> โทร 086-901-7235
+            </a>
+            <button onclick="sendToLine()" class="btn-line" style="padding: 12px 20px;">
+                <i class="fab fa-line" style="font-size: 20px;"></i> แชท LINE ปรึกษาฟรี
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Floating Sticky Bar -->
+<div class="sticky-bar" id="sticky-bar">
+    <div class="sticky-content">
+        <div class="sticky-left">
+            <div id="stk-gender-avatar" class="sticky-gender-avatar male">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div style="min-width: 0;">
+                <div style="font-size: 13px; color: var(--text-muted); font-weight: 500;">
+                    FWD Big 3 แผน <span id="stk-plan" style="color: var(--text-dark); font-weight: 600;">1,000,000</span> • <span id="stk-gender-text">ชาย</span> • <span id="stk-period">รายปี</span>
+                </div>
+                <div style="font-size: 23px; font-weight: 700; color: var(--primary); line-height: 1.15;">
+                    <span id="stk-price">0</span> <span style="font-size: 14px; font-weight: 500; color: var(--text-muted);">บาท</span>
+                </div>
+            </div>
+        </div>
+        <div class="sticky-actions">
+            <a href="/" id="bottom-home-btn" class="btn-home-bottom"><i class="fa-solid fa-house"></i> หน้าหลัก</a>
+            <button class="btn-line" onclick="sendToLine()">
+                <i class="fab fa-line" style="font-size: 21px;"></i> รับตารางทาง LINE
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ตั้งค่าลิงก์ปุ่มหน้าหลักให้ตรงกับรหัสตัวแทนใน URL อัตโนมัติ
+    (function() {
+        const params = new URLSearchParams(window.location.search);
+        let agent = params.get("agent");
+        if (!agent && document.referrer) {
+            try { agent = new URL(document.referrer).searchParams.get("agent"); } catch (e) {}
+        }
+        if (agent) {
+            localStorage.setItem("fwd_active_agent", agent);
+        } else {
+            agent = localStorage.getItem("fwd_active_agent") || "";
+        }
+        const homeBtn = document.getElementById("bottom-home-btn");
+        if (homeBtn) {
+            homeBtn.href = agent
+                ? `${window.location.origin}/?agent=${encodeURIComponent(agent)}`
+                : `${window.location.origin}/`;
+        }
+    })();
+
+    // ตารางเบี้ยประกันภัยรายปี FWD Big 3 ตามประกาศ ปธ.67/2566
+    const big3Rates = {
+        500000: {
+            20:{m:1048,f:1460}, 21:{m:1102,f:1549}, 22:{m:1156,f:1644}, 23:{m:1218,f:1748}, 24:{m:1300,f:1850},
+            25:{m:1400,f:1953}, 26:{m:1524,f:2068}, 27:{m:1677,f:2194}, 28:{m:1856,f:2317}, 29:{m:2080,f:2458},
+            30:{m:2354,f:2623}, 31:{m:2548,f:2765}, 32:{m:2837,f:2882}, 33:{m:3141,f:2995}, 34:{m:3396,f:3106},
+            35:{m:3679,f:3183}, 36:{m:3987,f:3266}, 37:{m:4406,f:3350}, 38:{m:4895,f:3444}, 39:{m:5539,f:3546},
+            40:{m:6245,f:3791}, 41:{m:7020,f:4192}, 42:{m:7881,f:4794}, 43:{m:8838,f:5622}, 44:{m:9895,f:6628},
+            45:{m:10887,f:7708}, 46:{m:11818,f:8644}, 47:{m:12793,f:9594}, 48:{m:13813,f:10523}, 49:{m:14816,f:11469},
+            50:{m:16017,f:12432}, 51:{m:17433,f:13676}, 52:{m:18903,f:14995}, 53:{m:20424,f:16399}, 54:{m:22043,f:17842},
+            55:{m:23760,f:19328}, 56:{m:25568,f:20846}, 57:{m:27531,f:22410}, 58:{m:29671,f:24020}, 59:{m:31844,f:25795},
+            60:{m:34053,f:27751}
+        },
+        1000000: {
+            20:{m:1851,f:2755}, 21:{m:1956,f:2932}, 22:{m:2062,f:3122}, 23:{m:2184,f:3329}, 24:{m:2346,f:3532},
+            25:{m:2545,f:3736}, 26:{m:2790,f:3965}, 27:{m:3094,f:4216}, 28:{m:3448,f:4461}, 29:{m:3893,f:4741},
+            30:{m:4435,f:5069}, 31:{m:4830,f:5352}, 32:{m:5402,f:5583}, 33:{m:6002,f:5806}, 34:{m:6504,f:6025},
+            35:{m:7060,f:6174}, 36:{m:7667,f:6335}, 37:{m:8494,f:6499}, 38:{m:9461,f:6680}, 39:{m:10735,f:6878},
+            40:{m:12135,f:7361}, 41:{m:13668,f:8154}, 42:{m:15374,f:9350}, 43:{m:17270,f:10996}, 44:{m:19362,f:12998},
+            45:{m:21324,f:15148}, 46:{m:23161,f:17009}, 47:{m:25084,f:18894}, 48:{m:27096,f:20738}, 49:{m:29070,f:22613},
+            50:{m:31438,f:24521}, 51:{m:34234,f:26989}, 52:{m:37134,f:29603}, 53:{m:40130,f:32383}, 54:{m:43320,f:35238},
+            55:{m:46700,f:38175}, 56:{m:50252,f:41173}, 57:{m:54109,f:44256}, 58:{m:58308,f:47427}, 59:{m:62566,f:50920},
+            60:{m:66881,f:54769}
+        },
+        2000000: {
+            20:{m:3457,f:5346}, 21:{m:3664,f:5698}, 22:{m:3874,f:6077}, 23:{m:4116,f:6490}, 24:{m:4438,f:6895},
+            25:{m:4835,f:7302}, 26:{m:5323,f:7759}, 27:{m:5928,f:8260}, 28:{m:6633,f:8749}, 29:{m:7518,f:9307},
+            30:{m:8597,f:9962}, 31:{m:9395,f:10526}, 32:{m:10532,f:10985}, 33:{m:11723,f:11428}, 34:{m:12720,f:11862},
+            35:{m:13823,f:12156}, 36:{m:15028,f:12474}, 37:{m:16671,f:12796}, 38:{m:18592,f:13152}, 39:{m:21128,f:13542},
+            40:{m:23914,f:14501}, 41:{m:26965,f:16079}, 42:{m:30361,f:18462}, 43:{m:34132,f:21745}, 44:{m:38296,f:25739},
+            45:{m:42197,f:30028}, 46:{m:45847,f:33738}, 47:{m:49666,f:37495}, 48:{m:53662,f:41168}, 49:{m:57577,f:44902},
+            50:{m:62281,f:48699}, 51:{m:67835,f:53614}, 52:{m:73595,f:58818}, 53:{m:79544,f:64351}, 54:{m:85873,f:70030},
+            55:{m:92578,f:75870}, 56:{m:99621,f:81827}, 57:{m:107265,f:87949}, 58:{m:115583,f:94241}, 59:{m:124008,f:101171},
+            60:{m:132538,f:108804}
+        }
+    };
+
+    let currentGender = 'male';
+    let currentPlan = 1000000;
+    let currentPeriod = 'year';
+
+    function formatNum(n) { return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+    function toggleUsp(btn) {
+        btn.parentElement.classList.toggle('open');
+    }
+
+    function toggleFaq(btn) {
+        btn.parentElement.classList.toggle('open');
+    }
+
+    function updateGenderIcons() {
+        const isMale = currentGender === 'male';
+        const iconClass = isMale ? 'fa-solid fa-person' : 'fa-solid fa-person-dress';
+        const genderClass = isMale ? 'male' : 'female';
+        const genderText = isMale ? 'ชาย' : 'หญิง';
+
+        const pill = document.getElementById('plan-gender-pill');
+        if (pill) {
+            pill.className = `gender-badge ${genderClass}`;
+            pill.innerHTML = `<i class="${iconClass}"></i> เบี้ยเพศ${genderText}`;
+        }
+
+        document.querySelectorAll('.plan-g-icon').forEach(el => {
+            el.className = `plan-g-icon gender-badge ${genderClass}`;
+            el.innerHTML = `<i class="${iconClass}"></i>`;
+        });
+
+        const stkAvatar = document.getElementById('stk-gender-avatar');
+        if (stkAvatar) {
+            stkAvatar.className = `sticky-gender-avatar ${genderClass}`;
+            stkAvatar.innerHTML = isMale
+                ? `<i class="fa-solid fa-user-tie"></i>`
+                : `<i class="fa-solid fa-person-dress" style="font-size: 21px;"></i>`;
+        }
+        const stkGenderText = document.getElementById('stk-gender-text');
+        if (stkGenderText) stkGenderText.innerText = genderText;
+    }
+
+    function setGender(g) {
+        currentGender = g;
+        document.getElementById('m-btn').classList.toggle('active', g === 'male');
+        document.getElementById('f-btn').classList.toggle('active', g === 'female');
+        updateGenderIcons();
+        calculate();
+    }
+
+    function setPeriod(p) {
+        currentPeriod = p;
+        document.getElementById('p-year').classList.toggle('active', p === 'year');
+        document.getElementById('p-month').classList.toggle('active', p === 'month');
+        calculate();
+    }
+
+    function selectPlan(p) {
+        if(document.getElementById(`card-${p}`).classList.contains('disabled')) return;
+        currentPlan = p;
+        document.getElementById('sum-display-text').innerText = formatNum(p);
+        
+        document.querySelectorAll('.plan-card').forEach(c => c.classList.remove('active'));
+        document.getElementById(`card-${p}`).classList.add('active');
+
+        document.querySelectorAll('.quick-sums button').forEach(b => b.classList.remove('active'));
+        document.getElementById(`q-${p}`).classList.add('active');
+
+        calculate();
+    }
+
+    function calculate() {
+        const ageInput = document.getElementById('age-input');
+        let age = parseInt(ageInput.value);
+        
+        document.querySelectorAll('.dynamic-sum').forEach(el => el.innerText = formatNum(currentPlan));
+
+        const plans = [500000, 1000000, 2000000];
+        let periodText = currentPeriod === 'year' ? 'บาท/ปี' : 'บาท/เดือน';
+        let multiplier = currentPeriod === 'year' ? 1 : 0.09;
+
+        plans.forEach(p => {
+            const card = document.getElementById(`card-${p}`);
+            const priceEl = document.getElementById(`price-${p}`);
+            const unitEl = document.getElementById(`unit-${p}`);
+            const dailyEl = document.getElementById(`daily-${p}`);
+
+            if (isNaN(age) || age < 20 || age > 60) {
+                card.classList.add('disabled');
+                priceEl.innerText = "ไม่รองรับ";
+                unitEl.innerText = "(อายุ 20-60 ปี)";
+                dailyEl.innerText = "ระบุอายุ 20-60 ปี";
+                if (p === currentPlan) {
+                    document.getElementById('stk-price').innerText = "-";
+                }
+            } else {
+                card.classList.remove('disabled');
+                const annualPremium = big3Rates[p][age][currentGender === 'male' ? 'm' : 'f'];
+                const finalPremium = Math.ceil(annualPremium * multiplier);
+                const perDay = (annualPremium / 365).toFixed(1);
+
+                priceEl.innerText = formatNum(finalPremium);
+                unitEl.innerText = periodText;
+                dailyEl.innerText = `เฉลี่ยวันละ ${perDay} บ.`;
+
+                if (p === currentPlan) {
+                    document.getElementById('stk-price').innerText = formatNum(finalPremium);
+                    document.getElementById('stk-plan').innerText = formatNum(p);
+                    document.getElementById('stk-period').innerText = currentPeriod === 'year' ? 'รายปี' : 'รายเดือน';
+                }
+            }
+        });
+    }
+
+    function sendToLine() {
+        const age = document.getElementById('age-input').value;
+        const price = document.getElementById('stk-price').innerText;
+        const exactAge = document.getElementById('exact-age-display').innerText;
+        const ageDetail = exactAge ? `${age} ปี ${exactAge}` : `${age} ปี`;
+        
+        const msg = `สวัสดีค่ะ สนใจรับตารางผลประโยชน์ FWD Big 3\n• แผนความคุ้มครอง: ${formatNum(currentPlan)} บาท\n• เพศ: ${currentGender==='male'?'ชาย':'หญิง'}\n• อายุ: ${ageDetail}\n• งวดชำระ: ${document.getElementById('stk-period').innerText}\n• เบี้ยเบื้องต้น: ${price} บาท\nรบกวนส่งตารางสรุป 5 ปี และรายละเอียด 3 กลุ่มโรคให้หน่อยค่ะ`;
+        window.open("https://line.me/R/oaMessage/@toifwd/?" + encodeURIComponent(msg), '_blank');
+    }
+
+    window.addEventListener('scroll', () => {
+        const stickyBar = document.getElementById('sticky-bar');
+        stickyBar.classList.toggle('show', window.scrollY > 350);
+    });
+
+    function calculateExperience() {
+        const startDate = new Date(2006, 5, 28); 
+        const today = new Date();
+        let years = today.getFullYear() - startDate.getFullYear();
+        let months = today.getMonth() - startDate.getMonth();
+        let days = today.getDate() - startDate.getDate();
+        
+        if (days < 0) {
+            months--;
+            const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+            days += prevMonth.getDate();
+        }
+        if (months < 0) { years--; months += 12; }
+        
+        const expY = document.getElementById('exp-years');
+        const expM = document.getElementById('exp-months');
+        if(expY && expM) {
+            expY.innerText = years; expM.innerText = months;
+        }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+        const daySelect = document.getElementById('dob-day');
+        if (daySelect && daySelect.options.length <= 1) { 
+            for(let i = 1; i <= 31; i++) daySelect.add(new Option(i, i));
+        }
+        const yearSelect = document.getElementById('dob-year');
+        if (yearSelect && yearSelect.options.length <= 1) {
+            const currentYearBE = new Date().getFullYear() + 543;
+            for(let i = currentYearBE; i >= currentYearBE - 70; i--) yearSelect.add(new Option(i, i));
+        }
+        calculateExperience();
+        updateGenderIcons();
+    });
+
+    function handleManualAge() {
+        document.getElementById('dob-day').value = ""; 
+        document.getElementById('dob-month').value = ""; 
+        document.getElementById('dob-year').value = ""; 
+        document.getElementById('exact-age-display').innerText = ""; 
+        calculate(); 
+    }
+
+    function calculateAgeFromDOB() {
+        const d = document.getElementById('dob-day').value;
+        const m = document.getElementById('dob-month').value;
+        const y = document.getElementById('dob-year').value;
+        const exactAgeDisplay = document.getElementById('exact-age-display');
+
+        if(!d || !m || !y) { exactAgeDisplay.innerText = ""; return; }
+        
+        const birthYearCE = parseInt(y) - 543;
+        const birthDate = new Date(birthYearCE, parseInt(m) - 1, parseInt(d));
+        const today = new Date();
+        
+        let years = today.getFullYear() - birthDate.getFullYear();
+        let months = today.getMonth() - birthDate.getMonth();
+        let days = today.getDate() - birthDate.getDate();
+        
+        if (days < 0) { months--; const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0); days += prevMonth.getDate(); }
+        if (months < 0) { years--; months += 12; }
+        
+        exactAgeDisplay.innerText = `(อายุ ${years} ปี ${months} เดือน ${days} วัน)`;
+        document.getElementById('age-input').value = years;
+        calculate(); 
+    }
+
+    calculate();
+</script>
+</body>
+</html>
