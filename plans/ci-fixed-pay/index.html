@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เอฟดับบลิวดี ซีไอ ฟิกซ์ เปย์ ตลอดชีพ (FWD CI Fixed Pay) รับมือ 19 โรคร้ายแรง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    :root {
+        --primary: #e86614;
+        --primary-dark: #c9520a;
+        --primary-light: #fff5ee;
+        --primary-soft: #ffe8d9;
+        --secondary: #06C755;
+        --secondary-dark: #05a847;
+        --text-dark: #1e293b;
+        --text-muted: #64748b;
+        --bg-color: #f3f5f9;
+        --card-bg: #ffffff;
+        --border-color: #e2e8f0;
+        --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+        --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.06);
+        --shadow-lg: 0 20px 40px rgba(232, 102, 20, 0.12);
+        --radius-lg: 20px;
+        --radius-md: 14px;
+        --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+        font-family: 'Prompt', sans-serif;
+        background-color: var(--bg-color);
+        margin: 0; padding: 0;
+        color: var(--text-dark);
+        padding-bottom: 120px;
+        word-break: keep-all;
+        overflow-wrap: break-word;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* --- 1. Hero Section (พื้นพริ้วไหว เปิดมุมขวาบนโปร่งรับโลโก้) --- */
+    .hero-section {
+        padding-top: 24px;
+    }
+    .hero-copy-box {
+        background: linear-gradient(135deg, #ffffff 0%, #fff7f0 100%);
+        color: white;
+        border-radius: 24px;
+        padding: 40px 38px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+        border: 1px solid rgba(232, 102, 20, 0.14);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+    }
+
+    .hero-wave-bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    .hero-top-right-logo {
+        position: absolute;
+        top: 10px;
+        right: 28px;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+    }
+    .hero-top-right-logo img {
+        height: 55px;
+        width: auto;
+        object-fit: contain;
+        display: block;
+    }
+
+    .hero-left-content {
+        position: relative;
+        z-index: 2;
+        max-width: 680px;
+    }
+
+    .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(232, 102, 20, 0.22);
+        border: 1px solid rgba(255, 140, 66, 0.45);
+        color: #ffbe94;
+        padding: 5px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 14px;
+        backdrop-filter: blur(4px);
+    }
+    .hero-copy-box h1 {
+        margin: 0 0 12px 0;
+        font-size: 29px;
+        line-height: 1.32;
+        font-weight: 700;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.18);
+    }
+    .hero-copy-box h1 span {
+        color: #ff944d;
+    }
+    .hero-copy-box p {
+        margin: 0 0 24px 0;
+        font-size: 15.5px;
+        color: #e2e8f0;
+        line-height: 1.65;
+        max-width: 630px;
+    }
+    .hero-copy-box p strong {
+        color: #ffffff;
+        font-weight: 600;
+    }
+    .hero-cta-group {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+    .btn-hero-primary {
+        background: linear-gradient(135deg, var(--primary) 0%, #f58220 100%);
+        color: white;
+        padding: 14px 26px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 8px 20px rgba(232, 102, 20, 0.35);
+        transition: all 0.25s ease;
+    }
+    .btn-hero-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 26px rgba(232, 102, 20, 0.45);
+    }
+    .hero-micro-note {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13.5px;
+        color: #86efac;
+        font-weight: 500;
+    }
+
+    .hero-highlight-stat {
+        background: rgba(15, 23, 42, 0.72);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 148, 77, 0.35);
+        border-radius: 18px;
+        padding: 20px 24px;
+        text-align: center;
+        min-width: 240px;
+        flex-shrink: 0;
+        position: relative;
+        z-index: 2;
+        margin-top: 46px;
+        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.22);
+    }
+    .hero-highlight-stat .stat-top { font-size: 13px; color: #cbd5e1; }
+    .hero-highlight-stat .stat-big { font-size: 32px; font-weight: 700; color: #ff944d; line-height: 1.2; margin: 4px 0; }
+    .hero-highlight-stat .stat-bot { font-size: 12.5px; color: #e2e8f0; line-height: 1.45; }
+
+    /* --- Section Heading --- */
+    .funnel-section {
+        margin-top: 44px;
+    }
+    .funnel-header {
+        text-align: center;
+        margin-bottom: 26px;
+    }
+    .funnel-header .eyebrow {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 6px;
+        display: block;
+    }
+    .funnel-header h2 {
+        margin: 0;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--text-dark);
+    }
+    .funnel-header h2 span {
+        color: var(--primary);
+    }
+    .funnel-header p {
+        margin: 8px auto 0;
+        font-size: 15px;
+        color: var(--text-muted);
+        max-width: 660px;
+    }
+
+    /* --- 2. Pain Points Grid --- */
+    .pain-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .pain-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        padding: 26px;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid var(--border-color);
+        border-top: 3px solid #fca5a5;
+        transition: transform 0.2s;
+    }
+    .pain-card:hover { transform: translateY(-3px); }
+    .pain-icon {
+        width: 48px; height: 48px;
+        border-radius: 14px;
+        background: #fef2f2;
+        color: #dc2626;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+    .pain-card h3 {
+        margin: 0 0 8px 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.35;
+    }
+    .pain-card p {
+        margin: 0;
+        font-size: 14px;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+
+    /* --- 3. Selling Points (USPs 2x2 Grid) --- */
+    .usp-wrapper-card {
+        background: white;
+        border-radius: 24px;
+        padding: 34px 30px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .usp-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+    .usp-card {
+        border-radius: var(--radius-lg);
+        padding: 22px 24px;
+        border: 1px solid #ffe4d1;
+        background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    .usp-icon {
+        width: 46px; height: 46px;
+        border-radius: 12px;
+        background: var(--primary);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        flex-shrink: 0;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+    .usp-card h3 {
+        margin: 0 0 6px 0;
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--text-dark);
+    }
+    .usp-card p {
+        margin: 0;
+        font-size: 13.8px;
+        color: var(--text-muted);
+        line-height: 1.55;
+    }
+
+    /* --- 4. Calculator & Coverage Layout --- */
+    .calc-container {
+        display: grid;
+        grid-template-columns: 410px 1fr;
+        gap: 28px;
+        align-items: stretch;
+    }
+
+    .left-panel, .right-panel {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .card {
+        background: var(--card-bg);
+        border-radius: var(--radius-lg);
+        padding: 26px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    .section-title {
+        font-size: 19px;
+        font-weight: 700;
+        margin: 0 0 18px 0;
+        color: var(--text-dark);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .section-title .icon-badge {
+        width: 36px; height: 36px;
+        border-radius: 10px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+    }
+
+    /* Form Controls */
+    .form-group { margin-bottom: 20px; }
+    .form-group:last-child { margin-bottom: 0; }
+    .form-group label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+    }
+
+    .btn-group {
+        display: flex;
+        background: #f1f5f9;
+        padding: 4px;
+        border-radius: var(--radius-md);
+        gap: 4px;
+    }
+    .btn-opt {
+        flex: 1;
+        padding: 11px 10px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        font-size: 14.5px;
+        font-weight: 500;
+        color: var(--text-muted);
+        border-radius: 10px;
+        transition: all 0.25s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+    .btn-opt:hover:not(.active) { color: var(--text-dark); }
+    .btn-opt.active {
+        background: var(--primary);
+        color: white;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+
+    .gender-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 2px 9px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+    .gender-badge.male {
+        background: #fff5ee;
+        color: #e86614;
+        border: 1px solid #ffdcc4;
+    }
+    .gender-badge.female {
+        background: #fff1f2;
+        color: #e11d48;
+        border: 1px solid #fecdd3;
+    }
+
+    .age-dob-box {
+        background: #f8fafc;
+        border: 1px solid var(--border-color);
+        padding: 16px;
+        border-radius: var(--radius-md);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .age-top-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .age-divider {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        color: #94a3b8;
+        font-size: 12px;
+        font-weight: 500;
+    }
+    .age-divider::before, .age-divider::after {
+        content: '';
+        flex: 1;
+        border-bottom: 1px dashed #cbd5e1;
+    }
+    .age-divider::before { margin-right: 10px; }
+    .age-divider::after { margin-left: 10px; }
+
+    input[type="number"], select {
+        width: 100%;
+        padding: 11px 14px;
+        border: 1.5px solid var(--border-color);
+        border-radius: var(--radius-sm);
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--text-dark);
+        background-color: white;
+        outline: none;
+        transition: all 0.2s;
+    }
+    input[type="number"]:focus, select:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(232, 102, 20, 0.12);
+    }
+
+    /* Sum Insured Slider Box */
+    .sum-box {
+        background: linear-gradient(135deg, #fff8f3 0%, #fff2e8 100%);
+        border-radius: var(--radius-md);
+        padding: 18px;
+        border: 1px solid #ffdcc4;
+    }
+    .sum-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 8px;
+    }
+    .sum-amount {
+        color: var(--primary);
+        font-size: 21px;
+        font-weight: 700;
+    }
+    input[type=range] {
+        -webkit-appearance: none;
+        width: 100%;
+        height: 8px;
+        background: #ffdcc4;
+        border-radius: 4px;
+        outline: none;
+        margin: 16px 0;
+    }
+    input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 34px; height: 34px;
+        border-radius: 50%;
+        background-color: white;
+        border: 2.5px solid var(--primary);
+        cursor: pointer;
+        box-shadow: 0 3px 10px rgba(232, 102, 20, 0.3);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 18px;
+    }
+    input[type=range].gender-m::-webkit-slider-thumb {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-size='20'%3E👨%3C/text%3E%3C/svg%3E");
+    }
+    input[type=range].gender-f::-webkit-slider-thumb {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-size='20'%3E👩%3C/text%3E%3C/svg%3E");
+    }
+    .quick-sums {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+    }
+    .quick-sums button {
+        padding: 9px 4px;
+        font-size: 13px;
+        font-family: 'Prompt', sans-serif;
+        font-weight: 500;
+        background: white;
+        border: 1.5px solid #f1d5c2;
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        color: var(--text-dark);
+        transition: all 0.2s;
+    }
+    .quick-sums button:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+    }
+    .quick-sums button.active {
+        background: var(--primary);
+        color: white;
+        border-color: var(--primary);
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(232, 102, 20, 0.25);
+    }
+
+    /* Unified Benefits Card */
+    .left-panel .card:last-child {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 20px 24px;
+    }
+    .benefits-list {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        justify-content: space-between;
+    }
+    .benefit-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 11px 0;
+        border-bottom: 1px solid #f1f5f9;
+    }
+    .benefit-item:first-child { padding-top: 0; }
+    .benefit-item:last-child { padding-bottom: 0; border-bottom: none; }
+    .benefit-icon {
+        width: 36px; height: 36px;
+        border-radius: 10px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+    .benefit-text strong {
+        display: block;
+        font-size: 14px;
+        color: var(--text-dark);
+        font-weight: 600;
+    }
+    .benefit-text span {
+        font-size: 12px;
+        color: var(--text-muted);
+        line-height: 1.35;
+        display: block;
+    }
+    .benefit-val {
+        margin-left: auto;
+        font-weight: 700;
+        font-size: 14px;
+        color: var(--primary);
+        text-align: right;
+        white-space: nowrap;
+        background: var(--primary-light);
+        padding: 3px 9px;
+        border-radius: 8px;
+    }
+
+    /* Right Panel: Coverage Card */
+    .coverage-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+        overflow: hidden;
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .cov-hero {
+        background: linear-gradient(135deg, #e86614 0%, #f58220 100%);
+        color: white;
+        padding: 26px 28px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+    .cov-hero-label {
+        font-size: 13px;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255,255,255,0.18);
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+    }
+    .cov-hero-amount {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 1.1;
+    }
+    .cov-hero-sub {
+        font-size: 13.5px;
+        opacity: 0.95;
+        margin-top: 8px;
+        line-height: 1.5;
+    }
+    .cov-early-pill {
+        background: rgba(255,255,255,0.16);
+        border: 1px solid rgba(255,255,255,0.3);
+        border-radius: 14px;
+        padding: 12px 16px;
+        text-align: right;
+        flex-shrink: 0;
+    }
+    .cov-early-pill span { display: block; font-size: 12px; opacity: 0.9; }
+    .cov-early-pill strong { font-size: 19px; font-weight: 700; }
+
+    .cov-timeline {
+        padding: 22px 28px;
+        background: white;
+        border-bottom: 1px solid #f1f5f9;
+    }
+    .timeline-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 18px;
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .timeline-badge {
+        background: #ecfdf5;
+        color: #059669;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 12.5px;
+        font-weight: 600;
+    }
+    .stepper {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        margin: 0 12px;
+    }
+    .stepper::before {
+        content: '';
+        position: absolute;
+        top: 14px;
+        left: 0; right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, #ffcca8, #06C755);
+        z-index: 1;
+    }
+    .step-item {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    .step-dot {
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        background: white;
+        border: 2.5px solid var(--primary);
+        color: var(--primary);
+        font-size: 11.5px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .step-item.final .step-dot {
+        background: #06C755;
+        border-color: #06C755;
+        color: white;
+        box-shadow: 0 0 0 5px #dcfce7;
+    }
+    .step-label {
+        font-size: 12px;
+        color: var(--text-muted);
+        font-weight: 500;
+    }
+    .step-item.final .step-label {
+        color: #059669;
+        font-weight: 700;
+    }
+
+    /* Plan Selection Cards */
+    .plans-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+    .plan-card {
+        background: white;
+        border: 2px solid var(--border-color);
+        border-radius: var(--radius-lg);
+        padding: 20px 24px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+    }
+    .plan-card:hover:not(.disabled) {
+        border-color: #ffb88c;
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-sm);
+    }
+    .plan-card.active {
+        border-color: var(--primary);
+        background: linear-gradient(to right, #ffffff, #fff9f5);
+        box-shadow: 0 8px 24px rgba(232, 102, 20, 0.12);
+    }
+    .plan-card.disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        filter: grayscale(1);
+    }
+    .plan-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+    .plan-radio {
+        width: 24px; height: 24px;
+        border-radius: 50%;
+        border: 2px solid #cbd5e1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transition: 0.2s;
+    }
+    .plan-card.active .plan-radio {
+        border-color: var(--primary);
+        background: var(--primary);
+    }
+    .plan-card.active .plan-radio::after {
+        content: '\f00c';
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        color: white;
+        font-size: 11px;
+    }
+    .plan-info h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    .popular-tag {
+        font-size: 11px;
+        font-weight: 600;
+        background: var(--primary);
+        color: white;
+        padding: 2px 10px;
+        border-radius: 999px;
+    }
+    .plan-info p {
+        margin: 4px 0 0 0;
+        font-size: 13px;
+        color: var(--text-muted);
+    }
+    .plan-price {
+        text-align: right;
+        min-width: 145px;
+    }
+    .price-row {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+    .price-num {
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.1;
+    }
+    .plan-card.active .price-num { color: var(--primary); }
+    .price-unit {
+        font-size: 12.5px;
+        color: var(--text-muted);
+        margin-top: 2px;
+    }
+    .daily-est {
+        display: inline-block;
+        margin-top: 4px;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #059669;
+        background: #ecfdf5;
+        padding: 2px 8px;
+        border-radius: 6px;
+    }
+
+    /* --- Lead Capture CTA Box & Brochure --- */
+    .line-lead-box {
+        background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+        border: 1.5px solid #86efac;
+        border-radius: var(--radius-lg);
+        padding: 22px 26px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .line-lead-text h4 {
+        margin: 0 0 6px 0;
+        font-size: 17.5px;
+        font-weight: 700;
+        color: #14532d;
+    }
+    .line-lead-text p {
+        margin: 0;
+        font-size: 13.5px;
+        color: #166534;
+        line-height: 1.5;
+    }
+    .btn-line-cta {
+        background: var(--secondary);
+        color: white;
+        padding: 15px 22px;
+        border-radius: 14px;
+        border: none;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15.5px;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        white-space: nowrap;
+        box-shadow: 0 8px 20px rgba(6, 199, 85, 0.3);
+        transition: all 0.25s ease;
+        flex-shrink: 0;
+    }
+    .btn-line-cta:hover {
+        background: var(--secondary-dark);
+        transform: translateY(-2px);
+    }
+    .btn-brochure-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        background: white;
+        color: var(--primary);
+        border: 1.5px solid #ffdcc4;
+        padding: 13px 18px;
+        border-radius: var(--radius-md);
+        font-size: 14.5px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.2s;
+    }
+    .btn-brochure-link:hover {
+        background: var(--primary-light);
+        border-color: var(--primary);
+    }
+
+    /* --- 5. FAQ Accordion --- */
+    .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 860px;
+        margin: 0 auto;
+    }
+    .faq-item {
+        background: white;
+        border-radius: var(--radius-md);
+        border: 1px solid var(--border-color);
+        overflow: hidden;
+    }
+    .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 18px 22px;
+        text-align: left;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15.5px;
+        font-weight: 600;
+        color: var(--text-dark);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+    }
+    .faq-question i {
+        color: var(--primary);
+        transition: transform 0.25s ease;
+    }
+    .faq-item.open .faq-question i {
+        transform: rotate(180deg);
+    }
+    .faq-answer {
+        display: none;
+        padding: 12px 22px 18px 22px;
+        font-size: 14px;
+        color: var(--text-muted);
+        line-height: 1.65;
+        border-top: 1px dashed #f1f5f9;
+    }
+    .faq-item.open .faq-answer {
+        display: block;
+    }
+
+    /* --- Agent Profile Card --- */
+    .agent-card {
+        margin-top: 36px;
+        background: linear-gradient(145deg, #ffffff 0%, #fffaf6 100%);
+        border-radius: var(--radius-lg);
+        padding: 26px 30px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid #ffe4d1;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .agent-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary), #ff944d);
+    }
+    .agent-info-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .agent-photo {
+        width: 92px; height: 92px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid white;
+        box-shadow: 0 6px 16px rgba(232, 102, 20, 0.18);
+        flex-shrink: 0;
+    }
+    .agent-role-badge {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--primary);
+        background: var(--primary-light);
+        padding: 2px 10px;
+        border-radius: 999px;
+        margin-left: 6px;
+        vertical-align: middle;
+    }
+    .agent-meta {
+        font-size: 13.5px;
+        color: var(--text-muted);
+        margin-top: 6px;
+        line-height: 1.6;
+    }
+    .agent-meta strong { color: var(--text-dark); }
+    .agent-btns {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .btn-call {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: var(--primary);
+        color: white;
+        padding: 12px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-size: 14.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+    .btn-call:hover {
+        background: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+
+    /* --- Floating Glass Sticky Bar --- */
+    .sticky-bar {
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 40px);
+        max-width: 1100px;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow: 0 12px 35px rgba(15, 23, 42, 0.14);
+        padding: 14px 24px;
+        z-index: 1000;
+        display: none;
+        border-radius: 18px;
+        border: 1px solid rgba(232, 102, 20, 0.25);
+    }
+    .sticky-bar.show {
+        display: block;
+        animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes slideUp {
+        from { transform: translate(-50%, 100px); opacity: 0; }
+        to { transform: translate(-50%, 0); opacity: 1; }
+    }
+    .sticky-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+    }
+    .sticky-left {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+    .sticky-gender-avatar {
+        width: 46px; height: 46px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 19px;
+        flex-shrink: 0;
+        color: white;
+    }
+    .sticky-gender-avatar.male { background: #1e293b; border: 2px solid var(--primary); }
+    .sticky-gender-avatar.female { background: var(--primary); border: 2px solid #ffdcc4; }
+
+    .sticky-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .btn-home-bottom {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: #ffffff;
+        color: #374151;
+        border: 1.5px solid #d1d5db;
+        padding: 11px 16px;
+        border-radius: 12px;
+        font-family: 'Prompt', sans-serif;
+        font-size: 14.5px;
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: 0.2s;
+    }
+    .btn-home-bottom:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+        background: var(--primary-light);
+    }
+    .btn-line {
+        background: var(--secondary);
+        color: white;
+        padding: 12px 22px;
+        border-radius: 12px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+        border: none;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        box-shadow: 0 4px 14px rgba(6, 199, 85, 0.3);
+        transition: 0.2s;
+    }
+    .btn-line:hover { background: var(--secondary-dark); }
+
+    @media (max-width: 960px) {
+        .hero-copy-box { flex-direction: column; align-items: flex-start; padding: 30px 22px; }
+        .hero-top-right-logo { top: 10px; right: 20px; }
+        .hero-top-right-logo img { height: 34px; }
+        .hero-tag { margin-right: 105px; }
+        .hero-copy-box h1 { font-size: 24px; }
+        .hero-highlight-stat { width: 100%; margin-top: 4px; }
+        .pain-grid { grid-template-columns: 1fr; }
+        .usp-wrapper-card { padding: 24px 18px; }
+        .usp-grid { grid-template-columns: 1fr; }
+        .calc-container { grid-template-columns: 1fr; }
+        .cov-hero { flex-direction: column; align-items: flex-start; }
+        .cov-early-pill { text-align: left; width: 100%; }
+        .line-lead-box { flex-direction: column; align-items: stretch; text-align: center; }
+        .agent-card { flex-direction: column; align-items: stretch; }
+        .agent-btns { flex-direction: column; }
+        .btn-call { width: 100%; }
+    }
+    @media (max-width: 600px) {
+        .plan-card { flex-direction: column; align-items: flex-start; }
+        .plan-price { text-align: left; padding-left: 40px; width: 100%; }
+        .price-row { justify-content: flex-start; }
+        .sticky-bar { bottom: 0; width: 100%; border-radius: 18px 18px 0 0; padding: 11px 12px; }
+        .sticky-gender-avatar { display: none; }
+        .btn-home-bottom { padding: 9px 11px; font-size: 13px; }
+        .btn-line { padding: 10px 14px; font-size: 13.5px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- 1. HERO SECTION (พื้นพริ้วไหว เปิดมุมขวาบนโปร่งรับโลโก้ FWD) -->
+    <section class="hero-section">
+        <div class="hero-copy-box">
+            <svg class="hero-wave-bg" viewBox="0 0 1140 340" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="darkWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0f172a"/>
+                        <stop offset="55%" stop-color="#1e293b"/>
+                        <stop offset="100%" stop-color="#172033"/>
+                    </linearGradient>
+                    <linearGradient id="orangeRibbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#e86614" stop-opacity="0.1"/>
+                        <stop offset="50%" stop-color="#ff8c42" stop-opacity="0.45"/>
+                        <stop offset="100%" stop-color="#e86614" stop-opacity="0.85"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- ริบบิ้นสีส้มพริ้วไหว -->
+                <path d="M 0,0 L 940,0 C 985,65 1035,88 1140,80 L 1140,340 L 0,340 Z" fill="url(#orangeRibbonGrad)"/>
+                <path d="M 760,340 C 850,210 980,165 1140,185 L 1140,340 Z" fill="#e86614" fill-opacity="0.14"/>
+
+                <!-- คลื่นพื้นเข้มหลัก เปิดมุมบนขวาให้โลโก้โปร่ง -->
+                <path d="M 0,0 L 920,0 C 965,75 1020,102 1140,95 L 1140,340 L 0,340 Z" fill="url(#darkWaveGrad)"/>
+
+                <!-- เส้นแสงพริ้วไหวเพิ่มมิติภายใน -->
+                <path d="M -20,275 C 260,180 540,320 840,210 C 970,162 1065,165 1160,185" fill="none" stroke="rgba(255, 148, 77, 0.22)" stroke-width="2.5"/>
+                <path d="M -20,305 C 300,220 570,345 875,240 C 990,200 1075,205 1160,225" fill="none" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
+            </svg>
+
+            <!-- โลโก้มุมบนขวา -->
+            <div class="hero-top-right-logo">
+                <img src="logo-fwd-webp.webp" alt="FWD ประกันชีวิต" onerror="this.src='logo.png'">
+            </div>
+
+            <div class="hero-left-content">
+                <div class="hero-tag"><i class="fa-solid fa-shield-heart"></i> FWD ซีไอ ฟิกซ์ เปย์ ตลอดชีพ</div>
+                <h1>โรคร้ายแรง... ไม่ได้ทำลายแค่สุขภาพ<br>แต่ทำลาย<span>เงินเก็บทั้งชีวิต</span>ของครอบครัว</h1>
+                <p>วางแผนรับมือล่วงหน้าด้วย <strong>"เงินก้อนสูงสุด 100%"</strong> ครอบคลุม 19 โรคร้ายแรงทุกระยะ เบี้ยคงที่ จ่ายสั้นเพียง 5-20 ปี คุ้มครองยาวถึงอายุ 90 ปี <strong>ไม่เคลมรับเงินคืนเต็มจำนวน</strong></p>
+                <div class="hero-cta-group">
+                    <a href="#calculator-section" class="btn-hero-primary">
+                        <i class="fa-solid fa-calculator"></i> เช็กเบี้ยและความคุ้มครองของคุณ
+                    </a>
+                    <span class="hero-micro-note"><i class="fa-solid fa-circle-check"></i> รู้ผลทันที ไม่ต้องกรอกเบอร์โทร</span>
+                </div>
+            </div>
+
+            <div class="hero-highlight-stat">
+                <div class="stat-top">คุ้มครอง 19 โรคร้ายแรง + ชีวิต</div>
+                <div class="stat-big">รับคืน 100%</div>
+                <div class="stat-bot">เมื่ออยู่ครบสัญญาอายุ 90 ปี<br>เบี้ยคงที่ตลอดสัญญาไม่ปรับเพิ่ม</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PAIN POINTS (ทำไมมีประกันสุขภาพแล้ว ยังต้องมีแผนนี้?) -->
+    <section class="funnel-section" id="why-ci-section">
+        <div class="funnel-header">
+            <span class="eyebrow">ปิดช่องโหว่ทางการเงิน</span>
+            <h2>ทำไมมีประกันสุขภาพแล้ว <span>ยังต้องมีแผนนี้?</span></h2>
+            <p>3 ช่องโหว่ทางการเงินที่คนส่วนใหญ่เพิ่งรู้ตัว... ในวันที่ตรวจพบโรคร้ายแรง</p>
+        </div>
+
+        <div class="pain-grid">
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-bed-pulse"></i></div>
+                <h3>ค่ารักษาโรงพยาบาลจ่าย... แต่ค่ากินอยู่ใครจ่าย?</h3>
+                <p>เมื่อป่วยหนักจนต้องหยุดงาน รายได้หดหาย แต่ค่าผ่อนบ้าน ค่าเทอมลูก และค่าดูแลฟื้นฟูยังเดินต่อ แผนนี้มอบ <strong>"เงินก้อน"</strong> ให้คุณบริหารเองได้ทุกอย่าง</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3>เบี้ยประกันสุขภาพแพงขึ้นทุกปี จนจ่ายไม่ไหวตอนแก่</h3>
+                <p>ยิ่งอายุมาก เบี้ยสุขภาพยิ่งปรับพุ่งสูงขึ้นเรื่อยๆ ต่างจากแผนนี้ที่ <strong>"เบี้ยคงที่ตลอดสัญญา"</strong> และมีกำหนดหยุดจ่ายชัดเจน</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-piggy-bank"></i></div>
+                <h3>กลัวจ่ายเบี้ยทิ้งฟรี หากสุขภาพแข็งแรงดี</h3>
+                <p>หลายคนลังเลที่จะทำประกันโรคร้ายแรงเพราะกลัวไม่ได้ใช้ แต่แผนนี้ <strong>"ไม่เคลมมีเงินคืน 100%"</strong> เมื่ออายุครบ 90 ปี เหมือนเก็บออมเงินก้อนไว้ใช้ยามเกษียณ</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SELLING POINTS (จุดเด่นที่ทำให้ ซีไอ ฟิกซ์ เปย์ คุ้มค่ากว่า) -->
+    <section class="funnel-section">
+        <div class="usp-wrapper-card">
+            <div class="funnel-header" style="margin-bottom: 24px;">
+                <span class="eyebrow">ความคุ้มค่าที่แตกต่าง</span>
+                <h2>จุดเด่นที่ทำให้ <span>ซีไอ ฟิกซ์ เปย์</span> คุ้มค่ากว่า</h2>
+                <p>ออกแบบมาเพื่อปิดความเสี่ยงเรื่องโรคร้ายแรง พร้อมสร้างหลักประกันเงินออมในเล่มเดียว</p>
+            </div>
+
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <div class="usp-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+                    <div>
+                        <h3>เจอระยะเริ่มต้นก็จ่ายทันที 25%</h3>
+                        <p>ครอบคลุม 4 โรคร้ายแรงระยะเริ่มต้น รับเงินก้อนไปรีบรักษาให้หายขาดก่อนลุกลาม โดยยังได้รับความคุ้มครองส่วนที่เหลือต่อ</p>
+                    </div>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon"><i class="fa-solid fa-hand-holding-medical"></i></div>
+                    <div>
+                        <h3>ระยะรุนแรงหรือเสียชีวิต รับเต็ม 100%</h3>
+                        <p>ครอบคลุม 15 โรคร้ายแรงระดับรุนแรง หรือกรณีเสียชีวิตทุกกรณี รับเงินก้อน 100% ของทุนประกันภัย (หรือเบี้ยที่ชำระมาแล้วหากมากกว่า)</p>
+                    </div>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <div>
+                        <h3>เบี้ยคงที่ เลือกจ่ายสั้น 5, 10 หรือ 20 ปี</h3>
+                        <p>วางแผนการเงินได้แม่นยำ เบี้ยไม่ปรับเพิ่มตามอายุ หมดภาระการจ่ายเบี้ยไว แต่ให้ความคุ้มครองยาวต่อเนื่องจนถึงอายุ 90 ปี</p>
+                    </div>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                    <div>
+                        <h3>การันตีเงินคืน 100% + ลดหย่อนภาษีได้</h3>
+                        <p>อยู่ครบสัญญาอายุ 90 ปี รับเงินก้อนคืน 100% ของทุนประกันภัย พร้อมนำเบี้ยประกันไปลดหย่อนภาษีได้สูงสุด 100,000 บาท/ปี</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE CALCULATOR & LINE LEAD CAPTURE -->
+    <section class="funnel-section" id="calculator-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำนวณเบี้ยเบื้องต้น</span>
+            <h2>เช็กเบี้ยและความคุ้มครอง <span>FWD ซีไอ ฟิกซ์ เปย์</span></h2>
+            <p>เลือกเพศ อายุ และทุนประกันที่ต้องการ เพื่อเปรียบเทียบแผนชำระสั้น 5, 10 หรือ 20 ปี</p>
+        </div>
+
+        <div class="calc-container">
+            <!-- Left Panel -->
+            <div class="left-panel">
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon-badge"><i class="fa-solid fa-sliders"></i></span>
+                        ระบุข้อมูลผู้เอาประกัน
+                    </h2>
+                    
+                    <div class="form-group">
+                        <label>เพศผู้เอาประกัน</label>
+                        <div class="btn-group">
+                            <button class="btn-opt active" id="m-btn" onclick="setGender('male')"><i class="fa-solid fa-person" style="font-size: 18px;"></i> ชาย</button>
+                            <button class="btn-opt" id="f-btn" onclick="setGender('female')"><i class="fa-solid fa-person-dress" style="font-size: 18px;"></i> หญิง</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>อายุรับประกัน (16 - 60 ปี)</label>
+                        <div class="age-dob-box">
+                            <div class="age-top-row">
+                                <span style="font-size: 14px; color: var(--text-muted); white-space: nowrap;">ระบุอายุ:</span>
+                                <input type="number" id="age-input" value="30" min="16" max="60" oninput="handleManualAge()" style="text-align: center; font-weight: 700; font-size: 17px;">
+                                <span style="font-size: 14px; color: var(--text-muted);">ปี</span>
+                            </div>
+                            
+                            <div class="age-divider">หรือระบุวันเดือนปีเกิด (แม่นยำกว่า)</div>
+
+                            <div>
+                                <div style="display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; gap: 6px;">
+                                    <select id="dob-day" style="padding: 10px 6px; cursor: pointer;" onchange="calculateAgeFromDOB()">
+                                        <option value="">วัน</option>
+                                    </select>
+                                    <select id="dob-month" style="padding: 10px 6px; cursor: pointer;" onchange="calculateAgeFromDOB()">
+                                        <option value="">เดือน</option>
+                                        <option value="1">ม.ค.</option><option value="2">ก.พ.</option>
+                                        <option value="3">มี.ค.</option><option value="4">เม.ย.</option>
+                                        <option value="5">พ.ค.</option><option value="6">มิ.ย.</option>
+                                        <option value="7">ก.ค.</option><option value="8">ส.ค.</option>
+                                        <option value="9">ก.ย.</option><option value="10">ต.ค.</option>
+                                        <option value="11">พ.ย.</option><option value="12">ธ.ค.</option>
+                                    </select>
+                                    <select id="dob-year" style="padding: 10px 6px; cursor: pointer;" onchange="calculateAgeFromDOB()">
+                                        <option value="">พ.ศ.</option>
+                                    </select>
+                                </div>
+                                <div id="exact-age-display" style="font-size: 13px; color: var(--primary); margin-top: 8px; font-weight: 500; text-align: center;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="sum-box">
+                            <div class="sum-header">
+                                <label style="margin: 0; color: var(--text-dark);">ทุนประกันความคุ้มครอง</label>
+                                <div class="sum-amount"><span id="sum-display-text">1,000,000</span> <span style="font-size: 14px; font-weight: 500;">บาท</span></div>
+                            </div>
+                            
+                            <input type="range" id="sum-slider" class="gender-m" min="150000" max="16000000" step="50000" value="1000000" oninput="handleSlider(this.value)">
+
+                            <div class="quick-sums">
+                                <button id="q-300000" onclick="setSum(300000)">3 แสน</button>
+                                <button id="q-500000" onclick="setSum(500000)">5 แสน</button>
+                                <button id="q-1000000" class="active" onclick="setSum(1000000)">1 ล้าน</button>
+                                <button id="q-2000000" onclick="setSum(2000000)">2 ล้าน</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>งวดการชำระเบี้ย</label>
+                        <div class="btn-group">
+                            <button class="btn-opt active" id="p-year" onclick="setPeriod('year')">รายปี</button>
+                            <button class="btn-opt" id="p-half" onclick="setPeriod('half')">6 เดือน</button>
+                            <button class="btn-opt" id="p-month" onclick="setPeriod('month')">รายเดือน</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Benefits Card -->
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon-badge"><i class="fa-solid fa-shield-halved"></i></span>
+                        สรุปสิทธิประโยชน์แผนที่เลือก
+                    </h2>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                            <div class="benefit-text">
+                                <strong>โรคร้ายแรงระยะเริ่มต้น (4 โรค)</strong>
+                                <span>จ่ายทันที 25% ของทุนประกัน</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum-25">250,000</span></div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                            <div class="benefit-text">
+                                <strong>โรคร้ายแรงระดับรุนแรง (15 โรค)</strong>
+                                <span>รับเต็ม 100% (หักระยะเริ่มต้นที่จ่ายแล้ว)</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum">1,000,000</span></div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-user-shield"></i></div>
+                            <div class="benefit-text">
+                                <strong>ความคุ้มครองชีวิต</strong>
+                                <span>กรณีเสียชีวิตทุกกรณีจ่าย 100%</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum">1,000,000</span></div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                            <div class="benefit-text">
+                                <strong>ไม่เคลมรับเงินคืนครบสัญญา</strong>
+                                <span>เมื่ออายุครบ 90 ปี รับคืน 100%</span>
+                            </div>
+                            <div class="benefit-val"><span class="dynamic-sum">1,000,000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div class="right-panel">
+                <div class="coverage-card">
+                    <div class="cov-hero">
+                        <div>
+                            <div class="cov-hero-label"><i class="fa-solid fa-shield-heart"></i> คุ้มครองชีวิต & 19 โรคร้ายแรง</div>
+                            <div class="cov-hero-amount"><span class="dynamic-sum">1,000,000</span> <span style="font-size: 20px; font-weight: 500;">บาท</span></div>
+                            <div class="cov-hero-sub">
+                                รับเงินก้อนสูงสุด 100% (หรือเบี้ยที่ชำระมาแล้วหากมากกว่า)<br>
+                                และรับเงินคืน 100% เต็มจำนวนเมื่ออยู่ครบสัญญาอายุ 90 ปี
+                            </div>
+                        </div>
+                        <div class="cov-early-pill">
+                            <span>ระยะเริ่มต้น (25%)</span>
+                            <strong><span class="dynamic-sum-25">250,000</span> บ.</strong>
+                        </div>
+                    </div>
+
+                    <div class="cov-timeline">
+                        <div class="timeline-header">
+                            <span>เลือกจ่ายสั้น 5 / 10 / 20 ปี คุ้มครองถึงอายุ 90 ปี</span>
+                            <span class="timeline-badge"><i class="fa-solid fa-sack-dollar"></i> ครบอายุ 90 รับคืน 100%</span>
+                        </div>
+                        <div class="stepper">
+                            <div class="step-item"><div class="step-dot">1</div><div class="step-label">เริ่มสัญญา</div></div>
+                            <div class="step-item"><div class="step-dot">5</div><div class="step-label">ครบ 5 ปี</div></div>
+                            <div class="step-item"><div class="step-dot">10</div><div class="step-label">ครบ 10 ปี</div></div>
+                            <div class="step-item"><div class="step-dot">20</div><div class="step-label">ครบ 20 ปี</div></div>
+                            <div class="step-item final"><div class="step-dot">90</div><div class="step-label">รับคืน 100%</div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="section-title" style="margin-bottom: 14px;">
+                        <span class="icon-badge"><i class="fa-solid fa-layer-group"></i></span>
+                        เลือกแผนระยะเวลาชำระเบี้ยที่ต้องการ
+                        <span id="plan-gender-pill" class="gender-badge male" style="margin-left: auto;"><i class="fa-solid fa-person"></i> เบี้ยเพศชาย</span>
+                    </h2>
+                    
+                    <div id="plans-list" class="plans-grid">
+                        <div class="plan-card" id="card-905" onclick="selectPlan('90/5')">
+                            <div class="plan-left">
+                                <div class="plan-radio"></div>
+                                <div class="plan-info">
+                                    <h3>แผน 90/5 (ชำระสั้น 5 ปี)</h3>
+                                    <p>เน้นชำระหมดไว จ่ายเพียง 5 ปี คุ้มครองยาวถึงอายุ 90 ปี</p>
+                                </div>
+                            </div>
+                            <div class="plan-price">
+                                <div class="price-row">
+                                    <span class="plan-g-icon gender-badge male"><i class="fa-solid fa-person"></i></span>
+                                    <div class="price-num" id="price-905">-</div>
+                                </div>
+                                <div class="price-unit" id="unit-905">บาท/ปี</div>
+                                <div class="daily-est" id="daily-905">เฉลี่ยวันละ - บ.</div>
+                            </div>
+                        </div>
+
+                        <div class="plan-card active" id="card-9010" onclick="selectPlan('90/10')">
+                            <div class="plan-left">
+                                <div class="plan-radio"></div>
+                                <div class="plan-info">
+                                    <h3>แผน 90/10 (ชำระ 10 ปี) <span class="popular-tag">ยอดนิยม</span></h3>
+                                    <p>แผนยอดนิยม สมดุลระหว่างค่าเบี้ยและระยะเวลาการจ่าย</p>
+                                </div>
+                            </div>
+                            <div class="plan-price">
+                                <div class="price-row">
+                                    <span class="plan-g-icon gender-badge male"><i class="fa-solid fa-person"></i></span>
+                                    <div class="price-num" id="price-9010">-</div>
+                                </div>
+                                <div class="price-unit" id="unit-9010">บาท/ปี</div>
+                                <div class="daily-est" id="daily-9010">เฉลี่ยวันละ - บ.</div>
+                            </div>
+                        </div>
+
+                        <div class="plan-card" id="card-9020" onclick="selectPlan('90/20')">
+                            <div class="plan-left">
+                                <div class="plan-radio"></div>
+                                <div class="plan-info">
+                                    <h3>แผน 90/20 (ชำระ 20 ปี)</h3>
+                                    <p>เน้นเบี้ยประกันต่อปีที่สบายกระเป๋าที่สุด (รับประกันอายุ 16-55 ปี)</p>
+                                </div>
+                            </div>
+                            <div class="plan-price">
+                                <div class="price-row">
+                                    <span class="plan-g-icon gender-badge male"><i class="fa-solid fa-person"></i></span>
+                                    <div class="price-num" id="price-9020">-</div>
+                                </div>
+                                <div class="price-unit" id="unit-9020">บาท/ปี</div>
+                                <div class="daily-est" id="daily-9020">เฉลี่ยวันละ - บ.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lead Capture Box -->
+                <div class="line-lead-box">
+                    <div class="line-lead-text">
+                        <h4><i class="fa-solid fa-file-shield"></i> รับตารางสรุปผลประโยชน์รายปี และเช็กสิทธิ์ลดหย่อนภาษี</h4>
+                        <p>กดส่งข้อมูลแผนที่คุณเลือกให้ผู้จัดการขายสรุปใบเสนอราคาฉบับเต็มพร้อมรายชื่อ 19 โรคร้ายแรงให้ทาง LINE</p>
+                    </div>
+                    <button onclick="sendToLine()" class="btn-line-cta">
+                        <i class="fab fa-line" style="font-size: 24px;"></i> รับใบเสนอราคาทาง LINE
+                    </button>
+                </div>
+
+                <a href="https://www.fwd.co.th/files/v3/assets/blt331c1aa12dcfd37a/blt54757138f1248964/6944b254db9906a59aeb59d0/TH_Brochure_CI_Fixed_Pay_Omne.pdf" target="_blank" class="btn-brochure-link">
+                    <i class="fa-solid fa-file-pdf"></i> อ่านโบรชัวร์รายละเอียด 19 โรคร้ายแรง (PDF ทางการ FWD)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FAQ SECTION -->
+    <section class="funnel-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำถามที่พบบ่อย</span>
+            <h2>ข้อสงสัยเกี่ยวกับ FWD ซีไอ ฟิกซ์ เปย์ ตลอดชีพ</h2>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    1. หากเคลมโรคร้ายแรงระยะเริ่มต้น 25% ไปแล้ว กรมธรรม์จะสิ้นสุดเลยหรือไม่?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    ไม่สิ้นสุดครับ หากตรวจพบ 1 ใน 4 โรคร้ายแรงระยะเริ่มต้น บริษัทจะจ่ายเงินก้อน 25% ของทุนประกันให้ก่อน และกรมธรรม์ยังคงให้ความคุ้มครอง 15 โรคร้ายแรงระดับรุนแรงหรือเสียชีวิตอีก 75% ที่เหลือต่อไปจนครบสัญญา
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    2. หากไม่เคยเคลมเลย จะได้เงินคืนเมื่อไหร่และเท่าไหร่?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    หากผู้เอาประกันภัยมีชีวิตอยู่จนครบกำหนดสัญญาที่อายุ 90 ปี และไม่เคยรับผลประโยชน์โรคร้ายแรงระดับรุนแรงมาก่อน บริษัทจะจ่ายเงินก้อนคืนให้ 100% ของทุนประกันภัย (หักส่วนที่เคยจ่ายระยะเริ่มต้น 25% ถ้ามี)
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    3. เบี้ยประกันจะปรับเพิ่มขึ้นตามอายุเหมือนประกันสุขภาพทั่วไปไหม?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    ไม่ปรับเพิ่มครับ เบี้ยประกันภัยจะคงที่เท่าเดิมตั้งแต่วันแรกจนครบกำหนดชำระเบี้ย (5 ปี, 10 ปี หรือ 20 ปี ตามแผนที่เลือก) ทำให้วางแผนการเงินในระยะยาวได้ง่ายมาก
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    4. สามารถนำเบี้ยประกันไปลดหย่อนภาษีได้เท่าไหร่?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    สามารถนำเบี้ยประกันภัยไปใช้สิทธิลดหย่อนภาษีเงินได้บุคคลธรรมดาได้สูงสุดไม่เกิน 100,000 บาทต่อปี (ส่วนของสัญญาหลักประกันชีวิตและส่วนความคุ้มครองโรคร้ายแรงตามหลักเกณฑ์ของกรมสรรพากร)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENT PROFILE CARD -->
+    <div class="agent-card">
+        <div class="agent-info-wrapper">
+            <img src="agent.jpg" alt="นฤมล คำใบ" class="agent-photo" onerror="this.src='agent.png'">
+            <div>
+                <div style="font-size: 12px; color: var(--text-muted); font-weight: 500;">ที่ปรึกษาประกันชีวิต</div>
+                <div style="font-size: 20px; font-weight: 700; color: var(--text-dark); line-height: 1.3;">
+                    นฤมล คำใบ <span style="font-weight: 400; font-size: 16px; color: var(--text-muted);">(ต๋อย)</span>
+                    <span class="agent-role-badge">ผู้จัดการขาย FWD</span>
+                </div>
+                <div class="agent-meta">
+                    ใบอนุญาต: <strong>6901010926</strong> &nbsp;•&nbsp;
+                    ประสบการณ์ <strong id="exp-years">0</strong> ปี <strong id="exp-months">0</strong> เดือน
+                </div>
+            </div>
+        </div>
+        <div class="agent-btns">
+            <a href="tel:0869017235" class="btn-call">
+                <i class="fa-solid fa-phone"></i> โทร 086-901-7235
+            </a>
+            <button onclick="sendToLine()" class="btn-line" style="padding: 12px 20px;">
+                <i class="fab fa-line" style="font-size: 20px;"></i> แชท LINE ปรึกษาฟรี
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Floating Sticky Bar -->
+<div class="sticky-bar" id="sticky-bar">
+    <div class="sticky-content">
+        <div class="sticky-left">
+            <div id="stk-gender-avatar" class="sticky-gender-avatar male">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div>
+                <div style="font-size: 13px; color: var(--text-muted); font-weight: 500;">
+                    CI Fixed Pay <span id="stk-plan" style="color: var(--text-dark); font-weight: 600;">90/10</span> • ทุน <span id="stk-sum">1,000,000</span> • <span id="stk-period">รายปี</span>
+                </div>
+                <div style="font-size: 23px; font-weight: 700; color: var(--primary); line-height: 1.15;">
+                    <span id="stk-price">0</span> <span style="font-size: 14px; font-weight: 500; color: var(--text-muted);">บาท</span>
+                </div>
+            </div>
+        </div>
+        <div class="sticky-actions">
+            <a href="/" id="bottom-home-btn" class="btn-home-bottom"><i class="fa-solid fa-house"></i> หน้าหลัก</a>
+            <button class="btn-line" onclick="sendToLine()">
+                <i class="fab fa-line" style="font-size: 21px;"></i> รับตารางทาง LINE
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ตั้งค่าลิงก์ปุ่มหน้าหลักให้ตรงกับรหัสตัวแทนใน URL อัตโนมัติ
+    (function() {
+        const params = new URLSearchParams(window.location.search);
+        let agent = params.get("agent");
+        if (!agent && document.referrer) {
+            try { agent = new URL(document.referrer).searchParams.get("agent"); } catch (e) {}
+        }
+        if (agent) {
+            localStorage.setItem("fwd_active_agent", agent);
+        } else {
+            agent = localStorage.getItem("fwd_active_agent") || "";
+        }
+        const homeBtn = document.getElementById("bottom-home-btn");
+        if (homeBtn) {
+            homeBtn.href = agent
+                ? `${window.location.origin}/?agent=${encodeURIComponent(agent)}`
+                : `${window.location.origin}/`;
+        }
+    })();
+
+    // ตารางเบี้ยประกันภัย FWD ซีไอ ฟิกซ์ เปย์ ตลอดชีพ (ต่อทุน 1,000 บาท)
+    const rates = {
+        "90/5":  { 16:{m:91,f:84}, 20:{m:97,f:89}, 25:{m:105,f:97}, 30:{m:115,f:105}, 35:{m:127,f:115}, 40:{m:141,f:127}, 45:{m:156,f:141}, 50:{m:172,f:155}, 55:{m:191,f:172}, 60:{m:198,f:192} },
+        "90/10": { 16:{m:47,f:43}, 20:{m:50,f:46}, 25:{m:54,f:50}, 30:{m:59,f:54}, 35:{m:65,f:59}, 40:{m:72,f:65}, 45:{m:79,f:72}, 50:{m:88,f:79}, 55:{m:97,f:88}, 60:{m:99,f:98} },
+        "90/20": { 16:{m:26,f:23}, 20:{m:28,f:25}, 25:{m:30,f:27}, 30:{m:33,f:30}, 35:{m:36,f:33}, 40:{m:41,f:37}, 45:{m:46,f:41}, 50:{m:49,f:45}, 55:{m:49,f:49} }
+    };
+
+    let currentGender = 'male';
+    let currentPlan = '90/10';
+    let currentPeriod = 'year';
+    let sumInsured = 1000000;
+
+    function formatNum(n) { return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+    function toggleFaq(btn) {
+        btn.parentElement.classList.toggle('open');
+    }
+
+    function updateGenderIcons() {
+        const isMale = currentGender === 'male';
+        const iconClass = isMale ? 'fa-solid fa-person' : 'fa-solid fa-person-dress';
+        const genderClass = isMale ? 'male' : 'female';
+        const genderText = isMale ? 'ชาย' : 'หญิง';
+
+        const pill = document.getElementById('plan-gender-pill');
+        if (pill) {
+            pill.className = `gender-badge ${genderClass}`;
+            pill.innerHTML = `<i class="${iconClass}"></i> เบี้ยเพศ${genderText}`;
+        }
+
+        document.querySelectorAll('.plan-g-icon').forEach(el => {
+            el.className = `plan-g-icon gender-badge ${genderClass}`;
+            el.innerHTML = `<i class="${iconClass}"></i>`;
+        });
+
+        const stkAvatar = document.getElementById('stk-gender-avatar');
+        if (stkAvatar) {
+            stkAvatar.className = `sticky-gender-avatar ${genderClass}`;
+            stkAvatar.innerHTML = isMale
+                ? `<i class="fa-solid fa-user-tie"></i>`
+                : `<i class="fa-solid fa-person-dress" style="font-size: 21px;"></i>`;
+        }
+    }
+
+    function setGender(g) {
+        currentGender = g;
+        document.getElementById('m-btn').classList.toggle('active', g === 'male');
+        document.getElementById('f-btn').classList.toggle('active', g === 'female');
+        
+        const slider = document.getElementById('sum-slider');
+        if (g === 'male') {
+            slider.classList.remove('gender-f'); slider.classList.add('gender-m');
+        } else {
+            slider.classList.remove('gender-m'); slider.classList.add('gender-f');
+        }
+        updateGenderIcons();
+        calculate();
+    }
+
+    function setPeriod(p) {
+        currentPeriod = p;
+        document.getElementById('p-year').classList.toggle('active', p === 'year');
+        document.getElementById('p-half').classList.toggle('active', p === 'half');
+        document.getElementById('p-month').classList.toggle('active', p === 'month');
+        calculate();
+    }
+
+    function updateQuickSumActive(v) {
+        document.querySelectorAll('.quick-sums button').forEach(b => b.classList.remove('active'));
+        const activeBtn = document.getElementById(`q-${v}`);
+        if (activeBtn) activeBtn.classList.add('active');
+    }
+
+    function handleSlider(val) {
+        sumInsured = parseInt(val);
+        document.getElementById('sum-display-text').innerText = formatNum(sumInsured);
+        updateQuickSumActive(sumInsured);
+        calculate();
+    }
+
+    function setSum(v) {
+        sumInsured = v;
+        document.getElementById('sum-slider').value = v;
+        document.getElementById('sum-display-text').innerText = formatNum(v);
+        updateQuickSumActive(v);
+        calculate();
+    }
+
+    function selectPlan(p) {
+        if(document.getElementById(`card-${p.replace('/','')}`).classList.contains('disabled')) return;
+        currentPlan = p;
+        document.querySelectorAll('.plan-card').forEach(c => c.classList.remove('active'));
+        document.getElementById(`card-${p.replace('/','')}`).classList.add('active');
+        calculate();
+    }
+
+    function calculate() {
+        const ageInput = document.getElementById('age-input');
+        let age = parseInt(ageInput.value);
+        
+        document.querySelectorAll('.dynamic-sum').forEach(el => el.innerText = formatNum(sumInsured));
+        document.querySelectorAll('.dynamic-sum-25').forEach(el => el.innerText = formatNum(Math.round(sumInsured * 0.25)));
+
+        const plans = ["90/5", "90/10", "90/20"];
+        let periodText = currentPeriod === 'year' ? 'บาท/ปี' : (currentPeriod === 'half' ? 'บาท/6 เดือน' : 'บาท/เดือน');
+        let multiplier = currentPeriod === 'year' ? 1 : (currentPeriod === 'half' ? 0.52 : 0.09);
+
+        plans.forEach(p => {
+            const card = document.getElementById(`card-${p.replace('/','')}`);
+            const priceEl = document.getElementById(`price-${p.replace('/','')}`);
+            const unitEl = document.getElementById(`unit-${p.replace('/','')}`);
+            const dailyEl = document.getElementById(`daily-${p.replace('/','')}`);
+            
+            let minSum = (p === '90/5') ? 150000 : 200000;
+            let maxAge = (p === '90/20') ? 55 : 60;
+
+            if (isNaN(age) || age < 16 || age > maxAge || sumInsured < minSum) {
+                card.classList.add('disabled');
+                priceEl.innerText = "ไม่รองรับ";
+                unitEl.innerText = sumInsured < minSum ? `(ขั้นต่ำ ${formatNum(minSum)})` : `(อายุ 16-${maxAge} ปี)`;
+                dailyEl.innerText = "เงื่อนไขไม่รองรับ";
+                if (p === currentPlan) {
+                    document.getElementById('stk-price').innerText = "-";
+                }
+            } else {
+                card.classList.remove('disabled');
+                const ages = Object.keys(rates[p]).map(Number);
+                const closest = ages.reduce((a, b) => Math.abs(b - age) < Math.abs(a - age) ? b : a);
+                const rate = rates[p][closest][currentGender === 'male' ? 'm' : 'f'];
+                
+                const annualPremium = (rate * sumInsured) / 1000;
+                const finalPremium = Math.ceil(annualPremium * multiplier);
+                const perDay = (annualPremium / 365).toFixed(1);
+
+                priceEl.innerText = formatNum(finalPremium);
+                unitEl.innerText = periodText;
+                dailyEl.innerText = `เฉลี่ยวันละ ${perDay} บ.`;
+
+                if (p === currentPlan) {
+                    document.getElementById('stk-price').innerText = formatNum(finalPremium);
+                    document.getElementById('stk-plan').innerText = p;
+                    document.getElementById('stk-sum').innerText = formatNum(sumInsured);
+                    document.getElementById('stk-period').innerText = currentPeriod === 'year' ? 'รายปี' : (currentPeriod === 'half' ? '6 เดือน' : 'รายเดือน');
+                }
+            }
+        });
+    }
+
+    function sendToLine() {
+        const age = document.getElementById('age-input').value;
+        const price = document.getElementById('stk-price').innerText;
+        const exactAge = document.getElementById('exact-age-display').innerText;
+        const ageDetail = exactAge ? `${age} ปี ${exactAge}` : `${age} ปี`;
+        
+        const msg = `สวัสดีค่ะ สนใจรับตารางผลประโยชน์ FWD ซีไอ ฟิกซ์ เปย์ ตลอดชีพ (${currentPlan})\n• ทุนประกันความคุ้มครอง: ${formatNum(sumInsured)} บาท\n• เพศ: ${currentGender==='male'?'ชาย':'หญิง'}\n• อายุ: ${ageDetail}\n• งวดชำระ: ${document.getElementById('stk-period').innerText}\n• เบี้ยเบื้องต้น: ${price} บาท\nรบกวนส่งตารางสรุปผลประโยชน์รายปีให้หน่อยค่ะ`;
+        window.open("https://line.me/R/oaMessage/@toifwd/?" + encodeURIComponent(msg), '_blank');
+    }
+
+    window.addEventListener('scroll', () => {
+        const stickyBar = document.getElementById('sticky-bar');
+        stickyBar.classList.toggle('show', window.scrollY > 350);
+    });
+
+    function calculateExperience() {
+        const startDate = new Date(2006, 5, 28); 
+        const today = new Date();
+        let years = today.getFullYear() - startDate.getFullYear();
+        let months = today.getMonth() - startDate.getMonth();
+        let days = today.getDate() - startDate.getDate();
+        
+        if (days < 0) {
+            months--;
+            const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+            days += prevMonth.getDate();
+        }
+        if (months < 0) { years--; months += 12; }
+        
+        const expY = document.getElementById('exp-years');
+        const expM = document.getElementById('exp-months');
+        if(expY && expM) {
+            expY.innerText = years; expM.innerText = months;
+        }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+        const daySelect = document.getElementById('dob-day');
+        if (daySelect && daySelect.options.length <= 1) { 
+            for(let i = 1; i <= 31; i++) daySelect.add(new Option(i, i));
+        }
+        const yearSelect = document.getElementById('dob-year');
+        if (yearSelect && yearSelect.options.length <= 1) {
+            const currentYearBE = new Date().getFullYear() + 543;
+            for(let i = currentYearBE; i >= currentYearBE - 70; i--) yearSelect.add(new Option(i, i));
+        }
+        calculateExperience();
+        updateGenderIcons();
+    });
+
+    function handleManualAge() {
+        document.getElementById('dob-day').value = ""; 
+        document.getElementById('dob-month').value = ""; 
+        document.getElementById('dob-year').value = ""; 
+        document.getElementById('exact-age-display').innerText = ""; 
+        calculate(); 
+    }
+
+    function calculateAgeFromDOB() {
+        const d = document.getElementById('dob-day').value;
+        const m = document.getElementById('dob-month').value;
+        const y = document.getElementById('dob-year').value;
+        const exactAgeDisplay = document.getElementById('exact-age-display');
+
+        if(!d || !m || !y) { exactAgeDisplay.innerText = ""; return; }
+        
+        const birthYearCE = parseInt(y) - 543;
+        const birthDate = new Date(birthYearCE, parseInt(m) - 1, parseInt(d));
+        const today = new Date();
+        
+        let years = today.getFullYear() - birthDate.getFullYear();
+        let months = today.getMonth() - birthDate.getMonth();
+        let days = today.getDate() - birthDate.getDate();
+        
+        if (days < 0) { months--; const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0); days += prevMonth.getDate(); }
+        if (months < 0) { years--; months += 12; }
+        
+        exactAgeDisplay.innerText = `(อายุ ${years} ปี ${months} เดือน ${days} วัน)`;
+        document.getElementById('age-input').value = years;
+        calculate(); 
+    }
+
+    calculate();
+</script>
+</body>
+</html>
