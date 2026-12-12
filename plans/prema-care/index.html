@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แผนประกันสุขภาพ FWD Prima Care ค่าห้องสูงสุด 7,500 บาท/วัน | FWD ประกันชีวิต</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    :root {
+        /* โทนสีเขียวมรกต-ทีลสำหรับหน้าปก (Smart Teal Healthcare Theme) */
+        --teal-deep: #0f766e;
+        --teal-main: #0d9488;
+        --teal-bright: #14b8a6;
+        --teal-soft: #ccfbf1;
+        --teal-border: #99f6e4;
+
+        /* โทนสีส้ม FWD มาตรฐานสำหรับส่วนเนื้อหาทั้งหมด */
+        --primary: #e86614;
+        --primary-dark: #c9520a;
+        --primary-light: #fff5ee;
+        --primary-soft: #ffe8d9;
+        --secondary: #06C755;
+        --secondary-dark: #05a847;
+
+        --text-dark: #1e293b;
+        --text-muted: #64748b;
+        --bg-color: #f3f5f9;
+        --card-bg: #ffffff;
+        --border-color: #e2e8f0;
+        --c-red-note: #dc2626;
+        --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+        --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.06);
+        --shadow-lg: 0 20px 40px rgba(232, 102, 20, 0.12);
+        --radius-lg: 20px;
+        --radius-md: 14px;
+        --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+
+    body {
+        font-family: 'Prompt', sans-serif;
+        background-color: var(--bg-color);
+        margin: 0; padding: 0;
+        color: var(--text-dark);
+        padding-bottom: 110px;
+        word-break: normal;
+        overflow-wrap: break-word;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* =========================================================
+       1. HERO COVER (โทนเขียวมรกต-ทีล + พรีเซนเตอร์ชะโงกหลังกรอบขาว)
+       ========================================================= */
+    .hero-section {
+        padding-top: 24px;
+    }
+    .hero-prima-cover {
+        background: linear-gradient(135deg, #0f766e 0%, #0d9488 52%, #14b8a6 100%);
+        border-radius: 26px;
+        padding: 40px 36px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 16px 38px rgba(15, 118, 110, 0.22);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        display: grid;
+        grid-template-columns: 1.15fr 1.05fr;
+        align-items: center;
+        gap: 28px;
+        color: #ffffff;
+    }
+    .hero-prima-cover::before {
+        content: '';
+        position: absolute;
+        top: -90px;
+        right: -70px;
+        width: 360px;
+        height: 360px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+        pointer-events: none;
+    }
+    .hero-prima-cover::after {
+        content: '';
+        position: absolute;
+        bottom: -100px;
+        left: 20%;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(204, 251, 241, 0.2) 0%, rgba(255, 255, 255, 0) 70%);
+        pointer-events: none;
+    }
+
+    /* ไอคอนทางการแพทย์ตกแต่งพื้นหลังแบบโปร่งแสง */
+    .hero-medical-bg-icons {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        overflow: hidden;
+    }
+    .hero-medical-bg-icons i {
+        position: absolute;
+        color: rgba(255, 255, 255, 0.12);
+    }
+    .med-bg-1 { font-size: 62px; top: 14px; left: 40%; transform: rotate(-12deg); }
+    .med-bg-2 { font-size: 50px; bottom: 18px; left: 36%; transform: rotate(15deg); }
+    .med-bg-3 { font-size: 46px; top: 16px; right: 20px; transform: rotate(10deg); }
+
+    .hero-left-content {
+        position: relative;
+        z-index: 3;
+        min-width: 0;
+        padding-right: 12px;
+    }
+    .hero-teal-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.96);
+        color: var(--teal-deep);
+        padding: 6px 16px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        margin-bottom: 16px;
+        box-shadow: 0 6px 16px rgba(15, 118, 110, 0.2);
+    }
+    .hero-teal-badge i {
+        color: var(--primary);
+        font-size: 14px;
+    }
+    .hero-prima-cover h1 {
+        margin: 0 0 14px 0;
+        font-size: 28px;
+        line-height: 1.32;
+        font-weight: 800;
+        color: #ffffff;
+        text-shadow: 0 2px 12px rgba(15, 118, 110, 0.28);
+        letter-spacing: -0.3px;
+    }
+    .hero-prima-cover h1 span {
+        color: #fef08a;
+    }
+    .hero-prima-cover p {
+        margin: 0 0 24px 0;
+        font-size: 14.8px;
+        color: #ccfbf1;
+        line-height: 1.65;
+    }
+    .hero-prima-cover p strong {
+        color: #ffffff;
+        font-weight: 700;
+    }
+    .hero-cta-group {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .btn-hero-primary {
+        background: linear-gradient(135deg, var(--primary) 0%, #f58220 100%);
+        color: white;
+        padding: 13px 22px;
+        border-radius: 14px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        box-shadow: 0 8px 22px rgba(15, 118, 110, 0.3);
+        border: 1.5px solid rgba(255, 255, 255, 0.38);
+        transition: all 0.25s ease;
+    }
+    .btn-hero-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px rgba(15, 118, 110, 0.42);
+    }
+    .hero-micro-note {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12.8px;
+        color: #ffffff;
+        font-weight: 500;
+    }
+    .hero-micro-note i {
+        color: #fef08a;
+    }
+
+    /* เวทีจัดวางการ์ดขวา + ตัวการ์ตูนพรีเซนเตอร์แอบชะโงกหลังขอบซ้าย */
+    .hero-right-stage {
+        position: relative;
+        z-index: 2;
+        padding-left: 48px;
+    }
+
+    .advisor-presenter-peek {
+        position: absolute;
+        left: -26px;
+        bottom: 10px;
+        width: 136px;
+        height: 186px;
+        z-index: 1;
+        transform-origin: bottom right;
+        pointer-events: none;
+        filter: drop-shadow(0 8px 16px rgba(15, 118, 110, 0.28));
+        animation: advisorPeekSlide 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards,
+                   advisorIdleFloat 3.8s ease-in-out 1.4s infinite;
+    }
+    .advisor-presenter-peek svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+    @keyframes advisorPeekSlide {
+        0% { opacity: 0; transform: translateX(52px) translateY(14px) rotate(3deg); }
+        100% { opacity: 1; transform: translateX(0px) translateY(0px) rotate(-10deg); }
+    }
+    @keyframes advisorIdleFloat {
+        0%, 100% { transform: rotate(-10deg) translateY(0px); }
+        50% { transform: rotate(-7.5deg) translateY(-4px); }
+    }
+
+    /* การ์ดข้อมูลด้านขวาใน Hero Cover */
+    .hero-wellness-card {
+        position: relative;
+        z-index: 2;
+        background: rgba(255, 255, 255, 0.98);
+        border: 2px solid #99f6e4;
+        border-radius: 22px;
+        padding: 22px;
+        box-shadow: 0 16px 34px rgba(15, 118, 110, 0.22);
+        color: var(--text-dark);
+    }
+    .hw-top-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+    .hw-label {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: #64748b;
+    }
+    .hw-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        background: var(--teal-soft);
+        color: var(--teal-deep);
+        font-size: 11px;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        white-space: nowrap;
+    }
+    .hw-big-num {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--teal-main);
+        line-height: 1.15;
+        margin-bottom: 4px;
+    }
+    .hw-sub-desc {
+        font-size: 12.5px;
+        color: #475569;
+        margin-bottom: 13px;
+        padding-bottom: 13px;
+        border-bottom: 1px dashed #5eead4;
+    }
+    .hw-feature-pills {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .hw-pill-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: #1e293b;
+        background: #f0fdfa;
+        padding: 8px 11px;
+        border-radius: 12px;
+        border: 1px solid #ccfbf1;
+    }
+    .hw-pill-icon {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+        flex-shrink: 0;
+    }
+    .hw-pill-icon.teal { background: #ccfbf1; color: #0f766e; }
+    .hw-pill-icon.orange { background: #ffedd5; color: #e86614; }
+    .hw-pill-icon.rose { background: #ffe4e6; color: #e11d48; }
+
+    /* =========================================================
+       2. ส่วนเนื้อหาด้านล่างทั้งหมดเป็นสีส้ม FWD มาตรฐาน
+       ========================================================= */
+    .funnel-section {
+        margin-top: 42px;
+    }
+    .funnel-header {
+        text-align: center;
+        margin-bottom: 24px;
+    }
+    .funnel-header .eyebrow {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 6px;
+        display: block;
+    }
+    .funnel-header h2 {
+        margin: 0;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--text-dark);
+    }
+    .funnel-header h2 span {
+        color: var(--primary);
+    }
+    .funnel-header p {
+        margin: 8px auto 0;
+        font-size: 15px;
+        color: var(--text-muted);
+        max-width: 680px;
+    }
+
+    /* --- Pain Points Grid --- */
+    .pain-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .pain-card {
+        position: relative;
+        background: white;
+        border-radius: var(--radius-lg);
+        padding: 24px;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid #ffe4d1;
+        border-top: 3px solid var(--primary);
+        transition: transform 0.2s, box-shadow 0.2s;
+        min-width: 0;
+    }
+    .pain-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-md);
+    }
+    .pain-icon {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        background: var(--primary-light);
+        color: var(--primary);
+        border: 1px solid #ffdcc4;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 25px;
+    }
+    .pain-tag {
+        display: inline-block;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #be123c;
+        background: #fff1f2;
+        padding: 3px 10px;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        max-width: calc(100% - 68px);
+    }
+    .pain-card h3 {
+        margin: 0 0 10px 0;
+        padding-right: 68px;
+        font-size: 17.5px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.35;
+    }
+    .pain-card p {
+        margin: 0;
+        font-size: 13.8px;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+
+    /* --- Selling Points & Waiting Period --- */
+    .usp-wrapper-card {
+        background: white;
+        border-radius: 24px;
+        padding: 32px 28px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .usp-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        align-items: start;
+    }
+    .usp-card {
+        border-radius: var(--radius-lg);
+        border: 1.5px solid #ffe4d1;
+        background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+        overflow: hidden;
+        transition: all 0.25s ease;
+        min-width: 0;
+    }
+    .usp-card.open {
+        border-color: var(--primary);
+        box-shadow: 0 6px 18px rgba(232, 102, 20, 0.08);
+    }
+    .usp-header-btn {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 18px 20px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        text-align: left;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        color: var(--text-dark);
+    }
+    .usp-icon {
+        width: 42px; height: 42px;
+        border-radius: 12px;
+        background: var(--primary);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        flex-shrink: 0;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+    .usp-title-text {
+        flex: 1;
+        min-width: 0;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.35;
+    }
+    .usp-triangle {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+        flex-shrink: 0;
+        transition: transform 0.25s ease, background 0.2s;
+    }
+    .usp-card.open .usp-triangle {
+        transform: rotate(180deg);
+        background: var(--primary);
+        color: white;
+    }
+    .usp-body {
+        display: none;
+        padding: 0 20px 18px 76px;
+        font-size: 13.8px;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+    .usp-card.open .usp-body {
+        display: block;
+    }
+
+    .wp-mini-list {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-top: 8px;
+    }
+    .wp-mini-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+        background: #ffffff;
+        border: 1px solid #f1e4d8;
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-size: 12.5px;
+    }
+    .wp-mini-row span.wp-badge {
+        color: var(--primary);
+        font-weight: 700;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+    .wp-mini-row span.wp-desc {
+        color: var(--text-dark);
+        text-align: right;
+    }
+
+    /* --- Calculator & Coverage Layout --- */
+    .calc-container {
+        display: grid;
+        grid-template-columns: 440px 1fr;
+        gap: 28px;
+        align-items: stretch;
+    }
+
+    .left-panel, .right-panel {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        min-width: 0;
+    }
+
+    .card {
+        background: var(--card-bg);
+        border-radius: var(--radius-lg);
+        padding: 24px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    .section-title {
+        font-size: 19px;
+        font-weight: 700;
+        margin: 0 0 18px 0;
+        color: var(--text-dark);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .section-title .icon-badge {
+        width: 36px; height: 36px;
+        border-radius: 10px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+
+    /* Form Controls */
+    .form-row { display: flex; gap: 12px; margin-bottom: 18px; }
+    .form-group { margin-bottom: 18px; flex: 1; min-width: 0; }
+    .form-group:last-child { margin-bottom: 0; }
+    .form-group label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+    }
+
+    .btn-select-group {
+        display: flex;
+        background: #f1f5f9;
+        padding: 4px;
+        border-radius: var(--radius-md);
+        gap: 4px;
+    }
+    .btn-select {
+        flex: 1;
+        padding: 10px 8px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-muted);
+        border-radius: 10px;
+        transition: all 0.25s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+    .btn-select:hover:not(.active) { color: var(--text-dark); }
+    .btn-select.active {
+        background: var(--primary);
+        color: white;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+
+    .occ-note {
+        color: var(--c-red-note);
+        font-size: 12px;
+        font-weight: 500;
+        margin-top: 6px;
+    }
+
+    input[type="number"] {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1.5px solid var(--border-color);
+        border-radius: var(--radius-sm);
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-dark);
+        background-color: white;
+        outline: none;
+        transition: all 0.2s;
+        height: 44px;
+        text-align: center;
+    }
+    input[type="number"]:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(232, 102, 20, 0.12);
+    }
+
+    /* 5-Tier Plan Grid (S, M, L, XL, XXL) */
+    .plan-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+    }
+    .plan-card {
+        position: relative;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 14px 4px 12px;
+        text-align: center;
+        cursor: pointer;
+        background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+        transition: all 0.22s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-width: 0;
+        box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    }
+    .plan-card:hover {
+        border-color: var(--primary);
+        background: var(--primary-light);
+        transform: translateY(-2px);
+    }
+    .plan-card i {
+        color: var(--teal-main);
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+    .plan-card .p-name {
+        font-weight: 800;
+        font-size: 17px;
+        color: var(--primary);
+        margin-bottom: 3px;
+        line-height: 1.1;
+    }
+    .plan-card .p-room {
+        font-size: 11px;
+        color: var(--text-dark);
+        font-weight: 600;
+        white-space: nowrap;
+    }
+    .plan-card.active {
+        background: linear-gradient(145deg, #e86614 0%, #f58220 100%);
+        border-color: #c9520a;
+        box-shadow: 0 8px 18px rgba(232, 102, 20, 0.32);
+        transform: translateY(-2px);
+    }
+    .plan-card.active i,
+    .plan-card.active .p-name,
+    .plan-card.active .p-room {
+        color: white !important;
+    }
+    .plan-rec-badge {
+        position: absolute;
+        top: -8px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #1e293b;
+        color: #ffffff !important;
+        font-size: 9.5px;
+        font-weight: 700;
+        padding: 1px 7px;
+        border-radius: 999px;
+        white-space: nowrap;
+    }
+
+    /* Summary Highlights Card in Left Panel */
+    .left-panel .card:last-child {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 22px 22px;
+        background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+        border: 1.5px solid #ffdcc4;
+    }
+    .benefits-list {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .benefit-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 16px;
+        border-radius: 16px;
+        background: #ffffff;
+        border: 1px solid #f1e4d8;
+        border-left: 5px solid var(--primary);
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .benefit-item:hover {
+        transform: translateX(2px);
+        box-shadow: 0 6px 16px rgba(232, 102, 20, 0.09);
+    }
+    .benefit-item.b-room { border-left-color: #e86614; background: linear-gradient(90deg, #fff8f3 0%, #ffffff 42%); }
+    .benefit-item.b-icu { border-left-color: #0284c7; background: linear-gradient(90deg, #f0f9ff 0%, #ffffff 42%); }
+    .benefit-item.b-surg { border-left-color: #0d9488; background: linear-gradient(90deg, #f0fdfa 0%, #ffffff 42%); }
+    .benefit-item.b-ci { border-left-color: #db2777; background: linear-gradient(90deg, #fdf2f8 0%, #ffffff 42%); }
+
+    .benefit-left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+    }
+    .benefit-icon {
+        width: 44px; height: 44px;
+        border-radius: 12px;
+        background: var(--primary-light);
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 19px;
+        flex-shrink: 0;
+    }
+    .benefit-item.b-room .benefit-icon { background: #ffedd5; color: #e86614; }
+    .benefit-item.b-icu .benefit-icon { background: #e0f2fe; color: #0284c7; }
+    .benefit-item.b-surg .benefit-icon { background: #ccfbf1; color: #0d9488; }
+    .benefit-item.b-ci .benefit-icon { background: #fce7f3; color: #db2777; }
+
+    .benefit-text { min-width: 0; }
+    .benefit-text strong {
+        display: block;
+        font-size: 14.5px;
+        color: var(--text-dark);
+        font-weight: 700;
+        line-height: 1.3;
+    }
+    .benefit-text span {
+        font-size: 12px;
+        color: var(--text-muted);
+        line-height: 1.35;
+        display: block;
+        margin-top: 2px;
+    }
+    .benefit-val-box {
+        margin-left: auto;
+        text-align: right;
+        flex-shrink: 0;
+        background: var(--primary-light);
+        border: 1px solid #ffdcc4;
+        padding: 6px 12px;
+        border-radius: 12px;
+    }
+    .benefit-item.b-icu .benefit-val-box { background: #f0f9ff; border-color: #bae6fd; }
+    .benefit-item.b-surg .benefit-val-box { background: #f0fdfa; border-color: #99f6e4; }
+    .benefit-item.b-ci .benefit-val-box { background: #fdf2f8; border-color: #fbcfe8; }
+
+    .benefit-val {
+        display: block;
+        font-weight: 800;
+        font-size: 19px;
+        color: var(--primary);
+        line-height: 1.1;
+        letter-spacing: -0.3px;
+        white-space: nowrap;
+    }
+    .benefit-item.b-icu .benefit-val { color: #0369a1; }
+    .benefit-item.b-surg .benefit-val { color: #0f766e; }
+    .benefit-item.b-ci .benefit-val { color: #be185d; }
+
+    .benefit-unit {
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-muted);
+        margin-top: 2px;
+    }
+
+    /* Coverage Hero Card (ธีมสีส้ม FWD) */
+    .coverage-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+        overflow: hidden;
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .cov-hero {
+        background: linear-gradient(135deg, #e86614 0%, #f58220 100%);
+        color: white;
+        padding: 26px 28px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+    .cov-hero-label {
+        font-size: 13px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255, 255, 255, 0.22);
+        padding: 5px 14px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+    }
+    .cov-hero-amount {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.5px;
+    }
+    .cov-hero-sub {
+        font-size: 13.5px;
+        opacity: 0.95;
+        margin-top: 8px;
+        line-height: 1.5;
+    }
+
+    /* กล่องเบี้ยรวมต่อปี */
+    .cov-price-pill {
+        background: #ffffff;
+        color: var(--text-dark);
+        border-radius: 18px;
+        padding: 16px 22px;
+        text-align: right;
+        flex-shrink: 0;
+        min-width: 215px;
+        box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+        border: 2px solid #fff5ee;
+        position: relative;
+    }
+    .cov-price-pill .price-badge-top {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--primary);
+        background: var(--primary-light);
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 6px;
+    }
+    .cov-price-pill .price-main-line {
+        display: flex;
+        align-items: baseline;
+        justify-content: flex-end;
+        gap: 5px;
+        white-space: nowrap;
+    }
+    .cov-price-pill strong {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--primary);
+        line-height: 1.05;
+        letter-spacing: -0.5px;
+    }
+    .cov-price-pill small {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--text-muted);
+    }
+
+    .cov-breakdown {
+        padding: 16px 26px;
+        background: #fffaf6;
+        border-bottom: 1px solid #f1f5f9;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+    .cov-break-box {
+        background: white;
+        border: 1px solid #ffe4d1;
+        border-radius: 14px;
+        padding: 13px 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+    .cov-break-box .cb-title { font-size: 13px; color: var(--text-dark); font-weight: 600; }
+    .cov-break-box .cb-sub { font-size: 11.5px; color: var(--primary); font-weight: 500; margin-top: 2px; }
+    .cov-break-box .cb-val { font-size: 16px; font-weight: 700; color: var(--primary); white-space: nowrap; }
+
+    /* Coverage Table (ขยายตัวเลขให้ใหญ่เด่นชัดอ่านง่าย) */
+    .coverage-table-container {
+        background: #ffffff;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+        overflow: hidden;
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .coverage-table-header {
+        background: #1e293b;
+        color: #ffffff;
+        padding: 14px 20px;
+        font-weight: 600;
+        font-size: 15.5px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .coverage-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .coverage-table th, .coverage-table td {
+        padding: 12px 20px;
+        text-align: right;
+        border-bottom: 1px solid #f1f5f9;
+        color: var(--text-dark);
+    }
+    .coverage-table td:first-child {
+        text-align: left;
+        width: 66%;
+        font-weight: 500;
+    }
+    .coverage-table td:last-child {
+        color: var(--primary);
+        font-weight: 800;
+        font-size: 18px;
+        letter-spacing: -0.3px;
+        white-space: nowrap;
+    }
+    .coverage-table tr.row-highlight-room {
+        background: #fffcf9;
+    }
+    .coverage-table tr.row-highlight-room td:last-child {
+        font-size: 20px;
+        color: var(--primary-dark);
+    }
+    .table-section-1 { background-color: #fff5ee !important; color: #c9520a !important; font-weight: 700; font-size: 14.5px; }
+    .table-section-2 { background-color: #f0f9ff !important; color: #0369a1 !important; font-weight: 700; font-size: 14.5px; }
+    .table-section-3 { background-color: #fef2f2 !important; color: #be123c !important; font-weight: 700; font-size: 14.5px; }
+    .table-section-1 td, .table-section-2 td, .table-section-3 td { text-align: left !important; }
+
+    /* --- Official Brochure Button (Full Width) --- */
+    .btn-brochure-full {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #ffffff;
+        padding: 15px 18px;
+        border-radius: 14px;
+        text-decoration: none;
+        transition: all 0.22s ease;
+        box-shadow: var(--shadow-sm);
+        border: 1.5px solid #ffdcc4;
+        border-left: 5px solid var(--primary);
+    }
+    .btn-brochure-full:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+        background: var(--primary-light);
+        border-color: var(--primary);
+    }
+    .brochure-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 17px;
+        flex-shrink: 0;
+        color: var(--primary);
+        background: var(--primary-light);
+    }
+    .brochure-text { flex: 1; margin-left: 12px; min-width: 0; }
+    .brochure-text h4 { margin: 0; font-size: 14.5px; font-weight: 700; color: var(--text-dark); line-height: 1.3; }
+    .brochure-text p { margin: 3px 0 0 0; font-size: 12px; color: var(--text-muted); line-height: 1.3; }
+    .brochure-arrow { color: var(--primary); font-size: 14px; margin-left: 8px; flex-shrink: 0; }
+
+    /* --- Lead Capture CTA Box --- */
+    .line-lead-box {
+        background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+        border: 1.5px solid #86efac;
+        border-radius: var(--radius-lg);
+        padding: 22px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+    }
+    .line-lead-text { min-width: 0; }
+    .line-lead-text h4 { margin: 0 0 5px 0; font-size: 17px; font-weight: 700; color: #14532d; }
+    .line-lead-text p { margin: 0; font-size: 13.5px; color: #166534; line-height: 1.5; }
+    .btn-line-cta {
+        background: var(--secondary);
+        color: white;
+        padding: 14px 22px;
+        border-radius: 14px;
+        border: none;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15.5px;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        white-space: nowrap;
+        box-shadow: 0 8px 20px rgba(6, 199, 85, 0.3);
+        transition: all 0.25s ease;
+        flex-shrink: 0;
+    }
+    .btn-line-cta:hover { background: var(--secondary-dark); transform: translateY(-2px); }
+
+    /* --- 5. FAQ Accordion --- */
+    .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 860px;
+        margin: 0 auto;
+    }
+    .faq-item {
+        background: white;
+        border-radius: var(--radius-md);
+        border: 1px solid var(--border-color);
+        overflow: hidden;
+    }
+    .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 18px 22px;
+        text-align: left;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15.5px;
+        font-weight: 600;
+        color: var(--text-dark);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+    }
+    .faq-question i { color: var(--primary); transition: transform 0.25s ease; flex-shrink: 0; }
+    .faq-item.open .faq-question i { transform: rotate(180deg); }
+    .faq-answer {
+        display: none;
+        padding: 12px 22px 18px 22px;
+        font-size: 14px;
+        color: var(--text-muted);
+        line-height: 1.65;
+        border-top: 1px dashed #f1f5f9;
+    }
+    .faq-item.open .faq-answer { display: block; }
+
+    /* --- Agent Profile Card --- */
+    .agent-card {
+        margin-top: 36px;
+        background: linear-gradient(145deg, #ffffff 0%, #fffaf6 100%);
+        border-radius: var(--radius-lg);
+        padding: 26px 30px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid #ffe4d1;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .agent-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary), #ff944d);
+    }
+    .agent-info-wrapper { display: flex; align-items: center; gap: 20px; min-width: 0; }
+    .agent-photo {
+        width: 92px; height: 92px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: top center;
+        border: 3px solid white;
+        box-shadow: 0 6px 16px rgba(232, 102, 20, 0.18);
+        flex-shrink: 0;
+    }
+    .agent-role-badge {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--primary);
+        background: var(--primary-light);
+        padding: 2px 10px;
+        border-radius: 999px;
+        margin-left: 6px;
+        vertical-align: middle;
+    }
+    .agent-meta { font-size: 13.5px; color: var(--text-muted); margin-top: 6px; line-height: 1.6; }
+    .agent-meta strong { color: var(--text-dark); }
+    .agent-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-call {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: var(--primary);
+        color: white;
+        padding: 12px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-size: 14.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(232, 102, 20, 0.25);
+    }
+    .btn-call:hover { background: var(--primary-dark); transform: translateY(-2px); }
+
+    /* --- Floating Glass Sticky Bar --- */
+    .sticky-bar {
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 40px);
+        max-width: 1100px;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow: 0 12px 35px rgba(15, 23, 42, 0.14);
+        padding: 14px 24px;
+        z-index: 1000;
+        display: none;
+        border-radius: 18px;
+        border: 1px solid rgba(232, 102, 20, 0.25);
+    }
+    .sticky-bar.show {
+        display: block;
+        animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes slideUp {
+        from { transform: translate(-50%, 100px); opacity: 0; }
+        to { transform: translate(-50%, 0); opacity: 1; }
+    }
+    .sticky-content { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+    .sticky-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .sticky-gender-avatar {
+        width: 46px; height: 46px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 19px;
+        flex-shrink: 0;
+        color: white;
+    }
+    .sticky-gender-avatar.male { background: #1e293b; border: 2px solid var(--primary); }
+    .sticky-gender-avatar.female { background: var(--primary); border: 2px solid #ffdcc4; }
+
+    .sticky-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .btn-home-bottom {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: #ffffff;
+        color: #374151;
+        border: 1.5px solid #d1d5db;
+        padding: 11px 16px;
+        border-radius: 12px;
+        font-family: 'Prompt', sans-serif;
+        font-size: 14.5px;
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: 0.2s;
+    }
+    .btn-home-bottom:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
+    .btn-line {
+        background: var(--secondary);
+        color: white;
+        padding: 12px 22px;
+        border-radius: 12px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+        border: none;
+        cursor: pointer;
+        font-family: 'Prompt', sans-serif;
+        font-size: 15px;
+        box-shadow: 0 4px 14px rgba(6, 199, 85, 0.3);
+        transition: 0.2s;
+    }
+    .btn-line:hover { background: var(--secondary-dark); }
+
+    /* =========================================================
+       MOBILE & TABLET RESPONSIVE OPTIMIZATION
+       ========================================================= */
+    @media (max-width: 960px) {
+        .wrapper { padding: 0 14px; }
+        .hero-section { padding-top: 14px; }
+
+        .hero-prima-cover {
+            grid-template-columns: 1fr;
+            padding: 24px 18px 20px;
+            gap: 18px;
+            border-radius: 20px;
+        }
+        .med-bg-1, .med-bg-2, .med-bg-3 { display: none; }
+
+        .hero-left-content { padding-right: 0; }
+        .hero-teal-badge {
+            font-size: 11.5px;
+            padding: 5px 12px;
+            margin-bottom: 12px;
+        }
+        .hero-prima-cover h1 {
+            font-size: 22px;
+            line-height: 1.32;
+            margin-bottom: 10px;
+        }
+        .hero-prima-cover p {
+            font-size: 13.5px;
+            line-height: 1.55;
+            margin-bottom: 16px;
+        }
+        .hero-cta-group {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 8px;
+        }
+        .btn-hero-primary {
+            width: 100%;
+            padding: 12px 18px;
+            font-size: 15px;
+        }
+        .hero-micro-note {
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        /* จัดวางพรีเซนเตอร์แอบชะโงกมุมบนขวาของการ์ดขาวบนมือถือ */
+        .hero-right-stage {
+            padding-left: 0;
+            margin-top: 40px;
+        }
+        .advisor-presenter-peek {
+            left: auto;
+            right: 12px;
+            bottom: auto;
+            top: -62px;
+            width: 84px;
+            height: 114px;
+            transform-origin: bottom center;
+            animation: advisorMobilePeek 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes advisorMobilePeek {
+            0% { opacity: 0; transform: translateY(24px) rotate(0deg); }
+            100% { opacity: 1; transform: translateY(0px) rotate(6deg); }
+        }
+
+        .hero-wellness-card {
+            padding: 16px;
+            border-radius: 16px;
+        }
+        .hw-top-row { padding-right: 76px; }
+        .hw-tag { display: none; }
+        .hw-big-num { font-size: 26px; }
+        .hw-sub-desc { font-size: 12px; margin-bottom: 10px; padding-bottom: 10px; }
+        .hw-feature-pills { gap: 6px; }
+        .hw-pill-item { font-size: 12px; padding: 7px 10px; }
+
+        .funnel-section { margin-top: 30px; }
+        .funnel-header { margin-bottom: 18px; }
+        .funnel-header .eyebrow { font-size: 11.5px; margin-bottom: 4px; }
+        .funnel-header h2 { font-size: 20px; line-height: 1.32; }
+        .funnel-header p { font-size: 13.5px; margin-top: 6px; }
+
+        .pain-grid { grid-template-columns: 1fr; gap: 12px; }
+        .pain-card {
+            display: block;
+            padding: 18px 16px;
+            border-radius: 16px;
+            border-top: 1px solid #ffe4d1;
+            border-left: 4px solid var(--primary);
+        }
+        .pain-icon {
+            top: 16px;
+            right: 16px;
+            width: 48px;
+            height: 48px;
+            border-radius: 13px;
+            font-size: 21px;
+        }
+        .pain-tag {
+            max-width: calc(100% - 58px);
+            margin-bottom: 8px;
+        }
+        .pain-card h3 {
+            padding-right: 58px;
+            font-size: 15.5px;
+            margin-bottom: 6px;
+        }
+        .pain-card p { font-size: 13px; line-height: 1.55; }
+
+        .usp-wrapper-card { padding: 20px 14px; border-radius: 20px; }
+        .usp-grid { grid-template-columns: 1fr; gap: 10px; }
+        .usp-header-btn { padding: 14px 14px; gap: 11px; }
+        .usp-icon { width: 38px; height: 38px; font-size: 16px; border-radius: 10px; }
+        .usp-title-text { font-size: 14.5px; }
+        .usp-triangle { width: 26px; height: 26px; font-size: 12px; }
+        .usp-body { padding: 0 14px 14px 63px; font-size: 13px; line-height: 1.55; }
+
+        .calc-container { grid-template-columns: 1fr; gap: 18px; }
+        .card { padding: 20px 16px; border-radius: 18px; }
+        .section-title { font-size: 17px; margin-bottom: 14px; flex-wrap: wrap; }
+        .plan-card .p-name { font-size: 15px; }
+        .plan-card .p-room { font-size: 9.5px; }
+
+        .benefit-item { padding: 12px 12px; gap: 10px; }
+        .benefit-icon { width: 38px; height: 38px; font-size: 16px; }
+        .benefit-text strong { font-size: 13.5px; }
+        .benefit-val-box { padding: 5px 10px; }
+        .benefit-val { font-size: 17px; }
+
+        .cov-hero { flex-direction: column; align-items: flex-start; padding: 20px 18px; gap: 14px; }
+        .cov-hero-amount { font-size: 30px; }
+        .cov-hero-sub { font-size: 12.5px; }
+        .cov-price-pill {
+            width: 100%;
+            min-width: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: left;
+            padding: 12px 16px;
+            border-radius: 14px;
+        }
+        .cov-price-pill .price-badge-top {
+            margin-bottom: 0;
+            font-size: 12.5px;
+            padding: 4px 10px;
+        }
+        .cov-price-pill strong { font-size: 26px; }
+        .cov-breakdown { grid-template-columns: 1fr; padding: 14px 16px; gap: 10px; }
+
+        .coverage-table th, .coverage-table td { padding: 11px 14px; font-size: 13px; }
+        .coverage-table td:first-child { width: 58%; }
+        .coverage-table td:last-child { font-size: 15.5px; }
+        .coverage-table tr.row-highlight-room td:last-child { font-size: 18px; }
+
+        .line-lead-box {
+            flex-direction: column;
+            align-items: stretch;
+            text-align: center;
+            padding: 20px 16px;
+            gap: 14px;
+        }
+        .line-lead-text h4 { font-size: 16px; }
+        .line-lead-text p { font-size: 13px; }
+        .btn-line-cta { width: 100%; padding: 13px 18px; font-size: 15px; }
+
+        .faq-question { padding: 15px 16px; font-size: 14.5px; }
+        .faq-answer { padding: 10px 16px 15px; font-size: 13px; }
+
+        .agent-card {
+            flex-direction: column;
+            align-items: stretch;
+            padding: 20px 16px;
+            margin-top: 24px;
+        }
+        .agent-info-wrapper { gap: 14px; }
+        .agent-photo { width: 72px; height: 72px; }
+        .agent-btns { flex-direction: column; }
+        .btn-call { width: 100%; }
+
+        .sticky-bar {
+            bottom: 0;
+            width: 100%;
+            border-radius: 16px 16px 0 0;
+            padding: 10px 12px;
+        }
+        .sticky-gender-avatar { display: none; }
+        .btn-home-bottom { padding: 9px 11px; font-size: 13px; }
+        .btn-line { padding: 10px 14px; font-size: 13.5px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- 1. HERO COVER (โทนเขียวมรกต-ทีล + พรีเซนเตอร์แอบชะโงกยิ้มหลังกรอบขาว) -->
+    <section class="hero-section">
+        <div class="hero-prima-cover">
+            <!-- ไอคอนทางการแพทย์ตกแต่งพื้นหลัง -->
+            <div class="hero-medical-bg-icons">
+                <i class="fa-solid fa-house-medical med-bg-1"></i>
+                <i class="fa-solid fa-stethoscope med-bg-2"></i>
+                <i class="fa-solid fa-heart-pulse med-bg-3"></i>
+            </div>
+
+            <div class="hero-left-content">
+                <div class="hero-teal-badge">
+                    <i class="fa-solid fa-shield-heart"></i> ประกันสุขภาพคุ้มค่า • FWD Prima Care
+                </div>
+                <h1>ประกันสุขภาพเบี้ยเบา เข้าถึงง่าย<br><span>เลือกค่าห้องได้สูงสุด 7,500 บาท/วัน</span></h1>
+                <p>เริ่มต้นวางแผนสุขภาพอย่างชาญฉลาด <strong>เลือกได้ 5 ระดับแผน (S – XXL)</strong> คุ้มครองครบทั้งผู้ป่วยใน ผ่าตัด อุบัติเหตุฉุกเฉิน 24 ชม. <strong>พร้อมรับวงเงินเพิ่มพิเศษเมื่อป่วย 3 โรคร้ายแรง</strong></p>
+                <div class="hero-cta-group">
+                    <a href="#calculator-section" class="btn-hero-primary">
+                        <i class="fa-solid fa-calculator"></i> คำนวณเบี้ยประกันตามแผนค่าห้อง
+                    </a>
+                    <span class="hero-micro-note"><i class="fa-solid fa-circle-check"></i> รับส่วนลด 10% ปีถัดไปหากไม่มีเคลม</span>
+                </div>
+            </div>
+
+            <!-- พื้นที่ด้านขวา: พรีเซนเตอร์แอบชะโงกยิ้ม + การ์ดสรุปจุดเด่น -->
+            <div class="hero-right-stage">
+                <div class="advisor-presenter-peek" aria-hidden="true">
+                    <svg viewBox="0 0 210 290" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="advSkin" cx="45%" cy="40%" r="60%">
+                                <stop offset="0%" stop-color="#ffe8d6"/>
+                                <stop offset="70%" stop-color="#fdd0b1"/>
+                                <stop offset="100%" stop-color="#f3b692"/>
+                            </radialGradient>
+                            <linearGradient id="advHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#3b261d"/>
+                                <stop offset="60%" stop-color="#24150f"/>
+                                <stop offset="100%" stop-color="#140b08"/>
+                            </linearGradient>
+                            <linearGradient id="advCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#ffffff"/>
+                                <stop offset="75%" stop-color="#f8fafc"/>
+                                <stop offset="100%" stop-color="#e2e8f0"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- ผมด้านหลัง -->
+                        <path d="M52,115 C38,145 42,190 62,210 L145,205 C160,180 162,140 148,112 Z" fill="url(#advHair)"/>
+                        <!-- เสื้อกาวน์/ยูนิฟอร์มสีขาว -->
+                        <path d="M58,285 L64,205 C67,183 84,173 108,173 L145,173 C164,173 175,186 178,208 L184,285 Z" fill="url(#advCoat)" stroke="#cbd5e1" stroke-width="2"/>
+                        <!-- ปกเสื้อสีทีล -->
+                        <path d="M84,174 L108,216 L132,174" fill="none" stroke="#0d9488" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M84,174 L108,216 L132,174 Z" fill="#ccfbf1" opacity="0.65"/>
+
+                        <!-- แขนซ้ายยกผายมือทักทาย -->
+                        <path d="M66,196 C42,194 26,178 24,156 C23,147 32,142 39,148 C45,163 56,172 72,175 Z" fill="url(#advCoat)" stroke="#cbd5e1" stroke-width="2"/>
+                        <path d="M24,156 C15,152 12,141 18,136 C21,134 25,137 26,141 C26,133 32,130 36,135 C39,139 38,148 35,154 Z" fill="url(#advSkin)"/>
+
+                        <!-- หูฟังแพทย์ -->
+                        <path d="M84,176 C78,204 86,232 108,236 C128,239 138,212 132,176" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+                        <circle cx="108" cy="238" r="10" fill="#14b8a6" stroke="#0f766e" stroke-width="2.5"/>
+                        <circle cx="108" cy="238" r="4" fill="#ffffff"/>
+
+                        <!-- ลำคอ -->
+                        <rect x="96" y="152" width="24" height="26" rx="10" fill="url(#advSkin)"/>
+                        <!-- ใบหน้า -->
+                        <path d="M64,104 C64,70 152,70 152,104 C152,138 134,160 108,160 C82,160 64,138 64,104 Z" fill="url(#advSkin)"/>
+                        <!-- แก้มชมพูระเรื่อ -->
+                        <ellipse cx="81" cy="124" rx="10" ry="6" fill="#fb7185" opacity="0.32"/>
+                        <ellipse cx="135" cy="124" rx="10" ry="6" fill="#fb7185" opacity="0.32"/>
+
+                        <!-- คิ้วและดวงตา -->
+                        <path d="M77,96 Q87,90 97,95" fill="none" stroke="#3b261d" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M119,95 Q129,90 139,96" fill="none" stroke="#3b261d" stroke-width="3" stroke-linecap="round"/>
+                        <ellipse cx="87" cy="108" rx="7.5" ry="8.5" fill="#1e1b18"/>
+                        <circle cx="84.5" cy="105" r="2.8" fill="#ffffff"/>
+                        <ellipse cx="129" cy="108" rx="7.5" ry="8.5" fill="#1e1b18"/>
+                        <circle cx="126.5" cy="105" r="2.8" fill="#ffffff"/>
+
+                        <!-- รอยยิ้มกว้างสดใส -->
+                        <path d="M93,132 Q108,148 123,132 Z" fill="#e11d48"/>
+                        <path d="M96,133 Q108,138 120,133 Z" fill="#ffffff"/>
+
+                        <!-- ผมหน้าม้า -->
+                        <path d="M62,106 C60,68 95,54 126,60 C148,64 156,84 153,106 C147,88 134,78 118,74 C104,86 84,92 62,106 Z" fill="url(#advHair)"/>
+                        <!-- กิ๊บติดผมสีส้ม FWD -->
+                        <rect x="128" y="72" width="14" height="5" rx="2.5" fill="#e86614" transform="rotate(22 128 72)"/>
+                    </svg>
+                </div>
+
+                <div class="hero-wellness-card">
+                    <div class="hw-top-row">
+                        <span class="hw-label">วงเงินค่าห้องและอาหารสูงสุด</span>
+                        <span class="hw-tag"><i class="fa-solid fa-bed-pulse"></i> 5 แผนให้เลือก</span>
+                    </div>
+                    <div class="hw-big-num">7,500 บ. / วัน</div>
+                    <div class="hw-sub-desc">เลือกแผน S, M, L, XL, XXL ให้ลงตัวกับงบประมาณของคุณ</div>
+                    <div class="hw-feature-pills">
+                        <div class="hw-pill-item">
+                            <span class="hw-pill-icon teal"><i class="fa-solid fa-bed"></i></span>
+                            <span>ค่าห้อง ICU สูงสุด 15,000 บาท/วัน (2 เท่าของค่าห้องปกติ)</span>
+                        </div>
+                        <div class="hw-pill-item">
+                            <span class="hw-pill-icon orange"><i class="fa-solid fa-scalpel"></i></span>
+                            <span>ค่าผ่าตัดและหัตถการ สูงสุด 180,000 บาท/ครั้ง</span>
+                        </div>
+                        <div class="hw-pill-item">
+                            <span class="hw-pill-icon rose"><i class="fa-solid fa-heart-pulse"></i></span>
+                            <span>เพิ่มวงเงินพิเศษอีกเท่าตัว เมื่อป่วย 3 โรคร้ายแรง</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PAIN POINTS (ทำไมควรมี FWD Prima Care?) -->
+    <section class="funnel-section" id="why-prima-section">
+        <div class="funnel-header">
+            <span class="eyebrow">ประกันสุขภาพเริ่มต้นที่ใครๆ ก็มีได้</span>
+            <h2>ทำไมวัยทำงานและครอบครัวถึงเลือก <span>FWD Prima Care?</span></h2>
+            <p>3 จุดเด่นที่ช่วยให้คุณเข้าโรงพยาบาลเอกชนได้สบายใจ... โดยไม่ต้องจ่ายค่าเบี้ยรายปีสูงเกินจำเป็น</p>
+        </div>
+
+        <div class="pain-grid">
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-bed-pulse"></i></div>
+                <span class="pain-tag">ปัญหา: สวัสดิการค่าห้องไม่พอ ต้องจ่ายส่วนต่างเพิ่ม</span>
+                <h3>1. เลือกแผนค่าห้องได้ตามใจ (S – XXL)</h3>
+                <p>ปรับระดับค่าห้องและค่าอาหารได้ตั้งแต่ 1,500 ถึง 7,500 บาท/วัน ใช้เสริมสวัสดิการบริษัทหรือประกันสังคมที่มีอยู่แล้วให้ครอบคลุมห้องเดี่ยวโรงพยาบาลเอกชนได้พอดี</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-bolt"></i></div>
+                <span class="pain-tag">ปัญหา: อุบัติเหตุและผ่าตัดเล็กเกิดขึ้นได้ทุกเมื่อ</span>
+                <h3>2. คุ้มครองอุบัติเหตุฉุกเฉิน 24 ชม. & ผ่าตัดเล็ก</h3>
+                <p>เกิดอุบัติเหตุฉุกเฉินเข้ารับการรักษาได้ทันทีสูงสุด 20,000 บาท/ครั้ง รวมถึงค่ารักษาพยาบาลโดยการผ่าตัดเล็ก (Minor Surgery) ไม่ต้องนอนโรงพยาบาลก็เบิกได้</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                <span class="pain-tag">ปัญหา: ป่วยโรคร้ายแรงค่าผ่าตัดพุ่งสูง</span>
+                <h3>3. เพิ่มวงเงินพิเศษเมื่อป่วย 3 โรคร้ายแรง</h3>
+                <p>เพิ่มวงเงินค่ารักษาและค่าผ่าตัดให้อีกเท่าตัว (สูงสุด 180,000 บาท) เมื่อเจ็บป่วยด้วยโรคมะเร็งระยะลุกลาม กล้ามเนื้อหัวใจตายเฉียบพลัน หรือโรคหลอดเลือดสมอง</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SELLING POINTS & WAITING PERIOD -->
+    <section class="funnel-section">
+        <div class="usp-wrapper-card">
+            <div class="funnel-header" style="margin-bottom: 20px;">
+                <span class="eyebrow">จุดเด่นและเงื่อนไขความคุ้มครอง</span>
+                <h2>สรุปจุดเด่น <span>FWD Prima Care</span> คุ้มค่าอย่างไร?</h2>
+                <p>แตะที่หัวข้อด้านล่างเพื่อดูรายละเอียดความคุ้มครอง สิทธิ์ส่วนลดประวัติดี และระยะเวลารอคอย</p>
+            </div>
+
+            <div class="usp-grid">
+                <div class="usp-card open">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-tag"></i></div>
+                        <div class="usp-title-text">ไม่มีเคลมมีส่วนลด! รับส่วนลดเบี้ย 10% ในปีถัดไป</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        หากไม่มีการเรียกร้องค่าสินไหมทดแทนตลอดปีกรมธรรม์ รับส่วนลดเบี้ยประกันภัยสุขภาพ 10% ในปีถัดไป ช่วยประหยัดค่าเบี้ยเมื่อดูแลสุขภาพแข็งแรงดี
+                    </div>
+                </div>
+
+                <div class="usp-card">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-hospital-user"></i></div>
+                        <div class="usp-title-text">ดูแลค่ารักษาต่อเนื่อง 30 วัน ก่อนและหลังนอน รพ.</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        คุ้มครองค่าบริการทางการแพทย์เพื่อการตรวจวินิจฉัยที่เกี่ยวข้องโดยตรงภายใน 30 วันก่อนเข้าพักรักษาตัว และค่ารักษาพยาบาลต่อเนื่องภายใน 30 วันหลังออกจากโรงพยาบาล
+                    </div>
+                </div>
+
+                <div class="usp-card">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <div class="usp-title-text">ต่ออายุได้ถึง 79 ปี + ลดหย่อนภาษีสูงสุด 25,000 บ.</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        รับประกันตั้งแต่อายุ 1 เดือน 1 วัน – 70 ปี ต่ออายุได้ยาวนานถึงอายุ 79 ปี และนำเบี้ยประกันสุขภาพไปลดหย่อนภาษีได้ตามจริงสูงสุดไม่เกิน 25,000 บาท/ปี
+                    </div>
+                </div>
+
+                <div class="usp-card">
+                    <button type="button" class="usp-header-btn" onclick="toggleUsp(this)">
+                        <div class="usp-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div class="usp-title-text">ระยะเวลารอคอย (Waiting Period)</div>
+                        <span class="usp-triangle"><i class="fa-solid fa-caret-down"></i></span>
+                    </button>
+                    <div class="usp-body">
+                        <div class="wp-mini-list">
+                            <div class="wp-mini-row"><span class="wp-badge">คุ้มครองทันที</span><span class="wp-desc">กรณีเกิดอุบัติเหตุฉุกเฉิน</span></div>
+                            <div class="wp-mini-row"><span class="wp-badge">30 วัน</span><span class="wp-desc">การเจ็บป่วยทั่วไป</span></div>
+                            <div class="wp-mini-row"><span class="wp-badge">90 วัน</span><span class="wp-desc">โรคมะเร็งระยะลุกลาม / 3 โรคร้ายแรง</span></div>
+                            <div class="wp-mini-row"><span class="wp-badge">120 วัน</span><span class="wp-desc">เนื้องอก ถุงน้ำ ริดสีดวง ไส้เลื่อน ต้อ ทอนซิล นิ่ว</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE CALCULATOR & RESULTS -->
+    <section class="funnel-section" id="calculator-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำนวณเบี้ยประกันสุขภาพ</span>
+            <h2>เช็กเบี้ย <span>FWD Prima Care</span> ของคุณ</h2>
+            <p>เลือกเพศ อายุ ขั้นอาชีพ และแพ็กเกจค่าห้อง (S, M, L, XL, XXL) เพื่อดูเบี้ยประกันรายปีและตารางความคุ้มครอง</p>
+        </div>
+
+        <div class="calc-container">
+            <!-- Left Panel -->
+            <div class="left-panel">
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon-badge"><i class="fa-solid fa-sliders"></i></span>
+                        ระบุข้อมูลและเลือกแผน
+                    </h2>
+
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label>เพศผู้เอาประกัน</label>
+                            <div class="btn-select-group">
+                                <button type="button" class="btn-select active" id="btn-male" onclick="setGender('male')"><i class="fa-solid fa-person" style="font-size: 18px;"></i> ชาย</button>
+                                <button type="button" class="btn-select" id="btn-female" onclick="setGender('female')"><i class="fa-solid fa-person-dress" style="font-size: 18px;"></i> หญิง</button>
+                            </div>
+                        </div>
+                        <div class="form-group" style="flex: 0.65; margin-bottom: 0;">
+                            <label>อายุ (1 - 70 ปี)</label>
+                            <input type="number" id="age-input" value="30" min="1" max="70" oninput="calculate()">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>ขั้นอาชีพ</label>
+                        <div class="btn-select-group">
+                            <button type="button" class="btn-select active" id="occ-12" onclick="setOcc('12')">ขั้น 1-2 (ทั่วไป)</button>
+                            <button type="button" class="btn-select" id="occ-3" onclick="setOcc('3')">ขั้น 3 (ช่าง)</button>
+                            <button type="button" class="btn-select" id="occ-4" onclick="setOcc('4')">ขั้น 4 (เสี่ยง)</button>
+                        </div>
+                        <div class="occ-note">*เพื่อความถูกต้องโปรดสอบถามขั้นอาชีพกับตัวแทน</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>เลือกแพ็กเกจค่าห้อง (S – XXL)</label>
+                        <div class="plan-grid">
+                            <div class="plan-card" onclick="setPlan('s')">
+                                <i class="fa-solid fa-bed-pulse"></i>
+                                <div class="p-name">S</div>
+                                <div class="p-room">ห้อง 1,500</div>
+                            </div>
+                            <div class="plan-card" onclick="setPlan('m')">
+                                <i class="fa-solid fa-bed-pulse"></i>
+                                <div class="p-name">M</div>
+                                <div class="p-room">ห้อง 3,000</div>
+                            </div>
+                            <div class="plan-card active" onclick="setPlan('l')">
+                                <span class="plan-rec-badge">แนะนำ</span>
+                                <i class="fa-solid fa-bed-pulse"></i>
+                                <div class="p-name">L</div>
+                                <div class="p-room">ห้อง 4,500</div>
+                            </div>
+                            <div class="plan-card" onclick="setPlan('xl')">
+                                <i class="fa-solid fa-bed-pulse"></i>
+                                <div class="p-name">XL</div>
+                                <div class="p-room">ห้อง 6,000</div>
+                            </div>
+                            <div class="plan-card" onclick="setPlan('xxl')">
+                                <i class="fa-solid fa-bed-pulse"></i>
+                                <div class="p-name">XXL</div>
+                                <div class="p-room">ห้อง 7,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Highlights Card in Left Panel -->
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon-badge"><i class="fa-solid fa-shield-halved"></i></span>
+                        สรุปไฮไลท์แผนที่เลือก
+                    </h2>
+                    <div class="benefits-list">
+                        <div class="benefit-item b-room">
+                            <div class="benefit-left">
+                                <div class="benefit-icon"><i class="fa-solid fa-bed"></i></div>
+                                <div class="benefit-text">
+                                    <strong>ค่าห้องและค่าอาหาร (ต่อวัน)</strong>
+                                    <span>สูงสุด 125 วันต่อการเข้าพักรักษา</span>
+                                </div>
+                            </div>
+                            <div class="benefit-val-box">
+                                <span class="benefit-val" id="side-room">4,500</span>
+                                <span class="benefit-unit">บาท / วัน</span>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item b-icu">
+                            <div class="benefit-left">
+                                <div class="benefit-icon"><i class="fa-solid fa-hospital"></i></div>
+                                <div class="benefit-text">
+                                    <strong>ค่าห้องผู้ป่วยวิกฤติ ICU (ต่อวัน)</strong>
+                                    <span>คุ้มครอง 2 เท่าของค่าห้องปกติ</span>
+                                </div>
+                            </div>
+                            <div class="benefit-val-box">
+                                <span class="benefit-val" id="side-icu">9,000</span>
+                                <span class="benefit-unit">บาท / วัน</span>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item b-surg">
+                            <div class="benefit-left">
+                                <div class="benefit-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                                <div class="benefit-text">
+                                    <strong>ค่าผ่าตัดและหัตถการ (ต่อครั้ง)</strong>
+                                    <span>เหมาจ่ายตามจริงภายใต้วงเงิน</span>
+                                </div>
+                            </div>
+                            <div class="benefit-val-box">
+                                <span class="benefit-val" id="side-surg">120,000</span>
+                                <span class="benefit-unit">บาท / ครั้ง</span>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item b-ci">
+                            <div class="benefit-left">
+                                <div class="benefit-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                                <div class="benefit-text">
+                                    <strong>วงเงินเพิ่มกรณี 3 โรคร้ายแรง</strong>
+                                    <span>มะเร็ง / หัวใจ / หลอดเลือดสมอง</span>
+                                </div>
+                            </div>
+                            <div class="benefit-val-box">
+                                <span class="benefit-val" id="side-ci">120,000</span>
+                                <span class="benefit-unit">บาท</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div class="right-panel">
+                <!-- Coverage & Premium Hero Box -->
+                <div class="coverage-card">
+                    <div class="cov-hero">
+                        <div>
+                            <div class="cov-hero-label"><i class="fa-solid fa-shield-heart"></i> FWD Prima Care • แผน <span id="hero-plan-badge">L</span></div>
+                            <div class="cov-hero-amount">ค่าห้อง <span id="hero-room-val">4,500</span> <span style="font-size: 19px; font-weight: 500;">บาท/วัน</span></div>
+                            <div class="cov-hero-sub" id="sub-plan-text">แผน L (ค่าห้อง 4,500 บ./วัน • ค่าผ่าตัด 120,000 บ./ครั้ง)</div>
+                        </div>
+                        <div class="cov-price-pill">
+                            <div class="price-badge-top">
+                                <i class="fa-solid fa-coins"></i> เบี้ยรายปีประมาณ
+                            </div>
+                            <div class="price-main-line">
+                                <strong id="main-price">12,400</strong>
+                                <small>บาท/ปี</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cov-breakdown">
+                        <div class="cov-break-box">
+                            <div>
+                                <div class="cb-title">อุบัติเหตุฉุกเฉิน 24 ชม.</div>
+                                <div class="cb-sub">เข้ารักษาได้ทันทีทั่วประเทศ</div>
+                            </div>
+                            <div class="cb-val" id="box-acc-val">10,000 บ./ครั้ง</div>
+                        </div>
+                        <div class="cov-break-box">
+                            <div>
+                                <div class="cb-title">วงเงินเพิ่ม 3 โรคร้ายแรง</div>
+                                <div class="cb-sub">เพิ่มความคุ้มครองอีกเท่าตัว</div>
+                            </div>
+                            <div class="cb-val" id="box-ci-val">120,000 บ.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed Coverage Table -->
+                <div class="coverage-table-container">
+                    <div class="coverage-table-header">
+                        <i class="fa-solid fa-table-list"></i> ตารางผลประโยชน์ความคุ้มครอง FWD Prima Care (หน่วย: บาท)
+                    </div>
+                    <table class="coverage-table">
+                        <tr class="table-section-1"><td colspan="2"><i class="fa-solid fa-house-medical"></i> หมวดที่ 1-5: ผู้ป่วยใน (IPD)</td></tr>
+                        <tr class="row-highlight-room"><td><strong>ค่าห้อง และค่าอาหาร (ต่อวัน)</strong></td><td id="t-room">4,500</td></tr>
+                        <tr><td>ค่าห้องผู้ป่วยวิกฤติ ICU (ต่อวัน)</td><td id="t-icu">9,000</td></tr>
+                        <tr><td>ค่าบริการทางการแพทย์อื่นๆ ในโรงพยาบาล (ต่อครั้ง)</td><td id="t-treat">35,000</td></tr>
+                        <tr><td>ค่าผ่าตัดและหัตถการ (ต่อครั้ง)</td><td id="t-surg">120,000</td></tr>
+                        <tr><td>ค่าแพทย์ตรวจรักษาในโรงพยาบาล (ต่อวัน)</td><td id="t-doctor">1,000</td></tr>
+
+                        <tr class="table-section-2"><td colspan="2"><i class="fa-solid fa-bolt"></i> หมวดอุบัติเหตุฉุกเฉิน / ผ่าตัดเล็ก</td></tr>
+                        <tr><td>ค่ารักษาพยาบาลอุบัติเหตุฉุกเฉิน 24 ชม. (ต่อครั้ง)</td><td id="t-acc">10,000</td></tr>
+                        <tr><td>ค่าผ่าตัดเล็ก (Minor Surgery)</td><td id="t-minor">7,000</td></tr>
+
+                        <tr class="table-section-3"><td colspan="2"><i class="fa-solid fa-star"></i> พิเศษ! ผลประโยชน์เพิ่มเติม 3 โรคร้ายแรง</td></tr>
+                        <tr><td>วงเงินเพิ่มกรณีป่วย มะเร็งระยะลุกลาม / หัวใจ / หลอดเลือดสมอง</td><td id="t-ci">120,000</td></tr>
+                    </table>
+                </div>
+
+                <!-- Official Brochure Button -->
+                <a href="https://www.fwd.co.th/files/v3/assets/blt331c1aa12dcfd37a/blt3866802f75fca3b6/69521ad46ae381bb2f51eca9/TH_Brochure_Prima_Care_V1.pdf" target="_blank" rel="noopener noreferrer" class="btn-brochure-full">
+                    <div class="brochure-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="brochure-text">
+                        <h4>โบรชัวร์แผนประกัน FWD Prima Care (PDF)</h4>
+                        <p>เปิดอ่านและดาวน์โหลดเอกสารทางการจาก FWD</p>
+                    </div>
+                    <div class="brochure-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+
+                <!-- Lead Capture Box -->
+                <div class="line-lead-box">
+                    <div class="line-lead-text">
+                        <h4><i class="fa-solid fa-file-shield"></i> เช็กขั้นอาชีพและรับใบเสนอราคาฉบับเต็มรวมสัญญาหลัก</h4>
+                        <p>กดส่งข้อมูลแผนที่คุณเลือกให้ผู้จัดการขายสรุปเบี้ยรวมและรายละเอียดทาง LINE</p>
+                    </div>
+                    <button onclick="sendLine()" class="btn-line-cta">
+                        <i class="fab fa-line" style="font-size: 24px;"></i> รับใบเสนอราคาทาง LINE
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FAQ SECTION -->
+    <section class="funnel-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำถามที่พบบ่อย</span>
+            <h2>ข้อสงสัยเกี่ยวกับ FWD Prima Care</h2>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    1. FWD Prima Care เหมาะกับใคร และต่างจากประกันสุขภาพเหมาจ่ายอย่างไร?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <strong>FWD Prima Care</strong> เป็นประกันสุขภาพแบบแยกวงเงินตามหมวด (ค่าห้อง, ค่าผ่าตัด, ค่ารักษาพยาบาล) จุดเด่นคือ <strong>ค่าเบี้ยประกันประหยัดและเข้าถึงง่ายกว่าแบบเหมาจ่าย</strong> เหมาะสำหรับผู้ที่เริ่มต้นทำประกันสุขภาพฉบับแรก หรือผู้ที่มีสวัสดิการบริษัท/ประกันสังคมอยู่แล้วแต่อยากเพิ่มวงเงินค่าห้องและค่าผ่าตัดให้ครอบคลุมมากขึ้นครับ
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    2. สามารถซื้อสัญญาเพิ่มเติม FWD Prima Care เดี่ยวๆ ได้เลยหรือไม่?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    สัญญาเพิ่มเติมประกันสุขภาพต้องซื้อแนบกับ <strong>สัญญาหลักประกันชีวิตของ FWD</strong> (เช่น ประกันชีวิตตลอดชีพ) ซึ่งตัวเลขที่แสดงในเครื่องคำนวณหน้านี้เป็นเบี้ยเฉพาะสัญญาเพิ่มเติมสุขภาพ Prima Care หากต้องการทราบเบี้ยรวมสัญญาหลักสามารถกดส่งข้อมูลทาง LINE ให้ผู้จัดการขายคำนวณฉบับเต็มให้ได้ทันทีครับ
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    3. เงื่อนไขส่วนลดประวัติดี (No-Claim Bonus) 10% เป็นอย่างไร?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    หากตลอดปีกรมธรรม์ผู้เอาประกันภัยไม่มีการเรียกร้องค่าสินไหมทดแทนจากสัญญาเพิ่มเติม Prima Care บริษัทจะมอบ <strong>ส่วนลดเบี้ยประกันภัยต่ออายุ 10%</strong> ในปีกรมธรรม์ถัดไปครับ
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    4. เบี้ยประกันสุขภาพ FWD Prima Care นำไปลดหย่อนภาษีได้หรือไม่?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    ได้ครับ สามารถนำเบี้ยประกันสุขภาพไปใช้สิทธิหักลดหย่อนภาษีเงินได้บุคคลธรรมดาได้ตามที่จ่ายจริงสูงสุดไม่เกิน <strong>25,000 บาทต่อปี</strong> ตามหลักเกณฑ์ของกรมสรรพากรครับ
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENT PROFILE CARD -->
+    <div class="agent-card">
+        <div class="agent-info-wrapper">
+            <img src="agent.jpg" alt="นฤมล คำใบ" class="agent-photo" onerror="this.src='agent.png'">
+            <div style="min-width: 0;">
+                <div style="font-size: 12px; color: var(--text-muted); font-weight: 500;">ที่ปรึกษาประกันชีวิต (MDRT ปี 2022)</div>
+                <div style="font-size: 20px; font-weight: 700; color: var(--text-dark); line-height: 1.3;">
+                    นฤมล คำใบ <span style="font-weight: 400; font-size: 16px; color: var(--text-muted);">(ต๋อย)</span>
+                    <span class="agent-role-badge">ผู้จัดการขาย FWD</span>
+                </div>
+                <div class="agent-meta">
+                    ใบอนุญาต: <strong>6901010926</strong> &nbsp;•&nbsp;
+                    ประสบการณ์ <strong id="experience-text"></strong>
+                </div>
+            </div>
+        </div>
+        <div class="agent-btns">
+            <a href="tel:0869017235" class="btn-call">
+                <i class="fa-solid fa-phone"></i> โทร 086-901-7235
+            </a>
+            <button onclick="sendLine()" class="btn-line" style="padding: 12px 20px;">
+                <i class="fab fa-line" style="font-size: 20px;"></i> แชท LINE ปรึกษาฟรี
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Floating Glass Sticky Bar -->
+<div class="sticky-bar" id="sticky-bar">
+    <div class="sticky-content">
+        <div class="sticky-left">
+            <div id="stk-gender-avatar" class="sticky-gender-avatar male">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div style="min-width: 0;">
+                <div style="font-size: 13px; color: var(--text-muted); font-weight: 500;">
+                    Prima Care <span style="color: var(--text-dark); font-weight: 600;">แผน <span id="s-plan">L</span></span> • <span id="s-gender">ชาย</span> <span id="s-age">30</span> ปี (ขั้น <span id="s-occ">1-2</span>)
+                </div>
+                <div style="font-size: 23px; font-weight: 700; color: var(--primary); line-height: 1.15;">
+                    <span id="s-price">12,400</span> <span style="font-size: 14px; font-weight: 500; color: var(--text-muted);">บาท/ปี</span>
+                </div>
+            </div>
+        </div>
+        <div class="sticky-actions">
+            <a href="/" id="bottom-home-btn" class="btn-home-bottom"><i class="fa-solid fa-house"></i> หน้าหลัก</a>
+            <button class="btn-line" onclick="sendLine()">
+                <i class="fab fa-line" style="font-size: 21px;"></i> รับตารางทาง LINE
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ตั้งค่าลิงก์ปุ่มหน้าหลักให้ตรงกับรหัสตัวแทนใน URL อัตโนมัติ
+    (function() {
+        const params = new URLSearchParams(window.location.search);
+        let agent = params.get("agent");
+        if (!agent && document.referrer) {
+            try { agent = new URL(document.referrer).searchParams.get("agent"); } catch (e) {}
+        }
+        if (agent) {
+            localStorage.setItem("fwd_active_agent", agent);
+        } else {
+            agent = localStorage.getItem("fwd_active_agent") || "";
+        }
+        const homeBtn = document.getElementById("bottom-home-btn");
+        if (homeBtn) {
+            homeBtn.href = agent
+                ? `${window.location.origin}/?agent=${encodeURIComponent(agent)}`
+                : `${window.location.origin}/`;
+        }
+    })();
+
+    function toggleUsp(btn) { btn.parentElement.classList.toggle('open'); }
+    function toggleFaq(btn) { btn.parentElement.classList.toggle('open'); }
+
+    const planConfig = {
+        's': { name: 'S', room: 1500, icu: 3000, treat: 15000, surg: 60000, doctor: 1000, acc: 5000, minor: 5000, ci: 60000 },
+        'm': { name: 'M', room: 3000, icu: 6000, treat: 25000, surg: 100000, doctor: 1000, acc: 7500, minor: 6000, ci: 100000 },
+        'l': { name: 'L', room: 4500, icu: 9000, treat: 35000, surg: 120000, doctor: 1000, acc: 10000, minor: 7000, ci: 120000 },
+        'xl': { name: 'XL', room: 6000, icu: 12000, treat: 50000, surg: 150000, doctor: 1500, acc: 15000, minor: 8000, ci: 150000 },
+        'xxl': { name: 'XXL', room: 7500, icu: 15000, treat: 65000, surg: 180000, doctor: 1500, acc: 20000, minor: 10000, ci: 180000 }
+    };
+
+    const rateDB = {
+        '12': {
+            male: { s: [14900, 10500, 5800, 5300, 6300, 6800, 7900, 10500, 13100, 18300, 23500], m: [22900, 17000, 9400, 8500, 10200, 11100, 12800, 17000, 21200, 29700, 38200], l: [33300, 24700, 13600, 12400, 14800, 16000, 18500, 24700, 30800, 43100, 55400], xl: [43900, 34500, 19000, 17300, 20700, 22400, 25900, 34500, 43100, 60300, 77500], xxl: [55900, 43900, 24200, 22000, 26300, 28500, 32900, 43900, 54800, 76700, 98600] },
+            female: { s: [14900, 10500, 5800, 6800, 8200, 8900, 10200, 11500, 14400, 18300, 23500], m: [22900, 17000, 9400, 11100, 13300, 14400, 16600, 18700, 23300, 29700, 38200], l: [33300, 24700, 13600, 16000, 19200, 20800, 24000, 27100, 33900, 43100, 55400], xl: [43900, 34500, 19000, 22400, 26900, 29100, 33600, 37900, 47400, 60300, 77500], xxl: [55900, 43900, 24200, 28500, 34200, 37100, 42800, 48300, 60300, 76700, 98600] }
+        },
+        '3': {
+            male: { s: [19370, 13650, 7540, 6890, 8190, 8840, 10270, 13650, 17030, 23790, 30550], m: [29770, 22100, 12220, 11050, 13260, 14430, 16640, 22100, 27560, 38610, 49660], l: [43290, 32110, 17680, 16120, 19240, 20800, 24050, 32110, 40040, 56030, 72020], xl: [57070, 44850, 24700, 22490, 26910, 29120, 33670, 44850, 56030, 78390, 100750], xxl: [72670, 57070, 31460, 28600, 34190, 37050, 42770, 57070, 71240, 99710, 128180] },
+            female: { s: [19370, 13650, 7540, 8840, 10660, 11570, 13260, 14950, 18720, 23790, 30550], m: [29770, 22100, 12220, 14430, 17290, 18720, 21580, 24310, 30290, 38610, 49660], l: [43290, 32110, 17680, 20800, 24960, 27040, 31200, 35230, 44070, 56030, 72020], xl: [57070, 44850, 24700, 29120, 34970, 37830, 43680, 49270, 61620, 78390, 100750], xxl: [72670, 57070, 31460, 37050, 44460, 48230, 55640, 62790, 78390, 99710, 128180] }
+        },
+        '4': {
+            male: { s: [21605, 15225, 8410, 7685, 9135, 9860, 11455, 15225, 18995, 26535, 34075], m: [33205, 24650, 13630, 12325, 14790, 16095, 18560, 24650, 30740, 43065, 55390], l: [48285, 35815, 19720, 17980, 21460, 23200, 26825, 35815, 44660, 62495, 80330], xl: [63655, 50025, 27550, 25085, 30015, 32480, 37555, 50025, 62495, 87435, 112375], xxl: [81055, 63655, 35090, 31900, 38135, 41325, 47705, 63655, 79460, 111215, 142970] },
+            female: { s: [21605, 15225, 8410, 9860, 11890, 12905, 14790, 16675, 20880, 26535, 34075], m: [33205, 24650, 13630, 16095, 19285, 20880, 24070, 27115, 33785, 43065, 55390], l: [48285, 35815, 19720, 23200, 27840, 30160, 34800, 39295, 49155, 62495, 80330], xl: [63655, 50025, 27550, 32480, 39005, 42195, 48720, 54955, 68730, 87435, 112375], xxl: [81055, 63655, 35090, 41325, 49590, 53795, 62060, 70035, 87435, 111215, 142970] }
+        }
+    };
+
+    let gender = 'male';
+    let age = 30;
+    let planId = 'l';
+    let occ = '12';
+
+    function calculateExperience() {
+        let startDate = new Date(2006, 5, 28);
+        let today = new Date();
+        let years = today.getFullYear() - startDate.getFullYear();
+        let months = today.getMonth() - startDate.getMonth();
+        let days = today.getDate() - startDate.getDate();
+        if (days < 0) { months--; }
+        if (months < 0) { years--; months += 12; }
+        let expText = "";
+        if (years > 0) expText += years + " ปี ";
+        if (months > 0) expText += months + " เดือน";
+        if (expText === "") expText = "1 เดือน";
+        document.getElementById('experience-text').innerText = expText.trim();
+    }
+
+    function formatNum(n) {
+        return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    }
+
+    function getAgeIndex(a) {
+        if (a <= 5) return 0;
+        if (a <= 10) return 1;
+        if (a <= 15) return 2;
+        if (a <= 35) return 3;
+        if (a <= 40) return 4;
+        if (a <= 45) return 5;
+        if (a <= 50) return 6;
+        if (a <= 55) return 7;
+        if (a <= 60) return 8;
+        if (a <= 65) return 9;
+        return 10;
+    }
+
+    function setGender(g) {
+        gender = g;
+        document.getElementById('btn-male').classList.toggle('active', g === 'male');
+        document.getElementById('btn-female').classList.toggle('active', g === 'female');
+        document.getElementById('s-gender').innerText = (g === 'male') ? 'ชาย' : 'หญิง';
+
+        const stkAvatar = document.getElementById('stk-gender-avatar');
+        if (stkAvatar) {
+            stkAvatar.className = `sticky-gender-avatar ${g}`;
+            stkAvatar.innerHTML = g === 'male'
+                ? `<i class="fa-solid fa-user-tie"></i>`
+                : `<i class="fa-solid fa-person-dress" style="font-size: 21px;"></i>`;
+        }
+        calculate();
+    }
+
+    function setOcc(o) {
+        occ = o;
+        ['12', '3', '4'].forEach(v => document.getElementById('occ-' + v).classList.toggle('active', o === v));
+        document.getElementById('s-occ').innerText = o === '12' ? '1-2' : o;
+        calculate();
+    }
+
+    function setPlan(p) {
+        planId = p;
+        const cards = document.querySelectorAll('.plan-card');
+        cards.forEach(c => {
+            const name = c.querySelector('.p-name').innerText.toLowerCase();
+            c.classList.toggle('active', name === p);
+        });
+        calculate();
+    }
+
+    function calculate() {
+        const ageInput = document.getElementById('age-input');
+        age = Math.min(70, Math.max(1, parseInt(ageInput.value, 10) || 1));
+        const idx = getAgeIndex(age);
+        const premium = rateDB[occ][gender][planId][idx];
+        const config = planConfig[planId];
+
+        document.getElementById('main-price').innerText = formatNum(premium);
+        document.getElementById('hero-plan-badge').innerText = config.name;
+        document.getElementById('hero-room-val').innerText = formatNum(config.room);
+        document.getElementById('sub-plan-text').innerText = `แผน ${config.name} (ค่าห้อง ${formatNum(config.room)} บ./วัน • ค่าผ่าตัด ${formatNum(config.surg)} บ./ครั้ง)`;
+
+        // อัปเดตกล่องไฮไลท์ซ้ายมือ
+        document.getElementById('side-room').innerText = formatNum(config.room);
+        document.getElementById('side-icu').innerText = formatNum(config.icu);
+        document.getElementById('side-surg').innerText = formatNum(config.surg);
+        document.getElementById('side-ci').innerText = formatNum(config.ci);
+
+        // อัปเดตกล่องย่อยขวามือ
+        document.getElementById('box-acc-val').innerText = `${formatNum(config.acc)} บ./ครั้ง`;
+        document.getElementById('box-ci-val').innerText = `${formatNum(config.ci)} บ.`;
+
+        // อัปเดตตารางผลประโยชน์
+        document.getElementById('t-room').innerText = formatNum(config.room);
+        document.getElementById('t-icu').innerText = formatNum(config.icu);
+        document.getElementById('t-treat').innerText = formatNum(config.treat);
+        document.getElementById('t-surg').innerText = formatNum(config.surg);
+        document.getElementById('t-doctor').innerText = formatNum(config.doctor);
+        document.getElementById('t-acc').innerText = formatNum(config.acc);
+        document.getElementById('t-minor').innerText = formatNum(config.minor);
+        document.getElementById('t-ci').innerText = formatNum(config.ci);
+
+        // อัปเดต Sticky Bar
+        document.getElementById('s-plan').innerText = config.name;
+        document.getElementById('s-age').innerText = age;
+        document.getElementById('s-price').innerText = formatNum(premium);
+    }
+
+    function sendLine() {
+        const config = planConfig[planId];
+        const premium = document.getElementById('main-price').innerText;
+        const occText = occ === '12' ? '1-2 (ทั่วไป)' : (occ === '3' ? '3 (ช่าง)' : '4 (เสี่ยง)');
+        const msg = `สวัสดีค่ะ สนใจแผนประกันสุขภาพ FWD Prima Care\n• เพศ: ${gender === 'male' ? 'ชาย' : 'หญิง'}\n• อายุ: ${age} ปี\n• ขั้นอาชีพ: ${occText}\n• แผนที่เลือก: แผน ${config.name} (ค่าห้อง ${formatNum(config.room)} บ./วัน)\n• เบี้ยสัญญาเพิ่มเติมประมาณ: ${premium} บาท/ปี\nรบกวนช่วยเช็กขั้นอาชีพและส่งตารางเบี้ยรวมสัญญาหลักให้หน่อยค่ะ`;
+        window.open(`https://line.me/R/oaMessage/@toifwd/?${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    window.addEventListener('scroll', () => {
+        const stickyBar = document.getElementById('sticky-bar');
+        stickyBar.classList.toggle('show', window.scrollY > 350);
+    });
+
+    calculateExperience();
+    calculate();
+</script>
+</body>
+</html>
