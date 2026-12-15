@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แผนประกันสุขภาพเหมาจ่าย FWD Precious Care สูงสุด 100 ล้านบาท | FWD ประกันชีวิต</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    :root {
+        --pink-deep: #be185d;
+        --pink-main: #db2777;
+        --pink-soft: #fce7f3;
+        --primary: #e86614;
+        --primary-dark: #c9520a;
+        --primary-light: #fff5ee;
+        --primary-soft: #ffe8d9;
+        --secondary: #06C755;
+        --secondary-dark: #05a847;
+        --text-dark: #1e293b;
+        --text-muted: #64748b;
+        --bg-color: #f3f5f9;
+        --card-bg: #ffffff;
+        --border-color: #e2e8f0;
+        --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+        --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.06);
+        --radius-lg: 20px;
+        --radius-md: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+        font-family: 'Prompt', sans-serif;
+        background-color: var(--bg-color);
+        margin: 0; padding: 0 0 100px 0;
+        color: var(--text-dark);
+        overflow-wrap: break-word;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+    }
+    .wrapper { max-width: 1140px; margin: 0 auto; padding: 0 18px; }
+
+    /* 1. HERO COVER */
+    .hero-section { padding-top: 20px; }
+    .hero-health-cover {
+        background: linear-gradient(135deg, #db2777 0%, #ec4899 52%, #f472b6 100%);
+        border-radius: 24px; padding: 36px 32px; position: relative; overflow: hidden;
+        box-shadow: 0 14px 34px rgba(190, 24, 93, 0.22);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        display: grid; grid-template-columns: 1.12fr 1.08fr; align-items: center; gap: 24px; color: #ffffff;
+    }
+    .hero-medical-bg-icons { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+    .hero-medical-bg-icons i { position: absolute; color: rgba(255, 255, 255, 0.11); }
+    .med-bg-1 { font-size: 58px; top: 14px; left: 38%; transform: rotate(-12deg); }
+    .med-bg-2 { font-size: 46px; bottom: 18px; left: 34%; transform: rotate(15deg); }
+    .med-bg-3 { font-size: 44px; top: 16px; right: 18px; transform: rotate(10deg); }
+    .hero-left-content { position: relative; z-index: 3; min-width: 0; }
+    .hero-pink-badge {
+        display: inline-flex; align-items: center; gap: 7px;
+        background: rgba(255, 255, 255, 0.95); color: var(--pink-deep);
+        padding: 5px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; margin-bottom: 14px;
+    }
+    .hero-pink-badge i { color: #e11d48; }
+    .hero-health-cover h1 { margin: 0 0 12px 0; font-size: 27px; line-height: 1.32; font-weight: 800; }
+    .hero-health-cover h1 span { color: #fef08a; }
+    .hero-health-cover p { margin: 0 0 20px 0; font-size: 14.5px; color: #fce7f3; line-height: 1.6; }
+    .hero-cta-group { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .btn-hero-primary {
+        background: linear-gradient(135deg, var(--primary) 0%, #f58220 100%);
+        color: white; padding: 12px 20px; border-radius: 13px; text-decoration: none;
+        font-weight: 600; font-size: 14.5px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        border: 1.5px solid rgba(255, 255, 255, 0.35);
+    }
+    .hero-micro-note { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 500; }
+    .hero-micro-note i { color: #86efac; }
+
+    .hero-right-stage { position: relative; z-index: 2; padding: 0 42px; }
+    .nurse-presenter-peek {
+        position: absolute; left: -22px; bottom: 10px; width: 116px; height: 162px; z-index: 1;
+        transform-origin: bottom right; transform: rotate(-10deg); pointer-events: none;
+    }
+    .doctor-presenter-peek {
+        position: absolute; right: -20px; top: 14px; width: 122px; height: 170px; z-index: 1;
+        transform-origin: bottom left; transform: rotate(11deg); pointer-events: none;
+    }
+    .nurse-presenter-peek svg, .doctor-presenter-peek svg { width: 100%; height: 100%; display: block; }
+    .hero-wellness-card {
+        position: relative; z-index: 2; background: rgba(255, 255, 255, 0.98);
+        border: 2px solid #fbcfe8; border-radius: 20px; padding: 20px;
+        box-shadow: 0 14px 30px rgba(131, 24, 67, 0.2); color: var(--text-dark);
+    }
+    .hw-top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .hw-label { font-size: 12px; font-weight: 600; color: #64748b; }
+    .hw-tag {
+        display: inline-flex; align-items: center; gap: 5px; background: var(--pink-soft);
+        color: var(--pink-deep); font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+    }
+    .hw-big-num { font-size: 30px; font-weight: 800; color: var(--pink-main); line-height: 1.15; margin-bottom: 4px; }
+    .hw-sub-desc { font-size: 12px; color: #475569; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px dashed #f9a8d4; }
+    .hw-feature-pills { display: flex; flex-direction: column; gap: 7px; }
+    .hw-pill-item {
+        display: flex; align-items: center; gap: 9px; font-size: 12.2px; font-weight: 500;
+        background: #fdf8fa; padding: 7px 10px; border-radius: 11px; border: 1px solid #fce7f3;
+    }
+    .hw-pill-icon {
+        width: 26px; height: 26px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;
+    }
+    .hw-pill-icon.rose { background: #ffe4e6; color: #e11d48; }
+    .hw-pill-icon.teal { background: #ccfbf1; color: #0d9488; }
+    .hw-pill-icon.amber { background: #fef3c7; color: #d97706; }
+
+    /* 2. SECTIONS & UNIFIED ACCORDION */
+    .funnel-section { margin-top: 30px; }
+    .funnel-header { text-align: center; margin-bottom: 16px; }
+    .funnel-header .eyebrow { font-size: 12.5px; font-weight: 700; color: var(--primary); margin-bottom: 4px; display: block; }
+    .funnel-header h2 { margin: 0; font-size: 24px; font-weight: 700; }
+    .funnel-header h2 span { color: var(--primary); }
+    .funnel-header p { margin: 6px auto 0; font-size: 14px; color: var(--text-muted); max-width: 650px; }
+
+    .usp-wrapper-card {
+        background: white; border-radius: 22px; padding: 24px;
+        box-shadow: var(--shadow-md); border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .fwd-compact-summary {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+        background: linear-gradient(180deg, #fffaf6 0%, #ffffff 100%);
+        border: 1px solid #ffe4d1; border-radius: 14px; padding: 14px 18px; margin-bottom: 16px;
+    }
+    .fwd-compact-summary p { margin: 0; font-size: 13.8px; line-height: 1.55; flex: 1; min-width: 260px; }
+    .fwd-tag-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .fwd-tag-pill {
+        font-size: 11.5px; font-weight: 600; color: var(--primary);
+        background: #ffffff; border: 1px solid #ffb88c; padding: 3px 10px; border-radius: 999px;
+    }
+
+    .accordion-stack { display: flex; flex-direction: column; gap: 10px; }
+    .acc-item {
+        border-radius: 15px; border: 1.5px solid #ffe4d1;
+        background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+        overflow: hidden; transition: all 0.2s ease;
+    }
+    .acc-item.open { border-color: var(--primary); box-shadow: 0 6px 16px rgba(232, 102, 20, 0.08); }
+    .acc-trigger {
+        width: 100%; background: none; border: none; padding: 14px 18px;
+        display: flex; align-items: center; gap: 12px; text-align: left;
+        cursor: pointer; font-family: 'Prompt', sans-serif; color: var(--text-dark);
+    }
+    .acc-icon {
+        width: 38px; height: 38px; border-radius: 10px;
+        background: var(--primary-light); color: var(--primary); border: 1px solid #ffdcc4;
+        display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;
+    }
+    .acc-item.open .acc-icon { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .acc-title {
+        flex: 1; min-width: 0; font-size: 15px; font-weight: 700;
+        line-height: 1.35; display: flex; align-items: center; flex-wrap: wrap; gap: 7px;
+    }
+    .acc-badge-pill {
+        font-size: 10.5px; font-weight: 700; background: #ffe4e6; color: #be185d;
+        padding: 2px 9px; border-radius: 999px; border: 1px solid #fbcfe8;
+    }
+    .acc-pain-pill {
+        font-size: 10.5px; font-weight: 600; background: #fff1f2; color: #be123c;
+        padding: 2px 9px; border-radius: 6px; border: 1px solid #fecdd3;
+    }
+    .acc-chevron {
+        width: 28px; height: 28px; border-radius: 8px; background: var(--primary-light); color: var(--primary);
+        display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;
+        transition: transform 0.25s ease;
+    }
+    .acc-item.open .acc-chevron { transform: rotate(180deg); background: var(--primary); color: #ffffff; }
+    .acc-panel {
+        display: none; padding: 8px 18px 16px 68px; font-size: 13.5px; color: var(--text-muted);
+        line-height: 1.6; border-top: 1px dashed #ffe4d1;
+    }
+    .acc-panel.full-pad { padding: 14px 16px 16px 16px; }
+    .acc-item.open .acc-panel { display: block; }
+
+    .wp-mini-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 6px; }
+    .wp-mini-row {
+        display: flex; flex-direction: column; gap: 2px; background: #ffffff;
+        border: 1px solid #f1e4d8; padding: 8px 11px; border-radius: 9px; font-size: 12.5px;
+    }
+    .wp-mini-row span.wp-badge { color: var(--primary); font-weight: 700; }
+    .wp-mini-row span.wp-desc { color: var(--text-dark); font-size: 12px; }
+
+    /* Family Sharing Infographic */
+    .fs-infographic-box {
+        background: linear-gradient(135deg, #fff5ee 0%, #fffaf6 50%, #fdf2f8 100%);
+        border: 1.5px solid #ffdcc4; border-radius: 16px; padding: 16px;
+    }
+    .fs-info-banner {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        background: #ffffff; border: 1px solid #ffe4d1; border-radius: 12px; padding: 12px 15px; margin-bottom: 12px;
+    }
+    .fs-info-banner-text h4 { margin: 0 0 3px 0; font-size: 14.5px; font-weight: 700; color: var(--primary); }
+    .fs-info-banner-text p { margin: 0; font-size: 12.5px; color: var(--text-muted); }
+    .fs-badge-highlight {
+        background: var(--primary); color: #ffffff; font-size: 11.5px; font-weight: 700;
+        padding: 5px 12px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;
+    }
+    .fs-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+    .fs-step-card { background: #ffffff; border-radius: 12px; padding: 13px; border: 1px solid #f1e4d8; }
+    .fs-step-num {
+        display: inline-block; font-size: 11px; font-weight: 700; color: var(--primary);
+        background: var(--primary-light); padding: 2px 9px; border-radius: 999px; margin-bottom: 7px;
+    }
+    .fs-step-card h5 { margin: 0 0 4px 0; font-size: 13.5px; font-weight: 700; color: var(--text-dark); }
+    .fs-step-card p { margin: 0; font-size: 12.2px; color: var(--text-muted); line-height: 1.45; }
+    .fs-bottom-row { display: grid; grid-template-columns: 1.2fr 1fr; gap: 10px; }
+    .fs-family-box, .fs-cond-box { background: #ffffff; border-radius: 12px; padding: 13px; border: 1px solid #f1e4d8; }
+    .fs-box-title { font-size: 13px; font-weight: 700; margin-bottom: 9px; display: flex; align-items: center; gap: 6px; }
+    .fs-box-title i { color: var(--primary); }
+    .fs-member-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .fs-member-card {
+        display: flex; align-items: center; gap: 8px; background: #fffaf6;
+        border: 1px solid #ffdcc4; border-radius: 10px; padding: 7px 9px;
+    }
+    .fs-avatar-svg { width: 34px; height: 34px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 1.5px solid #fbcfe8; }
+    .fs-avatar-svg svg { width: 100%; height: 100%; display: block; }
+    .fs-member-label { font-size: 12px; font-weight: 700; line-height: 1.25; }
+    .fs-cond-list { margin: 0; padding-left: 16px; font-size: 12px; color: var(--text-muted); line-height: 1.55; }
+    .fs-cond-list li { margin-bottom: 4px; }
+
+    /* 3. PACKAGE SLIDER (เรียงเดี่ยว พื้นส้ม FWD) */
+    .pkg-carousel-wrapper { position: relative; margin-bottom: 10px; }
+    .pkg-nav-btn {
+        position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px;
+        border-radius: 50%; background: var(--primary); color: #ffffff; border: 2px solid #ffffff;
+        box-shadow: 0 6px 16px rgba(232, 102, 20, 0.35); cursor: pointer; z-index: 15;
+        display: flex; align-items: center; justify-content: center; font-size: 15px;
+    }
+    .pkg-nav-btn.prev { left: -12px; }
+    .pkg-nav-btn.next { right: -12px; }
+    .pkg-track {
+        display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+        scroll-behavior: smooth; padding: 8px 4px 14px 4px; scrollbar-width: thin; scrollbar-color: #ffb88c #fff5ee;
+    }
+    .pkg-track::-webkit-scrollbar { height: 6px; }
+    .pkg-track::-webkit-scrollbar-thumb { background: #ffb88c; border-radius: 999px; }
+
+    .pkg-slide-card {
+        flex: 0 0 330px; scroll-snap-align: start;
+        background: linear-gradient(180deg, #fff5ee 0%, #ffe6d5 100%);
+        border: 2px solid #ffd0b0; border-radius: 20px;
+        display: flex; flex-direction: column; justify-content: space-between;
+        overflow: hidden; box-shadow: 0 6px 18px rgba(232, 102, 20, 0.08); cursor: pointer;
+    }
+    .pkg-slide-card.active {
+        border: 2.5px solid var(--primary);
+        background: linear-gradient(180deg, #fff0e5 0%, #ffd9bf 100%);
+        box-shadow: 0 12px 28px rgba(232, 102, 20, 0.22);
+    }
+    .pkg-card-top { background: #ffffff; padding: 14px 16px 12px; border-bottom: 1px solid #ffdcc4; }
+    .pkg-top-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+    .pkg-tag-label { font-size: 11.5px; font-weight: 700; color: var(--primary); display: inline-flex; align-items: center; gap: 4px; }
+    .pkg-status-pill {
+        font-size: 10.5px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+        background: #f1f5f9; color: var(--text-muted);
+    }
+    .pkg-slide-card.active .pkg-status-pill { background: var(--primary); color: #ffffff; }
+    .pkg-card-top h3 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.3; }
+
+    .pkg-card-body { padding: 12px 13px 8px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .pkg-core-title { text-align: center; font-size: 11.5px; font-weight: 700; color: var(--primary-dark); }
+    .pkg-hl-row {
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
+        background: #ffffff; padding: 8px 10px; border-radius: 12px;
+        border: 1px solid #ffdcc4; border-left: 4px solid var(--primary);
+    }
+    .pkg-hl-row.r-room { border-left-color: #0284c7; }
+    .pkg-hl-row.r-opd { border-left-color: #db2777; }
+    .pkg-hl-row.r-life { border-left-color: #059669; }
+    .pkg-hl-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .pkg-hl-ico {
+        width: 30px; height: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
+        font-size: 13px; flex-shrink: 0; background: #ffedd5; color: #e86614;
+    }
+    .pkg-hl-row.r-room .pkg-hl-ico { background: #e0f2fe; color: #0284c7; }
+    .pkg-hl-row.r-opd .pkg-hl-ico { background: #fce7f3; color: #db2777; }
+    .pkg-hl-row.r-life .pkg-hl-ico { background: #d1fae5; color: #059669; }
+    .pkg-hl-text strong { display: block; font-size: 12px; font-weight: 700; line-height: 1.25; }
+    .pkg-hl-text span { display: block; font-size: 10px; color: var(--text-muted); }
+    .pkg-hl-val {
+        text-align: right; background: #fff5ee; border: 1px solid #ffdcc4;
+        padding: 4px 8px; border-radius: 8px; flex-shrink: 0;
+    }
+    .pkg-hl-row.r-room .pkg-hl-val { background: #f0f9ff; border-color: #bae6fd; }
+    .pkg-hl-row.r-opd .pkg-hl-val { background: #fdf2f8; border-color: #fbcfe8; }
+    .pkg-hl-row.r-life .pkg-hl-val { background: #ecfdf5; border-color: #a7f3d0; }
+    .pkg-hl-val b { display: block; font-size: 13.5px; font-weight: 800; color: var(--primary); white-space: nowrap; }
+    .pkg-hl-row.r-room .pkg-hl-val b { color: #0369a1; }
+    .pkg-hl-row.r-opd .pkg-hl-val b { color: #be185d; }
+    .pkg-hl-row.r-life .pkg-hl-val b { color: #047857; }
+    .pkg-hl-val small { display: block; font-size: 9.5px; font-weight: 600; color: var(--text-muted); }
+
+    .pkg-extra-panel {
+        display: none; background: rgba(255, 255, 255, 0.95);
+        border: 1px solid #ffdcc4; border-radius: 11px; padding: 10px 11px; margin-top: 4px; font-size: 11.5px;
+    }
+    .pkg-slide-card.detail-open .pkg-extra-panel { display: block; }
+    .pkg-extra-group-title { font-weight: 700; color: var(--primary-dark); margin: 5px 0 3px 0; }
+    .pkg-extra-group-title:first-child { margin-top: 0; }
+    .pkg-extra-row { display: flex; justify-content: space-between; gap: 6px; padding: 2.5px 0; border-bottom: 1px dashed #f1e4d8; }
+    .pkg-extra-row:last-child { border-bottom: none; }
+    .pkg-extra-row span:first-child { color: var(--text-muted); }
+    .pkg-extra-row span:last-child { font-weight: 600; text-align: right; }
+
+    .pkg-card-footer { padding: 4px 13px 13px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .pkg-expand-hint {
+        display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.9);
+        color: var(--primary-dark); border: 1px solid #ffb88c; border-radius: 999px; padding: 3px 12px;
+        font-family: 'Prompt', sans-serif; font-size: 11px; font-weight: 600; cursor: pointer;
+    }
+    .pkg-expand-hint i { transition: transform 0.25s ease; }
+    .pkg-slide-card.detail-open .pkg-expand-hint i { transform: rotate(180deg); }
+    .pkg-select-cta {
+        width: 100%; padding: 10px 12px; border-radius: 11px; border: none;
+        background: var(--primary); color: #ffffff; font-family: 'Prompt', sans-serif;
+        font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .pkg-slide-card.active .pkg-select-cta { background: #1e293b; }
+
+    /* 4. CALCULATOR & COVERAGE */
+    .calc-container { display: grid; grid-template-columns: 410px 1fr; gap: 22px; align-items: stretch; }
+    .left-panel, .right-panel { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+    .card { background: var(--card-bg); border-radius: var(--radius-lg); padding: 22px; box-shadow: var(--shadow-md); border: 1px solid rgba(226, 232, 240, 0.8); }
+    .section-title { font-size: 18px; font-weight: 700; margin: 0 0 15px 0; display: flex; align-items: center; gap: 9px; }
+    .section-title .icon-badge {
+        width: 34px; height: 34px; border-radius: 9px; background: var(--primary-light); color: var(--primary);
+        display: inline-flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0;
+    }
+    .form-row { display: flex; gap: 10px; margin-bottom: 15px; }
+    .form-group { margin-bottom: 15px; flex: 1; min-width: 0; }
+    .form-group:last-child { margin-bottom: 0; }
+    .form-group label { display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 6px; color: var(--text-muted); }
+    .btn-select-group { display: flex; background: #f1f5f9; padding: 4px; border-radius: 12px; gap: 4px; }
+    .btn-select {
+        flex: 1; padding: 9px 8px; border: none; background: transparent; cursor: pointer;
+        font-family: 'Prompt', sans-serif; font-size: 14px; font-weight: 500; color: var(--text-muted);
+        border-radius: 9px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .btn-select.active { background: var(--primary); color: white; font-weight: 600; }
+    .btn-select-vertical { flex-direction: column; gap: 7px; background: transparent; padding: 0; }
+    .btn-select-vertical .btn-select {
+        width: 100%; border-radius: 11px; border: 1.5px solid #ffdcc4; padding: 10px 13px;
+        text-align: left; background: #fffaf6; color: var(--text-dark); justify-content: flex-start; gap: 9px;
+    }
+    .btn-select-vertical .btn-select i { color: var(--primary); }
+    .btn-select-vertical .btn-select.active { background: var(--primary); color: white; border-color: var(--primary); }
+    .btn-select-vertical .btn-select.active i { color: white; }
+    input[type="number"] {
+        width: 100%; padding: 8px 12px; border: 1.5px solid var(--border-color); border-radius: 10px;
+        font-family: 'Prompt', sans-serif; font-size: 15px; font-weight: 600; height: 42px; text-align: center;
+    }
+    .selected-plan-box {
+        background: linear-gradient(135deg, #fff5ee 0%, #ffe8d9 100%);
+        border: 1.5px solid #ffb88c; border-radius: 13px; padding: 12px 14px;
+        display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .selected-plan-box strong { display: block; font-size: 14.5px; color: var(--primary-dark); }
+    .selected-plan-box span { font-size: 12px; color: var(--text-muted); }
+    .btn-scroll-carousel {
+        background: var(--primary); color: #ffffff; border: none; padding: 7px 11px;
+        border-radius: 9px; font-family: 'Prompt', sans-serif; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap;
+    }
+    .error-msg { color: #dc2626; font-size: 12.5px; margin-top: 10px; display: none; font-weight: 600; }
+
+    /* Summary Highlights 2x2 (Large Centered Icon) */
+    .left-panel .card:last-child {
+        flex: 1; display: flex; flex-direction: column;
+        background: linear-gradient(180deg, #ffffff 0%, #fffaf6 100%); border: 1.5px solid #ffdcc4;
+    }
+    .benefits-grid-2x2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; flex: 1; }
+    .benefit-tile {
+        background: #ffffff; border: 1px solid #f1e4d8; border-top: 4px solid var(--primary);
+        border-radius: 16px; padding: 14px 12px;
+        display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+        text-align: center; gap: 10px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+    .benefit-tile.b-room { border-top-color: #0284c7; }
+    .benefit-tile.b-opd { border-top-color: #db2777; }
+    .benefit-tile.b-life { border-top-color: #059669; }
+    .bt-header-label { font-size: 13px; font-weight: 700; }
+    .bt-center-icon {
+        width: 68px; height: 68px; border-radius: 20px;
+        background: linear-gradient(135deg, #fff5ee 0%, #ffedd5 100%);
+        color: #e86614; border: 1.5px solid #ffdcc4;
+        display: flex; align-items: center; justify-content: center; font-size: 32px;
+    }
+    .benefit-tile.b-room .bt-center-icon { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); color: #0284c7; border-color: #bae6fd; }
+    .benefit-tile.b-opd .bt-center-icon { background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%); color: #db2777; border-color: #fbcfe8; }
+    .benefit-tile.b-life .bt-center-icon { background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%); color: #059669; border-color: #a7f3d0; }
+    .bt-val { font-size: 19px; font-weight: 800; color: var(--primary); line-height: 1.15; }
+    .benefit-tile.b-room .bt-val { color: #0369a1; }
+    .benefit-tile.b-opd .bt-val { color: #be185d; }
+    .benefit-tile.b-life .bt-val { color: #047857; }
+    .bt-sub { font-size: 11.5px; font-weight: 500; color: var(--text-muted); margin-top: 2px; }
+
+    /* Coverage Hero & Table */
+    .coverage-card { background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); overflow: hidden; border: 1px solid rgba(226, 232, 240, 0.8); }
+    .cov-hero {
+        background: linear-gradient(135deg, #e86614 0%, #f58220 100%); color: white; padding: 22px 24px;
+        display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .cov-hero-label {
+        font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;
+        background: rgba(255, 255, 255, 0.22); padding: 4px 12px; border-radius: 999px; margin-bottom: 8px;
+    }
+    .cov-hero-amount { font-size: 32px; font-weight: 700; line-height: 1.1; }
+    .cov-hero-sub { font-size: 13px; opacity: 0.95; margin-top: 6px; }
+    .deduct-pill-hero {
+        display: none; margin-top: 7px; background: rgba(15, 23, 42, 0.28);
+        border: 1px solid rgba(255, 255, 255, 0.35); padding: 3px 10px; border-radius: 7px;
+        font-size: 12px; font-weight: 600; width: fit-content;
+    }
+    .cov-price-pill {
+        background: #ffffff; color: var(--text-dark); border-radius: 16px; padding: 14px 18px;
+        text-align: right; flex-shrink: 0; min-width: 195px; box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+    }
+    .cov-price-pill .price-badge-top {
+        display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 700;
+        color: var(--primary); background: var(--primary-light); padding: 2px 9px; border-radius: 999px; margin-bottom: 4px;
+    }
+    .cov-price-pill .price-main-line { display: flex; align-items: baseline; justify-content: flex-end; gap: 4px; white-space: nowrap; }
+    .cov-price-pill strong { font-size: 29px; font-weight: 800; color: var(--primary); line-height: 1.05; }
+    .cov-price-pill small { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+
+    .cov-breakdown {
+        padding: 14px 20px; background: #fffaf6; border-bottom: 1px solid #f1f5f9;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .cov-break-box {
+        background: white; border: 1px solid #ffe4d1; border-radius: 12px; padding: 11px 14px;
+        display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    }
+    .cov-break-box .cb-title { font-size: 12.5px; font-weight: 600; }
+    .cov-break-box .cb-sub { font-size: 11px; color: var(--primary); font-weight: 500; }
+    .cov-break-box .cb-val { font-size: 15px; font-weight: 700; white-space: nowrap; }
+
+    .coverage-table-container { background: #ffffff; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); overflow: hidden; border: 1px solid rgba(226, 232, 240, 0.8); }
+    .coverage-table-header { background: #1e293b; color: #ffffff; padding: 13px 18px; font-weight: 600; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+    .coverage-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .coverage-table td { padding: 10px 18px; text-align: right; border-bottom: 1px solid #f1f5f9; }
+    .coverage-table td:first-child { text-align: left; width: 64%; font-weight: 500; }
+    .coverage-table td:last-child { color: var(--primary); font-weight: 800; font-size: 16px; white-space: nowrap; }
+    .coverage-table tr.row-highlight-ipd { background: #fffcf9; }
+    .coverage-table tr.row-highlight-ipd td:last-child { font-size: 19px; color: var(--primary-dark); }
+    .table-section-1 { background-color: #fff5ee !important; color: #c9520a !important; font-weight: 700; font-size: 14px; }
+    .table-section-2 { background-color: #f0f9ff !important; color: #0369a1 !important; font-weight: 700; font-size: 14px; }
+    .table-section-3 { background-color: #fef2f2 !important; color: #be123c !important; font-weight: 700; font-size: 14px; }
+    .table-section-4 { background-color: #f0fdf4 !important; color: #15803d !important; font-weight: 700; font-size: 14px; }
+    .table-section-1 td, .table-section-2 td, .table-section-3 td, .table-section-4 td { text-align: left !important; }
+
+    .btn-brochure-full {
+        display: flex; align-items: center; justify-content: space-between; background: #ffffff;
+        padding: 13px 16px; border-radius: 13px; text-decoration: none;
+        box-shadow: var(--shadow-sm); border: 1.5px solid #ffdcc4; border-left: 5px solid var(--primary);
+    }
+    .brochure-icon {
+        width: 36px; height: 36px; border-radius: 9px; display: flex; align-items: center; justify-content: center;
+        font-size: 16px; flex-shrink: 0; color: var(--primary); background: var(--primary-light);
+    }
+    .brochure-text { flex: 1; margin-left: 11px; min-width: 0; }
+    .brochure-text h4 { margin: 0; font-size: 14px; font-weight: 700; color: var(--text-dark); }
+    .brochure-text p { margin: 2px 0 0 0; font-size: 11.5px; color: var(--text-muted); }
+    .brochure-arrow { color: var(--primary); font-size: 13px; margin-left: 8px; }
+
+    .line-lead-box {
+        background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+        border: 1.5px solid #86efac; border-radius: var(--radius-lg); padding: 18px 20px;
+        display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .line-lead-text h4 { margin: 0 0 4px 0; font-size: 16px; font-weight: 700; color: #14532d; }
+    .line-lead-text p { margin: 0; font-size: 13px; color: #166534; line-height: 1.45; }
+    .btn-line-cta {
+        background: var(--secondary); color: white; padding: 12px 18px; border-radius: 12px; border: none;
+        font-family: 'Prompt', sans-serif; font-size: 14.5px; font-weight: 600; cursor: pointer;
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; flex-shrink: 0;
+    }
+
+    /* Agent Card & Sticky Bar */
+    .faq-wrapper { max-width: 900px; margin: 0 auto; }
+    .agent-card {
+        margin-top: 28px; background: linear-gradient(145deg, #ffffff 0%, #fffaf6 100%);
+        border-radius: var(--radius-lg); padding: 22px 24px; box-shadow: var(--shadow-md);
+        border: 1px solid #ffe4d1; position: relative; overflow: hidden;
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .agent-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--primary), #ff944d); }
+    .agent-info-wrapper { display: flex; align-items: center; gap: 16px; min-width: 0; }
+    .agent-photo { width: 82px; height: 82px; border-radius: 50%; object-fit: cover; object-position: top center; border: 3px solid white; flex-shrink: 0; }
+    .agent-role-badge { display: inline-block; font-size: 11.5px; font-weight: 600; color: var(--primary); background: var(--primary-light); padding: 2px 9px; border-radius: 999px; margin-left: 5px; }
+    .agent-meta { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+    .agent-meta strong { color: var(--text-dark); }
+    .agent-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-call {
+        display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+        background: var(--primary); color: white; padding: 11px 18px; border-radius: 11px;
+        text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap;
+    }
+
+    .sticky-bar {
+        position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%);
+        width: calc(100% - 36px); max-width: 1100px;
+        background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(12px);
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.14); padding: 12px 20px;
+        z-index: 1000; display: none; border-radius: 16px; border: 1px solid rgba(232, 102, 20, 0.25);
+    }
+    .sticky-bar.show { display: block; }
+    .sticky-content { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .sticky-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .sticky-gender-avatar { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; color: white; }
+    .sticky-gender-avatar.male { background: #1e293b; border: 2px solid var(--primary); }
+    .sticky-gender-avatar.female { background: var(--primary); border: 2px solid #ffdcc4; }
+    .sticky-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .btn-home-bottom {
+        display: inline-flex; align-items: center; gap: 5px; background: #ffffff; color: #374151;
+        border: 1.5px solid #d1d5db; padding: 10px 14px; border-radius: 11px;
+        font-family: 'Prompt', sans-serif; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;
+    }
+    .btn-line {
+        background: var(--secondary); color: white; padding: 11px 18px; border-radius: 11px;
+        font-weight: 600; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap;
+        border: none; cursor: pointer; font-family: 'Prompt', sans-serif; font-size: 14.5px;
+    }
+
+    @media (max-width: 960px) {
+        .wrapper { padding: 0 12px; }
+        .hero-section { padding-top: 12px; }
+        .hero-health-cover { grid-template-columns: 1fr; padding: 20px 16px 18px; gap: 14px; border-radius: 18px; }
+        .med-bg-1, .med-bg-2, .med-bg-3 { display: none; }
+        .hero-pink-badge { font-size: 11px; padding: 4px 11px; margin-bottom: 10px; }
+        .hero-health-cover h1 { font-size: 20px; margin-bottom: 8px; }
+        .hero-health-cover p { font-size: 13px; margin-bottom: 14px; line-height: 1.5; }
+        .hero-cta-group { flex-direction: column; align-items: stretch; gap: 7px; }
+        .btn-hero-primary { width: 100%; padding: 11px 16px; font-size: 14px; }
+        .hero-micro-note { justify-content: center; font-size: 11.5px; }
+        .hero-right-stage { padding: 0; margin-top: 40px; }
+        .nurse-presenter-peek { left: 8px; top: -50px; bottom: auto; width: 70px; height: 94px; transform: rotate(-6deg); }
+        .doctor-presenter-peek { right: 8px; top: -54px; bottom: auto; width: 74px; height: 100px; transform: rotate(6deg); }
+        .hero-wellness-card { padding: 14px; border-radius: 15px; }
+        .hw-top-row { justify-content: center; }
+        .hw-tag { display: none; }
+        .hw-big-num { font-size: 24px; text-align: center; }
+        .hw-sub-desc { font-size: 11.5px; text-align: center; margin-bottom: 9px; padding-bottom: 9px; }
+        .hw-pill-item { font-size: 11.5px; padding: 6px 9px; }
+        .funnel-section { margin-top: 24px; }
+        .funnel-header { margin-bottom: 14px; }
+        .funnel-header h2 { font-size: 19px; }
+        .funnel-header p { font-size: 12.8px; }
+        .usp-wrapper-card { padding: 16px 12px; border-radius: 18px; }
+        .fwd-compact-summary { padding: 12px; margin-bottom: 12px; }
+        .fwd-compact-summary p { font-size: 12.8px; }
+        .acc-trigger { padding: 12px 13px; gap: 10px; }
+        .acc-icon { width: 34px; height: 34px; font-size: 14px; }
+        .acc-title { font-size: 14px; }
+        .acc-panel { padding: 8px 13px 13px 13px; font-size: 12.8px; }
+        .fs-infographic-box { padding: 12px; }
+        .fs-info-banner { flex-direction: column; align-items: flex-start; padding: 10px 12px; gap: 6px; }
+        .fs-steps-grid { grid-template-columns: 1fr; gap: 8px; }
+        .fs-bottom-row { grid-template-columns: 1fr; gap: 8px; }
+        .pkg-nav-btn { width: 34px; height: 34px; font-size: 13px; }
+        .pkg-nav-btn.prev { left: -4px; }
+        .pkg-nav-btn.next { right: -4px; }
+        .pkg-slide-card { flex: 0 0 85vw; max-width: 320px; }
+        .calc-container { grid-template-columns: 1fr; gap: 14px; }
+        .card { padding: 16px 14px; border-radius: 16px; }
+        .section-title { font-size: 16px; margin-bottom: 12px; }
+        .benefits-grid-2x2 { gap: 10px; }
+        .benefit-tile { padding: 12px 10px; gap: 8px; }
+        .bt-center-icon { width: 58px; height: 58px; font-size: 27px; border-radius: 16px; }
+        .bt-val { font-size: 17px; }
+        .cov-hero { flex-direction: column; align-items: flex-start; padding: 18px 16px; gap: 12px; }
+        .cov-hero-amount { font-size: 27px; }
+        .cov-price-pill { width: 100%; min-width: 0; display: flex; justify-content: space-between; align-items: center; text-align: left; padding: 10px 14px; border-radius: 12px; }
+        .cov-price-pill .price-badge-top { margin-bottom: 0; }
+        .cov-price-pill strong { font-size: 24px; }
+        .cov-breakdown { grid-template-columns: 1fr 1fr; padding: 12px 14px; gap: 8px; }
+        .cov-break-box { flex-direction: column; align-items: flex-start; padding: 10px 11px; gap: 4px; }
+        .cov-break-box .cb-val { font-size: 14px; }
+        .coverage-table td { padding: 9px 12px; font-size: 12.5px; }
+        .coverage-table td:last-child { font-size: 14.5px; }
+        .line-lead-box { flex-direction: column; align-items: stretch; text-align: center; padding: 16px 14px; }
+        .btn-line-cta { width: 100%; }
+        .agent-card { flex-direction: column; align-items: stretch; padding: 16px 14px; margin-top: 20px; }
+        .agent-photo { width: 66px; height: 66px; }
+        .agent-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+        .btn-call, .agent-btns .btn-line { width: 100%; justify-content: center; padding: 10px 10px; font-size: 13px; }
+        .sticky-bar { bottom: 0; width: 100%; border-radius: 14px 14px 0 0; padding: 9px 12px; }
+        .sticky-gender-avatar { display: none; }
+        .btn-home-bottom { padding: 8px 10px; font-size: 12.5px; }
+        .btn-line { padding: 9px 12px; font-size: 13px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- 1. HERO COVER -->
+    <section class="hero-section">
+        <div class="hero-health-cover">
+            <div class="hero-medical-bg-icons">
+                <i class="fa-solid fa-user-nurse med-bg-1"></i>
+                <i class="fa-solid fa-stethoscope med-bg-2"></i>
+                <i class="fa-solid fa-kit-medical med-bg-3"></i>
+            </div>
+            <div class="hero-left-content">
+                <div class="hero-pink-badge"><i class="fa-solid fa-user-nurse"></i> หมวดประกันสุขภาพเหมาจ่าย • FWD Precious Care</div>
+                <h1>เข้าโรงพยาบาลเอกชนได้อย่างอุ่นใจ<br><span>เหมาจ่ายค่ารักษาสูงสุด 100 ล้านบาท</span></h1>
+                <p>ดูแลค่ารักษาพยาบาลผู้ป่วยใน (IPD) แบบเหมาจ่ายตามจริง <strong>เลือกได้ทั้งแบบเหมาจ่ายตั้งแต่บาทแรก หรือแบบมีส่วนร่วมจ่าย (Deductible)</strong> พร้อมดูแลต่อเนื่องทั้ง OPD และ 3 โรคร้ายแรง</p>
+                <div class="hero-cta-group">
+                    <a href="#package-slider-section" class="btn-hero-primary"><i class="fa-solid fa-calculator"></i> เลือกแผนและคำนวณเบี้ยสุขภาพ</a>
+                    <span class="hero-micro-note"><i class="fa-solid fa-circle-check"></i> รับประกันอายุ 1 เดือน 1 วัน – 75 ปี</span>
+                </div>
+            </div>
+            <div class="hero-right-stage">
+                <div class="nurse-presenter-peek" aria-hidden="true">
+                    <svg viewBox="0 0 210 290"><path d="M52,115 C38,145 42,190 62,210 L145,205 C160,180 162,140 148,112 Z" fill="#24150f"/><path d="M58,285 L64,205 C67,183 84,173 108,173 L145,173 C164,173 175,186 178,208 L184,285 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/><path d="M84,174 L108,214 L132,174" fill="none" stroke="#db2777" stroke-width="5" stroke-linecap="round"/><rect x="96" y="152" width="24" height="26" rx="10" fill="#fdd0b1"/><path d="M64,104 C64,70 152,70 152,104 C152,138 134,160 108,160 C82,160 64,138 64,104 Z" fill="#fdd0b1"/><ellipse cx="87" cy="108" rx="7.5" ry="8.5" fill="#1e1b18"/><circle cx="84.5" cy="105" r="2.8" fill="#fff"/><ellipse cx="129" cy="108" rx="7.5" ry="8.5" fill="#1e1b18"/><circle cx="126.5" cy="105" r="2.8" fill="#fff"/><path d="M93,132 Q108,148 123,132 Z" fill="#e11d48"/><path d="M62,106 C60,68 95,54 126,60 C148,64 156,84 153,106 C147,88 134,78 118,74 C104,86 84,92 62,106 Z" fill="#24150f"/><path d="M74,64 L82,36 C84,31 90,29 108,29 C126,29 132,31 134,36 L142,64 Z" fill="#fff" stroke="#cbd5e1" stroke-width="1.8"/><path d="M76,58 L140,58 L142,64 L74,64 Z" fill="#db2777"/><rect x="105" y="36" width="6" height="16" rx="2" fill="#e11d48"/><rect x="100" y="41" width="16" height="6" rx="2" fill="#e11d48"/></svg>
+                </div>
+                <div class="doctor-presenter-peek" aria-hidden="true">
+                    <svg viewBox="0 0 210 290"><g transform="translate(210, 0) scale(-1, 1)"><path d="M52,285 L58,200 C61,176 80,166 108,166 L148,166 C168,166 180,180 184,205 L190,285 Z" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><path d="M84,167 L108,225 L132,167 Z" fill="#0284c7"/><rect x="94" y="145" width="28" height="28" rx="10" fill="#f8c8a4"/><path d="M64,96 C64,60 152,60 152,96 C152,130 135,154 108,154 C81,154 64,130 64,96 Z" fill="#f8c8a4"/><ellipse cx="86" cy="99" rx="7" ry="7.8" fill="#0f172a"/><circle cx="88" cy="96.5" r="2.6" fill="#fff"/><ellipse cx="130" cy="99" rx="7" ry="7.8" fill="#0f172a"/><circle cx="132" cy="96.5" r="2.6" fill="#fff"/><path d="M92,126 Q108,142 124,126 Z" fill="#e11d48"/><path d="M61,96 C56,64 76,42 112,42 C142,42 158,62 155,94 C150,76 138,68 122,66 C112,74 96,74 84,68 C72,72 65,82 61,96 Z" fill="#1e293b"/></g></svg>
+                </div>
+                <div class="hero-wellness-card">
+                    <div class="hw-top-row">
+                        <span class="hw-label">วงเงินความคุ้มครองสูงสุด</span>
+                        <span class="hw-tag"><i class="fa-solid fa-kit-medical"></i> มาตรฐานการพยาบาล</span>
+                    </div>
+                    <div class="hw-big-num">100 ล้าน / ปี</div>
+                    <div class="hw-sub-desc">เลือกได้ 6 ระดับแผน (Bronze – Diamond) ตามงบประมาณของคุณ</div>
+                    <div class="hw-feature-pills">
+                        <div class="hw-pill-item"><span class="hw-pill-icon rose"><i class="fa-solid fa-bed-pulse"></i></span><span>เหมาจ่ายผู้ป่วยใน (IPD) ค่าห้อง ค่าผ่าตัด ตามจริง</span></div>
+                        <div class="hw-pill-item"><span class="hw-pill-icon teal"><i class="fa-solid fa-stethoscope"></i></span><span>ดูแลผู้ป่วยนอก (OPD) ตรวจสุขภาพ และทันตกรรม</span></div>
+                        <div class="hw-pill-item"><span class="hw-pill-icon amber"><i class="fa-solid fa-hand-holding-dollar"></i></span><span>ปรับแบบมี Deductible ร่วมกับสวัสดิการเดิมได้</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PAIN POINTS (ย่อ-ขยาย ปิดเริ่มต้นทั้งหมด) -->
+    <section class="funnel-section" id="why-precious-section">
+        <div class="usp-wrapper-card">
+            <div class="funnel-header" style="margin-bottom: 14px;">
+                <span class="eyebrow">วางแผนรับมือค่ารักษาพยาบาลยุคใหม่</span>
+                <h2>ทำไมสวัสดิการที่มีอยู่ <span>อาจไม่พอเมื่อป่วยหนัก?</span></h2>
+                <p>3 ปัญหาค่ารักษาพยาบาลที่คนทำงานและครอบครัวมักเจอ เมื่อต้องเข้ารักษาในโรงพยาบาลเอกชน</p>
+            </div>
+            <div class="accordion-stack">
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <div class="acc-title"><span>1. เหมาจ่ายตามจริง ไม่จำกัดวงเงินย่อย</span><span class="acc-pain-pill">ปัญหา: ค่าผ่าตัดและเทคโนโลยีการแพทย์พุ่งสูง</span></div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">ประกันสุขภาพแบบแยกค่าใช้จ่ายมักมีวงเงินค่าผ่าตัดและค่ายาจำกัด ทำให้ต้องจ่ายส่วนต่างเองหลักแสน แผนนี้เหมาจ่ายค่ารักษาพยาบาลผู้ป่วยในตามจริงสูงสุด 100 ล้านบาท/ปี ครอบคลุมค่าผ่าตัด ยา และเทคโนโลยีการรักษาสมัยใหม่</div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <div class="acc-title"><span>2. เลือกแบบมีส่วนร่วมจ่าย ประหยัดเบี้ยได้</span><span class="acc-pain-pill">ปัญหา: มีสวัสดิการบริษัทอยู่แล้ว กลัวเบี้ยซ้ำซ้อน</span></div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">สามารถเลือกแบบมีส่วนร่วมจ่าย (Deductible) เพื่อนำสวัสดิการบริษัทหรือประกันสุขภาพที่มีอยู่แล้วมาใช้จ่ายในส่วนแรกก่อน ช่วยลดค่าเบี้ยรายปีลงได้มาก แต่ยังได้วงเงินเหมาจ่ายก้อนใหญ่ไว้รองรับค่ารักษาส่วนเกิน</div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <div class="acc-title"><span>3. เพิ่มเงินชดเชยและค่าห้อง 3 โรคร้ายแรง</span><span class="acc-pain-pill">ปัญหา: ป่วยโรคร้ายต้องนอนโรงพยาบาลนาน</span></div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">ตั้งแต่แผน Gold (6 ล้านบาท) ขึ้นไป รับเงินชดเชยพิเศษทันทีเมื่อได้รับการวินิจฉัยว่าเป็น 1 ใน 3 โรคร้ายแรง พร้อมเพิ่มวงเงินค่าห้องและค่าอาหารรายวันอีก 1 เท่า (รวมเป็น 2 เท่า) ให้พักฟื้นได้อย่างสบายใจ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SELLING POINTS (คัดเฉพาะสำคัญ + FWD Health Family Sharing ย่อ-ขยาย ปิดเริ่มต้นทั้งหมด) -->
+    <section class="funnel-section">
+        <div class="usp-wrapper-card">
+            <div class="funnel-header" style="margin-bottom: 14px;">
+                <span class="eyebrow">จุดเด่นและสิทธิประโยชน์สำคัญ</span>
+                <h2>เหมาจ่าย ครอบคลุม <span>คุ้มครอง ครบครัน</span></h2>
+                <p>แตะที่หัวข้อด้านล่างเพื่อเปิดอ่านรายละเอียด</p>
+            </div>
+            <div class="fwd-compact-summary">
+                <p>แพ็กเกจคุ้มครองชีวิต (ตลอดชีพ 99/99) คู่กับประกันสุขภาพเหมาจ่าย <strong>FWD Precious Care</strong> ดูแลครบทั้ง IPD และ OPD สูงสุด 100 ล้านบาทต่อปี คุ้มครองยาวถึงอายุ 99 ปี</p>
+                <div class="fwd-tag-pills">
+                    <span class="fwd-tag-pill">สุขภาพ</span>
+                    <span class="fwd-tag-pill">ผู้ป่วยใน IPD</span>
+                    <span class="fwd-tag-pill">ผู้ป่วยนอก OPD</span>
+                    <span class="fwd-tag-pill">จำหน่ายผ่านตัวแทน</span>
+                </div>
+            </div>
+            <div class="accordion-stack">
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-hospital"></i></div>
+                        <div class="acc-title">คุ้มครองครบครันทั้ง IPD / OPD และค่ารักษาเทคโนโลยีสมัยใหม่</div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">
+                        • <strong>เหมาจ่ายตามจริง:</strong> ครอบคลุมค่าผ่าตัด ค่าผ่าตัดเปลี่ยนอวัยวะ/ปลูกถ่ายไขกระดูก ค่าเคมีบำบัด รังสีรักษา ค่าล้างไต และ Targeted Therapy<br>
+                        • <strong>3 โรคร้ายแรง (แผน Gold ขึ้นไป):</strong> ตรวจพบโรคมะเร็งระยะลุกลาม กล้ามเนื้อหัวใจตายเฉียบพลัน หรือโรคหลอดเลือดสมองแตก/อุดตัน รับเงินชดเชยพิเศษ 50,000 – 100,000 บาท และเพิ่มค่าห้องเป็น 2 เท่า<br>
+                        • <strong>ส่วนลดประวัติดี:</strong> หากไม่มีเคลม รับส่วนลด 10% ของเบี้ยสัญญาเพิ่มเติม Precious Care ในปีต่ออายุถัดไป*
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div class="acc-title">ระยะเวลารอคอย (Waiting Period)</div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">
+                        <div class="wp-mini-list">
+                            <div class="wp-mini-row"><span class="wp-badge">คุ้มครองทันที</span><span class="wp-desc">กรณีเกิดอุบัติเหตุฉุกเฉิน</span></div>
+                            <div class="wp-mini-row"><span class="wp-badge">30 วัน</span><span class="wp-desc">เจ็บป่วยทั่วไป (ทั้ง IPD และ OPD)</span></div>
+                            <div class="wp-mini-row"><span class="wp-badge">90 วัน</span><span class="wp-desc">เงินชดเชยเพิ่ม 3 โรคร้ายแรง</span></div>
+                            <div class="wp-mini-row"><span class="wp-badge">120 วัน</span><span class="wp-desc">เนื้องอก ถุงน้ำ มะเร็ง ริดสีดวง ไส้เลื่อน ต้อ นิ่ว</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-people-roof"></i></div>
+                        <div class="acc-title"><span>FWD Health Family Sharing แบ่งปันวงเงินค่ารักษาให้ครอบครัว</span><span class="acc-badge-pill">สิทธิพิเศษเพิ่มความคุ้มค่า</span></div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel full-pad">
+                        <div class="fs-infographic-box">
+                            <div class="fs-info-banner">
+                                <div class="fs-info-banner-text">
+                                    <h4><i class="fa-solid fa-hand-holding-heart"></i> วงเงินค่ารักษาที่ใช้ไม่หมด แบ่งปันให้คนที่คุณรักได้</h4>
+                                    <p>เมื่อสมาชิกในครอบครัวใช้วงเงินของตนเองจนเต็ม สามารถดึงวงเงิน IPD และ OPD คงเหลือของคุณไปช่วยจ่ายต่อได้</p>
+                                </div>
+                                <span class="fs-badge-highlight">ใช้สิทธิ์ได้ตั้งแต่ปีกรมธรรม์ที่ 1</span>
+                            </div>
+                            <div class="fs-steps-grid">
+                                <div class="fs-step-card">
+                                    <span class="fs-step-num">STEP 1 • เตรียมความคุ้มครอง</span>
+                                    <h5>ถือแผน Precious Care (ไม่มี Deductible)</h5>
+                                    <p>รองรับแผน Bronze, Silver, Gold และ Platinum (ทุกคนต้องมีกรมธรรม์แผนเดียวกันและแนบ Health Family Sharing)</p>
+                                </div>
+                                <div class="fs-step-card">
+                                    <span class="fs-step-num">STEP 2 • กำหนดสมาชิก</span>
+                                    <h5>เลือกครอบครัวร่วมแชร์ (สูงสุด 4 คน)</h5>
+                                    <p>รวมผู้เอาประกันและผู้ร่วมใช้ค่ารักษาสูงสุด 5 คน (5 กรมธรรม์) อายุรับประกัน 1 เดือน 1 วัน – 75 ปี</p>
+                                </div>
+                                <div class="fs-step-card">
+                                    <span class="fs-step-num">STEP 3 • แบ่งปันวงเงิน</span>
+                                    <h5>แชร์ได้ทั้ง IPD และ OPD ทันที</h5>
+                                    <p>แชร์ได้ทุกหมวดรักษาและค่าห้อง ICU (ยกเว้นค่าห้องและค่าอาหารปกติ) เมื่อชำระเบี้ยและพ้นระยะเวลารอคอย</p>
+                                </div>
+                            </div>
+                            <div class="fs-bottom-row">
+                                <div class="fs-family-box">
+                                    <div class="fs-box-title"><i class="fa-solid fa-users"></i> บุคคลในครอบครัวที่แบ่งปันให้ได้</div>
+                                    <div class="fs-member-grid">
+                                        <div class="fs-member-card">
+                                            <div class="fs-avatar-svg"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#fdf2f8"/><circle cx="22" cy="28" r="9" fill="#fde0c8"/><path d="M11,50 C12,41 17,38 22,38 C27,38 30,41 31,50 Z" fill="#db2777"/><circle cx="42" cy="29" r="8.5" fill="#fed7aa"/><path d="M32,50 C33,42 37,39 42,39 C47,39 52,42 53,50 Z" fill="#e86614"/></svg></div>
+                                            <span class="fs-member-label">คู่สมรส / คู่ชีวิต</span>
+                                        </div>
+                                        <div class="fs-member-card">
+                                            <div class="fs-avatar-svg"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#fffbeb"/><circle cx="32" cy="28" r="11" fill="#ffedd5"/><path d="M18,52 C19,42 25,40 32,40 C39,40 45,42 46,52 Z" fill="#f59e0b"/></svg></div>
+                                            <span class="fs-member-label">บุตร</span>
+                                        </div>
+                                        <div class="fs-member-card">
+                                            <div class="fs-avatar-svg"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#f0f9ff"/><circle cx="22" cy="28" r="9" fill="#fde0c8"/><path d="M11,50 C12,41 17,38 22,38 C27,38 30,41 31,50 Z" fill="#0284c7"/><circle cx="42" cy="29" r="8.5" fill="#fed7aa"/><path d="M32,50 C33,42 37,39 42,39 C47,39 52,42 53,50 Z" fill="#ec4899"/></svg></div>
+                                            <span class="fs-member-label">บิดา / มารดา</span>
+                                        </div>
+                                        <div class="fs-member-card">
+                                            <div class="fs-avatar-svg"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#ecfdf5"/><circle cx="22" cy="28" r="9" fill="#fde0c8"/><path d="M11,50 C12,41 17,38 22,38 C27,38 30,41 31,50 Z" fill="#0d9488"/><circle cx="42" cy="29" r="8.5" fill="#fed7aa"/><path d="M32,50 C33,42 37,39 42,39 C47,39 52,42 53,50 Z" fill="#16a34a"/></svg></div>
+                                            <span class="fs-member-label">พี่น้อง / เครือญาติ</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="fs-cond-box">
+                                    <div class="fs-box-title"><i class="fa-solid fa-circle-info"></i> เงื่อนไขสำคัญ</div>
+                                    <ul class="fs-cond-list">
+                                        <li>รองรับเฉพาะแผน <strong>ไม่มีความรับผิดส่วนแรก</strong> (Bronze, Silver, Gold, Platinum)</li>
+                                        <li>หักวงเงินของผู้เอาประกันภัยเจ้าของสิทธิ์จนหมดก่อน แล้วจึงหักเฉลี่ยจากสมาชิกคนอื่นเท่าๆ กัน</li>
+                                        <li>ไม่รวมหมวดค่าห้องและค่าอาหารปกติ (ยกเว้นห้องผู้ป่วยวิกฤติ ICU)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PACKAGE CAROUSEL SLIDER -->
+    <section class="funnel-section" id="package-slider-section">
+        <div class="funnel-header">
+            <span class="eyebrow">เลือกแพ็กเกจความคุ้มครอง</span>
+            <h2>สไลด์เลือกแผน <span>Bronze – Diamond</span></h2>
+            <p>เลื่อนดูสรุปไฮไลท์หลักทั้ง 6 แผน กด "รายละเอียดเพิ่มเติม" เพื่อดูเงื่อนไขแต่ละแผน หรือกดเลือกแผนเพื่อคำนวณเบี้ย</p>
+        </div>
+        <div class="pkg-carousel-wrapper">
+            <button type="button" class="pkg-nav-btn prev" onclick="scrollPackages(-1)" aria-label="เลื่อนซ้าย"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" class="pkg-nav-btn next" onclick="scrollPackages(1)" aria-label="เลื่อนขวา"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="pkg-track" id="pkg-track"></div>
+        </div>
+    </section>
+
+    <!-- 5. CALCULATOR & RESULTS -->
+    <section class="funnel-section" id="calculator-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำนวณเบี้ยประกันสุขภาพ</span>
+            <h2>เช็กเบี้ย <span>FWD Precious Care</span> ของคุณ</h2>
+            <p>ระบุเพศ อายุ รูปแบบความรับผิดส่วนแรก และขั้นอาชีพ ระบบจะคำนวณเบี้ยตามตารางอัตราเบี้ยทางการทันที</p>
+        </div>
+
+        <div class="calc-container">
+            <div class="left-panel">
+                <div class="card">
+                    <h2 class="section-title"><span class="icon-badge"><i class="fa-solid fa-sliders"></i></span> ระบุข้อมูลผู้เอาประกัน</h2>
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label>เพศผู้เอาประกัน</label>
+                            <div class="btn-select-group">
+                                <button class="btn-select active" id="btn-male" onclick="setGender('male')"><i class="fa-solid fa-person"></i> ชาย</button>
+                                <button class="btn-select" id="btn-female" onclick="setGender('female')"><i class="fa-solid fa-person-dress"></i> หญิง</button>
+                            </div>
+                        </div>
+                        <div class="form-group" style="flex: 0.65; margin-bottom: 0;">
+                            <label>อายุ (1 - 75 ปี)</label>
+                            <input type="number" id="age-input" value="30" min="1" max="75" oninput="calculate()">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>รูปแบบความคุ้มครอง (Deductible)</label>
+                        <div class="btn-select-group btn-select-vertical">
+                            <button class="btn-select active" id="btn-nondeduct" onclick="setDeductible(false)"><i class="fa-solid fa-circle-check"></i> เหมาจ่ายตั้งแต่บาทแรก</button>
+                            <button class="btn-select" id="btn-deduct" onclick="setDeductible(true)"><i class="fa-solid fa-hand-holding-dollar"></i> แบบมีส่วนร่วมจ่าย (ประหยัดเบี้ย)</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>ขั้นอาชีพ</label>
+                        <div class="btn-select-group">
+                            <button class="btn-select active" id="btn-occ-1" onclick="setOccClass(1)">ขั้น 1-2</button>
+                            <button class="btn-select" id="btn-occ-3" onclick="setOccClass(3)">ขั้น 3</button>
+                            <button class="btn-select" id="btn-occ-4" onclick="setOccClass(4)">ขั้น 4</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>แผนที่เลือกอยู่ในปัจจุบัน</label>
+                        <div class="selected-plan-box">
+                            <div>
+                                <strong id="calc-selected-plan-name">แพ็กเกจ Gold (6 ล้านบาท)</strong>
+                                <span>เปลี่ยนแผนได้จากแถบการ์ดสไลด์ด้านบน</span>
+                            </div>
+                            <button type="button" class="btn-scroll-carousel" onclick="document.getElementById('package-slider-section').scrollIntoView({behavior:'smooth'})"><i class="fa-solid fa-arrows-left-right"></i> เปลี่ยนแผน</button>
+                        </div>
+                        <div id="sum-error" class="error-msg"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 class="section-title"><span class="icon-badge"><i class="fa-solid fa-shield-halved"></i></span> สรุปไฮไลท์แผนที่เลือก</h2>
+                    <div class="benefits-grid-2x2">
+                        <div class="benefit-tile">
+                            <div class="bt-header-label">เหมาจ่าย IPD</div>
+                            <div class="bt-center-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <div class="bt-val-wrap"><div class="bt-val" id="side-max-limit">6,000,000</div><div class="bt-sub">บาท / ปี</div></div>
+                        </div>
+                        <div class="benefit-tile b-room">
+                            <div class="bt-header-label">ค่าห้องและอาหาร</div>
+                            <div class="bt-center-icon"><i class="fa-solid fa-bed"></i></div>
+                            <div class="bt-val-wrap"><div class="bt-val" id="side-room-board">6,000</div><div class="bt-sub">บาท / วัน</div></div>
+                        </div>
+                        <div class="benefit-tile b-opd">
+                            <div class="bt-header-label">ผู้ป่วยนอก OPD</div>
+                            <div class="bt-center-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                            <div class="bt-val-wrap"><div class="bt-val" id="side-opd">10,000</div><div class="bt-sub" id="side-opd-unit">บาท / ปี</div></div>
+                        </div>
+                        <div class="benefit-tile b-life">
+                            <div class="bt-header-label">ตลอดชีพ 99/99</div>
+                            <div class="bt-center-icon"><i class="fa-solid fa-user-shield"></i></div>
+                            <div class="bt-val-wrap"><div class="bt-val">60,000</div><div class="bt-sub">บาท (สัญญาหลัก)</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="coverage-card">
+                    <div class="cov-hero">
+                        <div>
+                            <div class="cov-hero-label"><i class="fa-solid fa-shield-heart"></i> FWD Precious Care</div>
+                            <div class="cov-hero-amount"><span id="display-rider-sum">6,000,000</span> <span style="font-size: 18px; font-weight: 500;">บาท/ปี</span></div>
+                            <div class="cov-hero-sub" id="display-plan-sub">แผน Gold (เหมาจ่าย 6,000,000 บาท)</div>
+                            <div class="deduct-pill-hero" id="deduct-display"><i class="fa-solid fa-hand-holding-dollar"></i> มีความรับผิดส่วนแรก <span id="display-deduct-amount">50,000</span> บาท/ครั้ง</div>
+                        </div>
+                        <div class="cov-price-pill">
+                            <div class="price-badge-top"><i class="fa-solid fa-coins"></i> เบี้ยรวมต่อปี</div>
+                            <div class="price-main-line"><strong id="total-price">-</strong><small>บาท/ปี</small></div>
+                        </div>
+                    </div>
+                    <div class="cov-breakdown">
+                        <div class="cov-break-box">
+                            <div><div class="cb-title">1. ประกันชีวิตหลัก (99/99)</div><div class="cb-sub">ทุนคุ้มครองชีวิต 60,000 บาท</div></div>
+                            <div class="cb-val" id="main-price">-</div>
+                        </div>
+                        <div class="cov-break-box">
+                            <div><div class="cb-title">2. ประกันสุขภาพเหมาจ่าย</div><div class="cb-sub" id="occ-sub-label">ขั้นอาชีพ 1-2</div></div>
+                            <div class="cb-val" id="rider-price">-</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="coverage-table-container">
+                    <div class="coverage-table-header"><i class="fa-solid fa-table-list"></i> ตารางผลประโยชน์ความคุ้มครอง (หน่วย: บาท)</div>
+                    <table class="coverage-table">
+                        <tr class="table-section-1"><td colspan="2"><i class="fa-solid fa-bed-pulse"></i> หมวดผู้ป่วยใน (IPD)</td></tr>
+                        <tr class="row-highlight-ipd"><td><strong>ผลประโยชน์สูงสุดต่อปี</strong></td><td id="tbl-max-limit">6,000,000</td></tr>
+                        <tr><td>ค่าห้องและค่าอาหาร ค่าบริการใน รพ. (ต่อวัน)</td><td id="tbl-room-board">6,000</td></tr>
+                        <tr><td>ค่าบริการทางการแพทย์ ผ่าตัด ตรวจวินิจฉัย</td><td>จ่ายตามจริง</td></tr>
+                        <tr class="table-section-2"><td colspan="2"><i class="fa-solid fa-stethoscope"></i> หมวดผู้ป่วยนอก (OPD)</td></tr>
+                        <tr><td>ค่ารักษาพยาบาลผู้ป่วยนอก (ต่อปี)</td><td id="tbl-opd">10,000</td></tr>
+                        <tr class="table-section-3"><td colspan="2"><i class="fa-solid fa-heart-pulse"></i> เพิ่มเติมกรณีเจ็บป่วย 3 โรคร้ายแรง*</td></tr>
+                        <tr><td>เงินชดเชยเมื่อป่วยด้วย 3 โรคร้ายแรง</td><td id="tbl-ci-money">50,000</td></tr>
+                        <tr><td>ค่าห้องและค่าอาหารเพิ่มเติม (ต่อวัน)</td><td id="tbl-ci-room">6,000</td></tr>
+                        <tr class="table-section-4"><td colspan="2"><i class="fa-solid fa-star"></i> ผลประโยชน์เพิ่มเติมอื่นๆ</td></tr>
+                        <tr><td>ค่าตรวจสุขภาพ / ฉีดวัคซีน (ต่อปี)</td><td id="tbl-health-check">-</td></tr>
+                        <tr><td>ค่ารักษาทางทันตกรรม / สายตา (จ่ายร่วม 20%)</td><td id="tbl-dental">-</td></tr>
+                        <tr><td>ค่ารักษาโดยแพทย์ทางเลือก</td><td id="tbl-alt-med">-</td></tr>
+                        <tr><td>ค่าตั้งครรภ์และคลอดบุตร / จิตเวช</td><td id="tbl-maternity">-</td></tr>
+                    </table>
+                </div>
+
+                <a href="https://www.fwd.co.th/files/v3/assets/blt331c1aa12dcfd37a/blt36c0cfb8786a9cb3/67c00c02938bf55c6ef9b388/TH_Brochure_FWD_Precious_Protection_2025.pdf" target="_blank" rel="noopener noreferrer" class="btn-brochure-full">
+                    <div class="brochure-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div class="brochure-text"><h4>โบรชัวร์แผนประกัน (PDF)</h4><p>เปิดอ่านและดาวน์โหลดเอกสารทางการจาก FWD</p></div>
+                    <div class="brochure-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+
+                <div class="line-lead-box">
+                    <div class="line-lead-text">
+                        <h4><i class="fa-solid fa-file-shield"></i> รับใบเสนอราคาฉบับเต็ม และเช็กเงื่อนไขความคุ้มครอง</h4>
+                        <p>กดส่งข้อมูลแผนที่คุณเลือกให้ผู้จัดการขายสรุปรายละเอียดความคุ้มครองทาง LINE</p>
+                    </div>
+                    <button onclick="sendToLine()" class="btn-line-cta"><i class="fab fa-line" style="font-size: 22px;"></i> รับใบเสนอราคาทาง LINE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FAQ ACCORDION -->
+    <section class="funnel-section">
+        <div class="funnel-header">
+            <span class="eyebrow">คำถามที่พบบ่อย</span>
+            <h2>ข้อสงสัยเกี่ยวกับ <span>FWD Precious Care</span></h2>
+            <p>แตะที่คำถามด้านล่างเพื่อเปิดอ่านคำตอบ</p>
+        </div>
+        <div class="faq-wrapper">
+            <div class="accordion-stack">
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-circle-question"></i></div>
+                        <div class="acc-title">1. แบบเหมาจ่ายตั้งแต่บาทแรก กับ แบบมีส่วนร่วมจ่าย (Deductible) ต่างกันอย่างไร?</div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">
+                        <strong>• เหมาจ่ายตั้งแต่บาทแรก:</strong> เมื่อนอนโรงพยาบาล บริษัทดูแลค่ารักษาพยาบาลให้ตั้งแต่บาทแรกตามสิทธิ์ของแผน<br>
+                        <strong>• แบบมีส่วนร่วมจ่าย (Deductible):</strong> ผู้เอาประกันรับผิดชอบค่าใช้จ่ายส่วนแรกต่อครั้งตามที่กำหนด (15,000 – 100,000 บาทขึ้นอยู่กับแผนและอายุ) โดยสามารถนำสวัสดิการบริษัทหรือประกันสุขภาพที่มีอยู่แล้วมาเบิกในส่วนแรกนี้ได้ ทำให้ค่าเบี้ยประกันรายปีถูกลงอย่างมากครับ
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <div class="acc-title">2. ผลประโยชน์เพิ่มเติมกรณีเจ็บป่วย 3 โรคร้ายแรง คือโรคอะไรบ้าง?</div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">
+                        ตั้งแต่แผน Gold (6 ล้านบาท) ขึ้นไป จะได้รับเงินชดเชยพิเศษเมื่อได้รับการวินิจฉัยว่าเป็น 1 ใน 3 โรคร้ายแรง ได้แก่ <strong>โรคมะเร็งระยะลุกลาม, กล้ามเนื้อหัวใจตายเฉียบพลันจากการขาดเลือด และโรคหลอดเลือดสมองแตกหรืออุดตัน</strong> พร้อมเพิ่มวงเงินค่าห้องและค่าอาหารรายวันอีก 1 เท่าครับ
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <div class="acc-title">3. เบี้ยประกันสุขภาพสามารถนำไปลดหย่อนภาษีได้เท่าไหร่?</div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">
+                        เบี้ยประกันสุขภาพสามารถนำไปลดหย่อนภาษีเงินได้บุคคลธรรมดาได้ตามที่จ่ายจริงสูงสุดไม่เกิน <strong>25,000 บาทต่อปี</strong> และเมื่อรวมกับเบี้ยประกันชีวิตสัญญาหลัก (99/99) จะใช้สิทธิลดหย่อนรวมกันได้สูงสุดไม่เกิน <strong>100,000 บาทต่อปี</strong> ตามหลักเกณฑ์ของกรมสรรพากรครับ
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <button type="button" class="acc-trigger" onclick="toggleAcc(this)">
+                        <div class="acc-icon"><i class="fa-solid fa-notes-medical"></i></div>
+                        <div class="acc-title">4. หากมีโรคประจำตัวมาก่อนทำประกัน จะได้รับความคุ้มครองหรือไม่?</div>
+                        <span class="acc-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="acc-panel">
+                        โรคที่เป็นมาก่อนการทำประกัน (Pre-existing Conditions) จะไม่ได้รับความคุ้มครองครับ จึงแนะนำให้ทำประกันสุขภาพตั้งแต่ตอนที่สุขภาพแข็งแรง เพื่อให้ได้รับความคุ้มครองครบทุกโรคอย่างสมบูรณ์ครับ
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENT PROFILE CARD -->
+    <div class="agent-card">
+        <div class="agent-info-wrapper">
+            <img src="agent.jpg" alt="นฤมล คำใบ" class="agent-photo" onerror="this.src='agent.png'">
+            <div style="min-width: 0;">
+                <div style="font-size: 11.5px; color: var(--text-muted); font-weight: 500;">ที่ปรึกษาประกันชีวิต (MDRT ปี 2022)</div>
+                <div style="font-size: 19px; font-weight: 700; line-height: 1.3;">
+                    นฤมล คำใบ <span style="font-weight: 400; font-size: 15px; color: var(--text-muted);">(ต๋อย)</span>
+                    <span class="agent-role-badge">ผู้จัดการขาย FWD</span>
+                </div>
+                <div class="agent-meta">ใบอนุญาต: <strong>6901010926</strong> &nbsp;•&nbsp; ประสบการณ์ <strong id="experience-text"></strong></div>
+            </div>
+        </div>
+        <div class="agent-btns">
+            <a href="tel:0869017235" class="btn-call"><i class="fa-solid fa-phone"></i> โทร 086-901-7235</a>
+            <button onclick="sendToLine()" class="btn-line" style="padding: 11px 18px;"><i class="fab fa-line" style="font-size: 19px;"></i> แชท LINE ปรึกษาฟรี</button>
+        </div>
+    </div>
+</div>
+
+<!-- Sticky Bar -->
+<div class="sticky-bar" id="sticky-bar">
+    <div class="sticky-content">
+        <div class="sticky-left">
+            <div id="stk-gender-avatar" class="sticky-gender-avatar male"><i class="fa-solid fa-user-tie"></i></div>
+            <div style="min-width: 0;">
+                <div style="font-size: 12px; color: var(--text-muted); font-weight: 500;">
+                    Precious Care <span id="sticky-plan-text" style="color: var(--text-dark); font-weight: 600;">แผน Gold</span> • <span id="sticky-gender-text">ชาย</span> <span id="sticky-age-text">30</span> ปี (ขั้น <span id="sticky-occ-text">1-2</span>)
+                </div>
+                <div style="font-size: 21px; font-weight: 700; color: var(--primary); line-height: 1.15;">
+                    <span id="sticky-price-amount">0</span> <span style="font-size: 13px; font-weight: 500; color: var(--text-muted);">บาท/ปี</span>
+                </div>
+            </div>
+        </div>
+        <div class="sticky-actions">
+            <a href="/" id="bottom-home-btn" class="btn-home-bottom"><i class="fa-solid fa-house"></i> หน้าหลัก</a>
+            <button class="btn-line" onclick="sendToLine()"><i class="fab fa-line" style="font-size: 19px;"></i> รับตารางทาง LINE</button>
+        </div>
+    </div>
+</div>
+
+<script>
+(function() {
+    const params = new URLSearchParams(window.location.search);
+    let agent = params.get("agent");
+    if (!agent && document.referrer) {
+        try { agent = new URL(document.referrer).searchParams.get("agent"); } catch (e) {}
+    }
+    if (agent) localStorage.setItem("fwd_active_agent", agent);
+    else agent = localStorage.getItem("fwd_active_agent") || "";
+    const homeBtn = document.getElementById("bottom-home-btn");
+    if (homeBtn) homeBtn.href = agent ? `${window.location.origin}/?agent=${encodeURIComponent(agent)}` : `${window.location.origin}/`;
+})();
+
+function toggleAcc(btn) { btn.parentElement.classList.toggle('open'); }
+
+const planOrder = ['bronze', 'silver', 'gold', 'platinum', 'sapphire', 'diamond'];
+const planDetails = {
+    'bronze': { name: 'Bronze', thName: 'แพ็กเกจบรอนซ์', limit: 1000000, room: 3000, opd: 3000, ciMoney: '-', ciRoom: '-', dental: '-', healthCheck: '-', altMed: '-', maternity: '-', minAgeNonDeduct: 6, minAgeDeduct: 1, ageDesc: 'อายุ 6 - 75 ปี (มี Deduct 1 เดือน 1 วัน - 75 ปี)', extraSummary: 'ค่าห้อง ICU จ่ายตามจริงสูงสุด 180 วัน • รองรับ Health Family Sharing' },
+    'silver': { name: 'Silver', thName: 'แพ็กเกจซิลเวอร์', limit: 3000000, room: 4000, opd: 5000, ciMoney: '-', ciRoom: '-', dental: '-', healthCheck: '-', altMed: '-', maternity: '-', minAgeNonDeduct: 6, minAgeDeduct: 1, ageDesc: 'อายุ 6 - 75 ปี (มี Deduct 1 เดือน 1 วัน - 75 ปี)', extraSummary: 'ค่าห้อง ICU จ่ายตามจริงสูงสุด 180 วัน • รองรับ Health Family Sharing' },
+    'gold': { name: 'Gold', thName: 'แพ็กเกจโกลด์', limit: 6000000, room: 6000, opd: 10000, ciMoney: 50000, ciRoom: 6000, dental: '-', healthCheck: '-', altMed: '-', maternity: '-', minAgeNonDeduct: 6, minAgeDeduct: 1, ageDesc: 'อายุ 6 - 75 ปี (มี Deduct 1 เดือน 1 วัน - 75 ปี)', extraSummary: 'เงินชดเชย 3 โรคร้ายแรง 50,000 บ. + เพิ่มค่าห้องอีก 6,000 บ./วัน • รองรับ Family Sharing' },
+    'platinum': { name: 'Platinum', thName: 'แพ็กเกจแพลทินัม', limit: 12000000, room: 8000, opd: 18000, ciMoney: 50000, ciRoom: 8000, dental: '-', healthCheck: '-', altMed: 5000, maternity: '-', minAgeNonDeduct: 1, minAgeDeduct: 1, ageDesc: 'อายุ 1 เดือน 1 วัน - 75 ปี', extraSummary: 'เงินชดเชย 3 โรคร้ายแรง 50,000 บ. + ค่าห้องเพิ่ม 8,000 บ./วัน + แพทย์ทางเลือก 5,000 บ./ปี' },
+    'sapphire': { name: 'Sapphire', thName: 'แพ็กเกจแซฟไฟร์', limit: 40000000, room: 12000, opd: 60000, ciMoney: 100000, ciRoom: 12000, dental: 6000, healthCheck: 6000, altMed: 10000, maternity: 100000, minAgeNonDeduct: 11, minAgeDeduct: 11, ageDesc: 'อายุ 11 - 75 ปี', extraSummary: 'ตรวจสุขภาพ/วัคซีน 6,000 บ. • ทันตกรรม/สายตา 6,000 บ. • คลอดบุตร/จิตเวช 100,000 บ.' },
+    'diamond': { name: 'Diamond', thName: 'แพ็กเกจไดมอนด์', limit: 100000000, room: 25000, opd: 'จ่ายตามจริง', ciMoney: 100000, ciRoom: 25000, dental: 15000, healthCheck: 15000, altMed: 20000, maternity: 200000, minAgeNonDeduct: 11, minAgeDeduct: 11, ageDesc: 'อายุ 11 - 75 ปี', extraSummary: 'OPD จ่ายตามจริง • ตรวจสุขภาพ/วัคซีน 15,000 บ. • ทันตกรรม/สายตา 15,000 บ. • คลอดบุตร 200,000 บ.' }
+};
+
+function formatNumber(num) { return typeof num === 'string' ? num : num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+function renderPackageCarousel() {
+    const track = document.getElementById('pkg-track');
+    if (!track) return;
+    track.innerHTML = planOrder.map(id => {
+        const p = planDetails[id];
+        const opdUnit = typeof p.opd === 'string' ? '' : '<small>บาท / ปี</small>';
+        return `
+            <div class="pkg-slide-card ${id === currentPlanId ? 'active' : ''}" id="pkg-card-${id}" onclick="selectPlan('${id}')">
+                <div class="pkg-card-top">
+                    <div class="pkg-top-meta">
+                        <span class="pkg-tag-label"><i class="fa-solid fa-shield-heart"></i> แพ็กเกจ ${p.name}</span>
+                        <span class="pkg-status-pill" id="pkg-pill-${id}">${id === currentPlanId ? 'กำลังเลือก' : 'คลิกเลือกแผน'}</span>
+                    </div>
+                    <h3>เอฟดับบลิวดี พรีเชียส โพรเทคชัน (${p.thName})</h3>
+                </div>
+                <div class="pkg-card-body">
+                    <div class="pkg-core-title">สรุปความคุ้มครองหลัก</div>
+                    <div class="pkg-hl-row">
+                        <div class="pkg-hl-left"><div class="pkg-hl-ico"><i class="fa-solid fa-hospital"></i></div><div class="pkg-hl-text"><strong>วงเงินเหมาจ่ายผู้ป่วยใน (IPD)</strong><span>ค่ารักษา ผ่าตัด ค่ายา จ่ายตามจริง</span></div></div>
+                        <div class="pkg-hl-val"><b>${formatNumber(p.limit)}</b><small>บาท / ปี</small></div>
+                    </div>
+                    <div class="pkg-hl-row r-room">
+                        <div class="pkg-hl-left"><div class="pkg-hl-ico"><i class="fa-solid fa-bed"></i></div><div class="pkg-hl-text"><strong>ค่าห้องและค่าอาหาร (ต่อวัน)</strong><span>รวมค่าบริการพยาบาลในโรงพยาบาล</span></div></div>
+                        <div class="pkg-hl-val"><b>${formatNumber(p.room)}</b><small>บาท / วัน</small></div>
+                    </div>
+                    <div class="pkg-hl-row r-opd">
+                        <div class="pkg-hl-left"><div class="pkg-hl-ico"><i class="fa-solid fa-stethoscope"></i></div><div class="pkg-hl-text"><strong>ค่ารักษาผู้ป่วยนอก (OPD)</strong><span>หาหมอรับยากลับบ้าน (ต่อปี)</span></div></div>
+                        <div class="pkg-hl-val"><b>${formatNumber(p.opd)}</b>${opdUnit}</div>
+                    </div>
+                    <div class="pkg-hl-row r-life">
+                        <div class="pkg-hl-left"><div class="pkg-hl-ico"><i class="fa-solid fa-user-shield"></i></div><div class="pkg-hl-text"><strong>สัญญาหลัก ตลอดชีพ 99/99</strong><span>ความคุ้มครองชีวิตคงที่</span></div></div>
+                        <div class="pkg-hl-val"><b>60,000</b><small>บาท</small></div>
+                    </div>
+                    <div class="pkg-extra-panel" onclick="event.stopPropagation()">
+                        <div class="pkg-extra-group-title">ตลอดชีพ 99/99 (สัญญาหลัก)</div>
+                        <div class="pkg-extra-row"><span>ระยะเวลาชำระเบี้ย</span><span>ถึงอายุ 99 ปี</span></div>
+                        <div class="pkg-extra-row"><span>ระยะเวลาคุ้มครอง</span><span>ถึงอายุ 99 ปี</span></div>
+                        <div class="pkg-extra-group-title">เอฟดับบลิวดี พรีเชียส แคร์</div>
+                        <div class="pkg-extra-row"><span>ระยะเวลาชำระเบี้ย</span><span>1 ปี (ปรับตามอายุที่เพิ่มขึ้น)</span></div>
+                        <div class="pkg-extra-row"><span>อายุรับประกัน</span><span>${p.ageDesc}</span></div>
+                        <div class="pkg-extra-row"><span>ระยะเวลาคุ้มครอง</span><span>1 ปี (ต่ออายุได้ถึงอายุ 98 ปี)</span></div>
+                        <div class="pkg-extra-row"><span>สิทธิพิเศษเพิ่มเติม</span><span>${p.extraSummary}</span></div>
+                    </div>
+                </div>
+                <div class="pkg-card-footer">
+                    <button type="button" class="pkg-expand-hint" onclick="togglePkgDetail(event, '${id}')"><span>รายละเอียดเพิ่มเติม</span><i class="fa-solid fa-chevron-down"></i></button>
+                    <button type="button" class="pkg-select-cta" onclick="chooseAndScrollCalc(event, '${id}')">${id === currentPlanId ? 'แผนที่เลือกอยู่ • ดูเบี้ยประกัน' : 'เลือกแผน ' + p.name}</button>
+                </div>
+            </div>`;
+    }).join('');
+}
+
+function togglePkgDetail(e, id) { e.stopPropagation(); document.getElementById(`pkg-card-${id}`)?.classList.toggle('detail-open'); }
+function chooseAndScrollCalc(e, id) { e.stopPropagation(); selectPlan(id); document.getElementById('calculator-section').scrollIntoView({ behavior: 'smooth' }); }
+function scrollPackages(dir) { document.getElementById('pkg-track')?.scrollBy({ left: dir * 340, behavior: 'smooth' }); }
+
+function getDynamicDeductAmount(planId, age) {
+    if (planId === 'bronze' || planId === 'silver') return age <= 5 ? 15000 : 30000;
+    if (planId === 'gold' || planId === 'platinum') return age <= 5 ? 25000 : 50000;
+    if (planId === 'sapphire' || planId === 'diamond') return 100000;
+    return 0;
+}
+
+const nonDeductOcc1 = {
+    bronze: [0,0,0,0,0,42315,41501,40687,39874,39060,25101,24302,23503,22703,21904,21105,20306,19723,19140,18558,17975,17393,17639,17885,18131,18378,18624,18759,18894,19030,19165,19300,19740,20180,20620,21060,21500,21614,21727,21841,21954,22068,22697,23326,23955,24584,25213,25614,26016,26417,26818,27220,29313,31406,33499,35592,37686,39332,40978,42624,44270,45916,50996,56076,61156,66236,71316,80403,89489,98576,107662,116749,124495,132241,139987],
+    silver: [0,0,0,0,0,55494,54427,53359,52292,51225,33371,32454,31538,30621,29705,28788,27871,27262,26653,26044,25434,24825,25269,25714,26158,26602,27046,27385,27724,28063,28401,28740,28883,29026,29169,29312,29455,29559,29662,29766,29869,29973,31319,32665,34011,35357,36703,37828,38952,40077,41202,42326,43616,44905,46194,47483,48773,50459,52145,53831,55517,57203,61764,66324,70885,75445,80006,90191,100377,110562,120748,130933,139621,148310,156998],
+    gold: [0,0,0,0,0,65177,63924,62670,61417,60164,37973,36989,36005,35022,34038,33054,32070,31474,30878,30282,29686,29090,29483,29876,30269,30662,31055,31436,31816,32197,32577,32958,33185,33412,33639,33866,34093,34190,34287,34384,34482,34579,35925,37272,38618,39965,41311,42573,43835,45096,46358,47620,49104,50589,52074,53558,55043,56941,58838,60736,62633,64531,69704,74877,80051,85224,90397,101882,113367,124853,136338,147823,157763,167703,177643],
+    platinum: [172408,154088,154088,124583,124583,82171,80591,79010,77430,75850,44170,43106,42042,40978,39914,38850,37786,37371,36956,36541,36126,35711,35927,36142,36358,36573,36789,37122,37455,37789,38122,38455,39153,39850,40548,41245,41943,42937,43931,44925,45919,46913,47635,48357,49079,49801,50524,52629,54735,56841,58947,61052,62846,64640,66434,68228,70021,72390,74758,77126,79495,81863,89327,96791,104255,111719,119183,134268,149354,164439,179525,194610,207577,220543,233510],
+    sapphire: [0,0,0,0,0,0,0,0,0,0,64544,63858,63172,62487,61801,61115,60429,59495,58560,57626,56691,55757,57070,58383,59695,61008,62321,62672,63022,63373,63723,64074,64441,64808,65176,65543,65910,66230,66550,66869,67189,67509,69616,71724,73831,75939,78046,80619,83192,85765,88338,90911,94165,97419,100672,103926,107180,110819,114458,118096,121735,125374,141471,157569,173666,189764,205861,229517,253172,276828,300483,324139,343164,362190,381215],
+    diamond: [0,0,0,0,0,0,0,0,0,0,103733,102596,101459,100322,99184,98047,96910,95445,93979,92514,91048,89583,92596,95610,98623,101637,104650,105491,106332,107172,108013,108854,112090,115327,118563,121800,125036,125534,126032,126530,127028,127526,130625,133723,136822,139920,143019,145076,147133,149189,151246,153303,166347,179390,192434,205477,218521,219685,220850,222014,223179,224343,255915,287486,319058,350629,382201,426473,470744,515016,559287,603559,642073,680587,719101]
+};
+const nonDeductOcc3 = {
+    bronze: [0,0,0,0,0,55010,53951,52893,51836,50778,32631,31593,30554,29514,28475,27437,26398,25640,24882,24125,23368,22611,22931,23251,23570,23891,24211,24387,24562,24739,24915,25090,25662,26234,26806,27378,27950,28098,28245,28393,28540,28688,29506,30324,31142,31959,32777,33298,33821,34342,34863,35386,38107,40828,43549,46270,48992,51132,53271,55411,57551,59691,66295,72899,79503,86107,92711,104524,116336,128149,139961,151774,161844,171913,181983],
+    silver: [0,0,0,0,0,72142,70755,69367,67980,66593,43382,42190,40999,39807,38617,37424,36232,35441,34649,33857,33064,32273,32850,33428,34005,34583,35160,35601,36041,36482,36921,37362,37548,37734,37920,38106,38292,38427,38561,38696,38830,38965,40715,42465,44214,45964,47714,49176,50638,52100,53563,55024,56701,58377,60052,61728,63405,65597,67789,69980,72172,74364,80293,86221,92151,98079,104008,117248,130490,143731,156972,170213,181507,192803,204097],
+    gold: [0,0,0,0,0,84730,83101,81471,79842,78213,49365,48086,46807,45529,44249,42970,41691,40916,40141,39367,38592,37817,38328,38839,39350,39861,40372,40867,41361,41856,42350,42845,43141,43436,43731,44026,44321,44447,44573,44699,44827,44953,46703,48454,50203,51955,53704,55345,56986,58625,60265,61906,63835,65766,67696,69625,71556,74023,76489,78957,81423,83890,90615,97340,104066,110791,117516,132447,147377,162309,177239,192170,205092,218014,230936],
+    platinum: [224130,200314,200314,161958,161958,106822,104768,102713,100659,98605,57421,56038,54655,53271,51888,50505,49122,48582,48043,47503,46964,46424,46705,46985,47265,47545,47826,48259,48692,49126,49559,49992,50899,51805,52712,53619,54526,55818,57110,58403,59695,60987,61926,62864,63803,64741,65681,68418,71156,73893,76631,79368,81700,84032,86364,88696,91027,94107,97185,100264,103344,106422,116125,125828,135532,145235,154938,174548,194160,213771,233383,252993,269850,286706,303563],
+    sapphire: [0,0,0,0,0,0,0,0,0,0,83907,83015,82124,81233,80341,79450,78558,77344,76128,74914,73698,72484,74191,75898,77604,79310,81017,81474,81929,82385,82840,83296,83773,84250,84729,85206,85683,86099,86515,86930,87346,87762,90501,93241,95980,98721,101460,104805,108150,111495,114839,118184,122415,126645,130874,135104,139334,144065,148795,153525,158256,162986,183912,204840,225766,246693,267619,298372,329124,359876,390628,421381,446113,470847,495580],
+    diamond: [0,0,0,0,0,0,0,0,0,0,134853,133375,131897,130419,128939,127461,125983,124079,122173,120268,118362,116458,120375,124293,128210,132128,136045,137138,138232,139324,140417,141510,145717,149925,154132,158340,162547,163194,163842,164489,165136,165784,169813,173840,177869,181896,185925,188599,191273,193946,196620,199294,216251,233207,250164,267120,284077,285591,287105,288618,290133,291646,332690,373732,414775,455818,496861,554415,611967,669521,727073,784627,834695,884763,934831]
+};
+const nonDeductOcc4 = {
+    bronze: [0,0,0,0,0,61357,60176,58996,57817,56637,36396,35238,34079,32919,31761,30602,29444,28598,27753,26909,26064,25220,25577,25933,26290,26648,27005,27201,27396,27594,27789,27985,28623,29261,29899,30537,31175,31340,31504,31669,31833,31999,32911,33823,34735,35647,36559,37140,37723,38305,38886,39469,42504,45539,48574,51608,54645,57031,59418,61805,64192,66578,73944,81310,88676,96042,103408,116584,129759,142935,156110,169286,180518,191749,202981],
+    silver: [0,0,0,0,0,80466,78919,77371,75823,74276,48388,47058,45730,44400,43072,41743,40413,39530,38647,37764,36879,35996,36640,37285,37929,38573,39217,39708,40200,40691,41181,41673,41880,42088,42295,42502,42710,42861,43010,43161,43310,43461,45413,47364,49316,51268,53219,54851,56480,58112,59743,61373,63243,65112,66981,68850,70721,73166,75610,78055,80500,82944,89558,96170,102783,109395,116009,130777,145547,160315,175085,189853,202450,215050,227647],
+    gold: [0,0,0,0,0,94507,92690,90872,89055,87238,55061,53634,52207,50782,49355,47928,46502,45637,44773,43909,43045,42181,42750,43320,43890,44460,45030,45582,46133,46686,47237,47789,48118,48447,48777,49106,49435,49576,49716,49857,49999,50140,52091,54044,55996,57949,59901,61731,63561,65389,67219,69049,71201,73354,75507,77659,79812,82564,85315,88067,90818,93570,101071,108572,116074,123575,131076,147729,164382,181037,197690,214343,228756,243169,257582],
+    platinum: [249992,223428,223428,180645,180645,119148,116857,114565,112274,109983,64047,62504,60961,59418,57875,56333,54790,54188,53586,52984,52383,51781,52094,52406,52719,53031,53344,53827,54310,54794,55277,55760,56772,57783,58795,59805,60817,62259,63700,65141,66583,68024,69071,70118,71165,72211,73260,76312,79366,82419,85473,88525,91127,93728,96329,98931,101530,104966,108399,111833,115268,118701,129524,140347,151170,161993,172815,194689,216563,238437,260311,282185,300987,319787,338590],
+    sapphire: [0,0,0,0,0,0,0,0,0,0,93589,92594,91599,90606,89611,88617,87622,86268,84912,83558,82202,80848,82752,84655,86558,88462,90365,90874,91382,91891,92398,92907,93439,93972,94505,95037,95570,96034,96498,96960,97424,97888,100943,104000,107055,110112,113167,116898,120628,124359,128090,131821,136539,141258,145974,150693,155411,160688,165964,171239,176516,181792,205133,228475,251816,275158,298498,332800,367099,401401,435700,470002,497588,525176,552762],
+    diamond: [0,0,0,0,0,0,0,0,0,0,150413,148764,147116,145467,143817,142168,140520,138395,136270,134145,132020,129895,134264,138635,143003,147374,151743,152962,154181,155399,156619,157838,162531,167224,171916,176610,181302,182024,182746,183469,184191,184913,189406,193898,198392,202884,207378,210360,213343,216324,219307,222289,241203,260116,279029,297942,316855,318543,320233,321920,323610,325297,371077,416855,462634,508412,554191,618386,682579,746773,810966,875161,931006,986851,1042696]
+};
+const deductOcc1 = {
+    bronze: [53992,48942,48942,40387,40387,15678,15377,15075,14774,14472,13047,12579,12110,11642,11174,10705,10237,9748,9259,8771,8282,7793,7678,7563,7447,7332,7217,7226,7236,7245,7255,7264,7720,8176,8632,9088,9544,9737,9930,10124,10317,10510,10932,11353,11775,12196,12618,13122,13626,14130,14634,15138,17243,19349,21454,23560,25665,28006,30347,32688,35029,37370,41721,46072,50422,54773,59124,67322,75521,83719,91918,100116,106758,113401,120043],
+    silver: [75897,69823,69823,58683,58683,22000,21577,21154,20730,20307,16389,15906,15423,14940,14456,13973,13490,12870,12250,11629,11009,10389,10312,10235,10159,10082,10005,10092,10179,10267,10354,10441,10953,11465,11978,12490,13002,13093,13184,13275,13366,13457,14408,15359,16311,17262,18213,18887,19560,20234,20907,21581,23898,26216,28533,30851,33168,36163,39157,42152,45146,48141,52415,56689,60964,65238,69512,76715,83919,91122,98326,105529,112685,119841,126997],
+    gold: [108070,97742,97742,77742,77742,29630,29060,28490,27920,27351,17716,17405,17093,16782,16471,16159,15848,15011,14174,13338,12501,11664,11685,11707,11728,11750,11771,11935,12098,12262,12425,12589,12810,13032,13253,13475,13696,13806,13916,14025,14135,14245,15517,16790,18062,19335,20607,21637,22667,23697,24727,25757,28181,30604,33028,35451,37875,41357,44840,48322,51805,55287,59475,63663,67851,72039,76227,84309,92391,100472,108554,116636,124654,132672,140689],
+    platinum: [137577,121282,121282,96240,96240,36537,35835,35132,34429,33727,21269,20631,19992,19354,18715,18077,17438,16885,16332,15780,15227,14674,14318,13962,13606,13250,12894,12906,12918,12929,12941,12953,13386,13819,14251,14684,15117,16137,17157,18176,19196,20216,20904,21592,22280,22968,23656,25359,27062,28764,30467,32170,34841,37512,40182,42853,45524,49375,53226,57077,60928,64779,71057,77334,83612,89889,96167,109592,123016,136441,149865,163290,174170,185050,195929],
+    sapphire: [0,0,0,0,0,0,0,0,0,0,41473,40888,40304,39719,39134,38550,37965,37540,37115,36689,36264,35839,36111,36383,36656,36928,37200,37213,37227,37240,37254,37267,37348,37429,37511,37592,37673,38142,38611,39079,39548,40017,41685,43354,45022,46691,48359,50843,53327,55811,58295,60779,63751,66723,69694,72666,75638,80626,85613,90601,95588,100576,113630,126683,139737,152790,165844,186682,207520,228359,249197,270035,285885,301735,317584],
+    diamond: [0,0,0,0,0,0,0,0,0,0,48676,47945,47213,46482,45751,45019,44288,43628,42967,42307,41646,40986,41136,41285,41435,41584,41734,41736,41737,41739,41740,41742,42018,42294,42569,42845,43121,44501,45881,47260,48640,50020,51574,53127,54681,56234,57788,61012,64236,67460,70684,73908,77769,81631,85492,89354,93215,99669,106124,112578,119033,125487,142418,159349,176281,193212,210143,237162,264181,291200,318219,345238,369002,392766,416529]
+};
+const deductOcc3 = {
+    bronze: [70190,63625,63625,52503,52503,20381,19990,19598,19206,18814,16961,16353,15743,15135,14526,13917,13308,12672,12037,11402,10767,10131,9981,9832,9681,9532,9382,9394,9407,9419,9432,9443,10036,10629,11222,11814,12407,12658,12909,13161,13412,13663,14212,14759,15308,15855,16403,17059,17714,18369,19024,19679,22416,25154,27890,30628,33365,36408,39451,42494,45538,48581,54237,59894,65549,71205,76861,87519,98177,108835,119493,130151,138785,147421,156056],
+    silver: [98666,90770,90770,76288,76288,28600,28050,27500,26949,26399,21306,20678,20050,19422,18793,18165,17537,16731,15925,15118,14312,13506,13406,13306,13207,13107,13007,13120,13233,13347,13460,13573,14239,14905,15571,16237,16903,17021,17139,17258,17376,17494,18730,19967,21204,22441,23677,24553,25428,26304,27179,28055,31067,34081,37093,40106,43118,47012,50904,54798,58690,62583,68140,73696,79253,84809,90366,99730,109095,118459,127824,137188,146491,155793,165096],
+    gold: [140491,127065,127065,101065,101065,38519,37778,37037,36296,35556,23031,22627,22221,21817,21412,21007,20602,19514,18426,17339,16251,15163,15191,15219,15246,15275,15302,15516,15727,15941,16153,16366,16653,16942,17229,17518,17805,17948,18091,18233,18376,18519,20172,21827,23481,25136,26789,28128,29467,30806,32145,33484,36635,39785,42936,46086,49238,53764,58292,62819,67347,71873,77318,82762,88206,93651,99095,109602,120108,130614,141120,151627,162050,172474,182896],
+    platinum: [178850,157667,157667,125112,125112,47498,46586,45672,44758,43845,27650,26820,25990,25160,24330,23500,22669,21951,21232,20514,19795,19076,18613,18151,17688,17225,16762,16778,16793,16808,16823,16839,17402,17965,18526,19089,19652,20978,22304,23629,24955,26281,27175,28070,28964,29858,30753,32967,35181,37393,39607,41821,45293,48766,52237,55709,59181,64188,69194,74200,79206,84213,92374,100534,108696,116856,125017,142470,159921,177373,194825,212277,226421,240565,254708],
+    sapphire: [0,0,0,0,0,0,0,0,0,0,53915,53154,52395,51635,50874,50115,49355,48802,48250,47696,47143,46591,46944,47298,47653,48006,48360,48377,48395,48412,48430,48447,48552,48658,48764,48870,48975,49585,50194,50803,51412,52022,54191,56360,58529,60698,62867,66096,69325,72554,75784,79013,82876,86740,90602,94466,98329,104814,111297,117781,124264,130749,147719,164688,181658,198627,215597,242687,269776,296867,323956,351046,371651,392256,412859],
+    diamond: [0,0,0,0,0,0,0,0,0,0,63279,62329,61377,60427,59476,58525,57574,56716,55857,54999,54140,53282,53477,53671,53866,54059,54254,54257,54258,54261,54262,54265,54623,54982,55340,55699,56057,57851,59645,61438,63232,65026,67046,69065,71085,73104,75124,79316,83507,87698,91889,96080,101100,106120,111140,116160,121180,129570,137961,146351,154743,163133,185143,207154,229165,251176,273186,308311,343435,378560,413685,448809,479703,510596,541488]
+};
+const deductOcc4 = {
+    bronze: [78288,70966,70966,58561,58561,22733,22297,21859,21422,20984,18918,18240,17560,16881,16202,15522,14844,14135,13426,12718,12009,11300,11133,10966,10798,10631,10465,10478,10492,10505,10520,10533,11194,11855,12516,13178,13839,14119,14399,14680,14960,15240,15851,16462,17074,17684,18296,19027,19758,20489,21219,21950,25002,28056,31108,34162,37214,40609,44003,47398,50792,54187,60495,66804,73112,79421,85730,97617,109505,121393,133281,145168,154799,164431,174062],
+    silver: [110051,101243,101243,85090,85090,31900,31287,30673,30059,29445,23764,23064,22363,21663,20961,20261,19561,18662,17763,16862,15963,15064,14952,14841,14731,14619,14507,14633,14760,14887,15013,15139,15882,16624,17368,18111,18853,18985,19117,19249,19381,19513,20892,22271,23651,25030,26409,27386,28362,29339,30315,31292,34652,38013,41373,44734,48094,52436,56778,61120,65462,69804,76002,82199,88398,94595,100792,111237,121683,132127,142573,153017,163393,173769,184146],
+    gold: [156702,141726,141726,112726,112726,42964,42137,41311,40484,39659,25688,25237,24785,24334,23883,23431,22980,21766,20552,19340,18126,16913,16943,16975,17006,17038,17068,17306,17542,17780,18016,18254,18575,18896,19217,19539,19859,20019,20178,20336,20496,20655,22500,24346,26190,28036,29880,31374,32867,34361,35854,37348,40862,44376,47891,51404,54919,59968,65018,70067,75117,80166,86239,92311,98384,104457,110529,122248,133967,145684,157403,169122,180748,192374,203999],
+    platinum: [199487,175859,175859,139548,139548,52979,51961,50941,49922,48904,30840,29915,28988,28063,27137,26212,25285,24483,23681,22881,22079,21277,20761,20245,19729,19213,18696,18714,18731,18747,18764,18782,19410,20038,20664,21292,21920,23399,24878,26355,27834,29313,30311,31308,32306,33304,34301,36771,39240,41708,44177,46647,50519,54392,58264,62137,66010,71594,77178,82762,88346,93930,103033,112134,121237,130339,139442,158908,178373,197839,217304,236771,252547,268323,284097],
+    sapphire: [0,0,0,0,0,0,0,0,0,0,60136,59288,58441,57593,56744,55898,55049,54433,53817,53199,52583,51967,52361,52755,53151,53546,53940,53959,53979,53998,54018,54037,54155,54272,54391,54508,54626,55306,55986,56665,57345,58025,60443,62863,65282,67702,70121,73722,77324,80926,84528,88130,92439,96748,101056,105366,109675,116908,124139,131371,138603,145835,164764,183690,202619,221546,240474,270689,300904,331121,361336,391551,414533,437516,460497],
+    diamond: [0,0,0,0,0,0,0,0,0,0,70580,69520,68459,67399,66339,65278,64218,63261,62302,61345,60387,59430,59647,59863,60081,60297,60514,60517,60519,60522,60523,60526,60926,61326,61725,62125,62525,64526,66527,68527,70528,72529,74782,77034,79287,81539,83793,88467,93142,97817,102492,107167,112765,118365,123963,129563,135162,144520,153880,163238,172598,181956,206506,231056,255607,280157,304707,343885,383062,422240,461418,500595,535053,569511,603967]
+};
+
+const rateDB = {
+    baseM: [9.62,9.78,9.94,10.12,10.30,10.49,10.68,10.89,11.11,11.34,11.58,11.82,12.07,12.33,12.59,12.86,13.13,13.42,13.71,14.00,14.31,14.64,14.98,15.33,15.70,16.09,16.49,16.92,17.37,17.85,18.34,18.87,19.41,19.99,20.60,21.23,21.90,22.61,23.35,24.13,24.95,25.82,26.74,27.71,28.74,29.82,30.97,32.18,33.47,34.84,36.30,37.84,39.50,41.26,43.14,45.16,47.33,49.65,52.15,54.84,57.74,60.86,64.22,67.85,71.78,76.02,80.61,85.58,90.97,96.80,103.10,109.90,117.23,125.12,133.59],
+    baseF: [8.59,8.71,8.83,8.96,9.10,9.24,9.38,9.53,9.69,9.86,10.03,10.20,10.39,10.58,10.78,10.99,11.20,11.43,11.67,11.91,12.17,12.43,12.71,13.00,13.31,13.63,13.96,14.31,14.68,15.07,15.47,15.90,16.34,16.81,17.31,17.83,18.37,18.95,19.55,20.19,20.86,21.57,22.32,23.11,23.95,24.84,25.77,26.77,27.83,28.96,30.15,31.43,32.80,34.25,35.81,37.48,39.27,41.19,43.26,45.49,47.89,50.48,53.29,56.34,59.64,63.23,67.13,71.36,75.96,80.95,86.36,92.21,98.53,105.35,112.72],
+    nonDeduct: { 1: nonDeductOcc1, 3: nonDeductOcc3, 4: nonDeductOcc4 },
+    deduct: { 1: deductOcc1, 3: deductOcc3, 4: deductOcc4 }
+};
+
+let currentGender = 'male';
+let currentPlanId = 'gold';
+let isDeductible = false;
+let currentOccClass = 1;
+
+function calculateExperience() {
+    let startDate = new Date(2006, 5, 28);
+    let today = new Date();
+    let years = today.getFullYear() - startDate.getFullYear();
+    let months = today.getMonth() - startDate.getMonth();
+    if (today.getDate() < startDate.getDate()) months--;
+    if (months < 0) { years--; months += 12; }
+    let expText = (years > 0 ? years + " ปี " : "") + (months > 0 ? months + " เดือน" : "");
+    document.getElementById('experience-text').innerText = (expText || "1 เดือน").trim();
+}
+
+function setGender(gender) {
+    currentGender = gender;
+    document.getElementById('btn-male').classList.toggle('active', gender === 'male');
+    document.getElementById('btn-female').classList.toggle('active', gender === 'female');
+    document.getElementById('sticky-gender-text').innerText = (gender === 'male') ? 'ชาย' : 'หญิง';
+    const stkAvatar = document.getElementById('stk-gender-avatar');
+    if (stkAvatar) {
+        stkAvatar.className = `sticky-gender-avatar ${gender}`;
+        stkAvatar.innerHTML = gender === 'male' ? `<i class="fa-solid fa-user-tie"></i>` : `<i class="fa-solid fa-person-dress" style="font-size: 20px;"></i>`;
+    }
+    calculate();
+}
+
+function setDeductible(state) {
+    isDeductible = state;
+    document.getElementById('btn-nondeduct').classList.toggle('active', !state);
+    document.getElementById('btn-deduct').classList.toggle('active', state);
+    document.getElementById('deduct-display').style.display = state ? 'inline-block' : 'none';
+    calculate();
+}
+
+function setOccClass(occ) {
+    currentOccClass = occ;
+    document.getElementById('btn-occ-1').classList.toggle('active', occ === 1);
+    document.getElementById('btn-occ-3').classList.toggle('active', occ === 3);
+    document.getElementById('btn-occ-4').classList.toggle('active', occ === 4);
+    const occLabel = occ === 1 ? '1-2' : occ;
+    document.getElementById('sticky-occ-text').innerText = occLabel;
+    document.getElementById('occ-sub-label').innerText = `ขั้นอาชีพ ${occLabel}`;
+    calculate();
+}
+
+function selectPlan(planId) {
+    currentPlanId = planId;
+    planOrder.forEach(id => {
+        const card = document.getElementById(`pkg-card-${id}`);
+        const pill = document.getElementById(`pkg-pill-${id}`);
+        if (card) card.classList.toggle('active', id === planId);
+        if (pill) pill.innerText = (id === planId) ? 'กำลังเลือก' : 'คลิกเลือกแผน';
+        const cta = card?.querySelector('.pkg-select-cta');
+        if (cta) cta.innerText = (id === planId) ? 'แผนที่เลือกอยู่ • ดูเบี้ยประกัน' : `เลือกแผน ${planDetails[id].name}`;
+    });
+    calculate();
+}
+
+function calculate() {
+    let age = parseInt(document.getElementById('age-input').value) || 0;
+    let sumError = document.getElementById('sum-error');
+    let planInfo = planDetails[currentPlanId];
+    document.getElementById('calc-selected-plan-name').innerText = `แพ็กเกจ ${planInfo.name} (${formatNumber(planInfo.limit / 1000000)} ล้านบาท)`;
+
+    let minAgeAllowed = isDeductible ? planInfo.minAgeDeduct : planInfo.minAgeNonDeduct;
+    if (age < minAgeAllowed || age > 75) {
+        sumError.innerText = `*แผน ${planInfo.name} (${isDeductible ? 'แบบมีส่วนร่วมจ่าย' : 'เหมาจ่ายตั้งแต่บาทแรก'}) รับประกันอายุ ${minAgeAllowed} - 75 ปี เท่านั้น`;
+        sumError.style.display = 'block';
+        resetDisplay();
+        return;
+    }
+    sumError.style.display = 'none';
+
+    document.getElementById('sticky-age-text').innerText = age;
+    let actualDeduct = getDynamicDeductAmount(currentPlanId, age);
+    let deductText = isDeductible ? `(Deduct ${formatNumber(actualDeduct)})` : ``;
+
+    document.getElementById('display-plan-sub').innerText = `แผน ${planInfo.name} (เหมาจ่าย ${formatNumber(planInfo.limit)} บาท)`;
+    document.getElementById('display-rider-sum').innerText = formatNumber(planInfo.limit);
+    document.getElementById('sticky-plan-text').innerText = `แผน ${planInfo.name} ${deductText}`;
+    document.getElementById('display-deduct-amount').innerText = formatNumber(actualDeduct);
+
+    document.getElementById('side-max-limit').innerText = formatNumber(planInfo.limit);
+    document.getElementById('side-room-board').innerText = formatNumber(planInfo.room);
+    document.getElementById('side-opd').innerText = formatNumber(planInfo.opd);
+    document.getElementById('side-opd-unit').innerText = (typeof planInfo.opd === 'string') ? 'ค่ารักษาผู้ป่วยนอก' : 'บาท / ปี';
+
+    document.getElementById('tbl-max-limit').innerText = formatNumber(planInfo.limit);
+    document.getElementById('tbl-room-board').innerText = formatNumber(planInfo.room);
+    document.getElementById('tbl-opd').innerText = formatNumber(planInfo.opd);
+    document.getElementById('tbl-ci-money').innerText = formatNumber(planInfo.ciMoney);
+    document.getElementById('tbl-ci-room').innerText = formatNumber(planInfo.ciRoom);
+    document.getElementById('tbl-health-check').innerText = formatNumber(planInfo.healthCheck);
+    document.getElementById('tbl-dental').innerText = formatNumber(planInfo.dental);
+    document.getElementById('tbl-alt-med').innerText = formatNumber(planInfo.altMed);
+    document.getElementById('tbl-maternity').innerText = formatNumber(planInfo.maternity);
+
+    let rateMainArray = currentGender === 'male' ? rateDB.baseM : rateDB.baseF;
+    let premiumMain = Math.ceil((rateMainArray[age - 1] * 60000) / 1000);
+    let riderGroup = isDeductible ? rateDB.deduct[currentOccClass] : rateDB.nonDeduct[currentOccClass];
+    let basePremiumRider = riderGroup[currentPlanId]?.[age - 1];
+
+    if (!basePremiumRider) {
+        sumError.innerText = "* แผนความคุ้มครองนี้ ไม่เปิดรับประกันในช่วงอายุที่คุณเลือก กรุณาเปลี่ยนแผน";
+        sumError.style.display = 'block';
+        resetDisplay();
+        return;
+    }
+
+    let totalPremium = premiumMain + basePremiumRider;
+    document.getElementById('main-price').innerText = formatNumber(premiumMain) + " บาท/ปี";
+    document.getElementById('rider-price').innerText = formatNumber(basePremiumRider) + " บาท/ปี";
+    document.getElementById('total-price').innerText = formatNumber(totalPremium);
+    document.getElementById('sticky-price-amount').innerText = formatNumber(totalPremium);
+}
+
+function resetDisplay() {
+    document.getElementById('main-price').innerText = "- บาท";
+    document.getElementById('rider-price').innerText = "- บาท";
+    document.getElementById('total-price').innerText = "-";
+    document.getElementById('sticky-price-amount').innerText = "-";
+}
+
+function sendToLine() {
+    let age = document.getElementById('age-input').value;
+    let price = document.getElementById('sticky-price-amount').innerText;
+    if (price === '-' || price === '0') { alert("กรุณาตรวจสอบอายุหรือแผนให้ถูกต้อง"); return; }
+    let planInfo = planDetails[currentPlanId];
+    let actualDeduct = getDynamicDeductAmount(currentPlanId, parseInt(age));
+    let typeStr = isDeductible ? `มีส่วนร่วมจ่าย (${formatNumber(actualDeduct)} บ./ครั้ง)` : `เหมาจ่ายตั้งแต่บาทแรก`;
+    let occStr = currentOccClass === 1 ? '1-2' : currentOccClass;
+    let msg = `สวัสดีค่ะ สอบถามแผน FWD Precious Care\n• เพศ: ${currentGender==='male'?'ชาย':'หญิง'}\n• อายุ: ${age} ปี\n• ขั้นอาชีพ: ${occStr}\n• แผนที่เลือก: ${planInfo.name} (เหมาจ่าย ${formatNumber(planInfo.limit)} บ.)\n• รูปแบบ: ${typeStr}\n• เบี้ยรวมประมาณ: ${price} บาท/ปี\nรบกวนส่งตารางสรุปผลประโยชน์รายปีให้หน่อยค่ะ`;
+    window.open("https://line.me/R/oaMessage/@toifwd/?" + encodeURIComponent(msg), '_blank');
+}
+
+window.addEventListener('scroll', () => {
+    document.getElementById('sticky-bar').classList.toggle('show', window.scrollY > 350);
+});
+
+renderPackageCarousel();
+calculateExperience();
+setGender('male');
+</script>
+</body>
+</html>
